@@ -1,0 +1,14 @@
+interface:
+  display_name: AAA_专业推理转化_v1.0.0
+  short_description: 将模糊意图转为专业指令，并将抽象与判断方法沉淀为专项技能
+  default_prompt: 使用 $aaa-professional-reasoning-translation-v1-0-0，结合现有材料对齐我的意图，按需运用思维模型与抽象，转为专业、可执行且可检验的指令；需要复用时构建专项
+    Skill。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,163 @@
+{
+  "revision": "aaa-icons-v1",
+  "date": "2026-12-12",
+  "scope": "Presentation assets only; original Skill behavior and source version retained.",
+  "skills": [
+    {
+      "id": "aaa-engineering-reasoning-v1-0-0",
+      "source_version": "1.0.0",
+      "files": [
+        {
+          "path": "skills/aaa-engineering-reasoning-v1-0-0/assets/icon.svg",
+          "bytes": 582,
+          "sha256": "fb59e05e169a33ca3cfa9fdb4cc9bec4f042368839f1d891171a26420d04b5a1"
+        },
+        {
+          "path": "skills/aaa-engineering-reasoning-v1-0-0/assets/icon-aaa-v1-128.png",
+          "bytes": 2354,
+          "sha256": "3c3842e9e6e3daaeedb9ac82c81f5a602ee56d1af0ff6dd0c19679bf15bc0c0d"
+        },
+        {
+          "path": "skills/aaa-engineering-reasoning-v1-0-0/assets/icon-legacy-before-aaa-v1.svg",
+          "bytes": 420,
+          "sha256": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b"
+        },
+        {
+          "path": "skills/aaa-engineering-reasoning-v1-0-0/agents/openai.yaml",
+          "bytes": 484,
+          "sha256": "9da00bee42a4012bedd8d660dd0c190f36c138139e930a86098ebbc425902c11"
+        }
+      ]
+    },
+    {
+      "id": "aaa-game-workflow-v2",
+      "source_version": "2.0.0",
+      "files": [
+        {
+          "path": "skills/aaa-game-workflow-v2/assets/icon.svg",
+          "bytes": 606,
+          "sha256": "55f9fecdb3bc6ff3dee07fff063d7bc4815632d0e15cd13ccfec3009cb922115"
+        },
+        {
+          "path": "skills/aaa-game-workflow-v2/assets/icon-aaa-v1-128.png",
+          "bytes": 3947,
+          "sha256": "df9e16d43539918d3f062a909900764e473af4574349432d69d863d3c8514d54"
+        },
+        {
+          "path": "skills/aaa-game-workflow-v2/assets/icon-legacy-before-aaa-v1.svg",
+          "bytes": 1210,
+          "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+        },
+        {
+          "path": "skills/aaa-game-workflow-v2/agents/openai.yaml",
+          "bytes": 579,
+          "sha256": "26429d18eb55ab86d49906873c02a1c1a89d1bc496eab4ad1c00e415a2089997"
+        }
+      ]
+    },
+    {
+      "id": "aaa-interaction-design-reasoning-v1",
+      "source_version": "1.0.0",
+      "files": [
+        {
+          "path": "skills/aaa-interaction-design-reasoning-v1/assets/icon.svg",
+          "bytes": 334,
+          "sha256": "661b43e87903e0f93b92531715c46c3d5d10712d1ba043ac0457f7d06bc64cce"
+        },
+        {
+          "path": "skills/aaa-interaction-design-reasoning-v1/assets/icon-aaa-v1-128.png",
+          "bytes": 3095,
+          "sha256": "fe4e85bcc3cac36b41c0224069aff9863d80216287df480cb9628c4e392667b4"
+        },
+        {
+          "path": "skills/aaa-interaction-design-reasoning-v1/assets/icon-legacy-before-aaa-v1.svg",
+          "bytes": 2922,
+          "sha256": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4"
+        },
+        {
+          "path": "skills/aaa-interaction-design-reasoning-v1/agents/openai.yaml",
+          "bytes": 491,
+          "sha256": "d8181141f34fa4570a1a49975807a9df7d871ef445b7fa6037fffed6287c72eb"
+        }
+      ]
+    },
+    {
+      "id": "aaa-art-direction-reasoning-v1",
+      "source_version": "1.0.1",
+      "files": [
+        {
+          "path": "skills/aaa-art-direction-reasoning-v1/assets/icon.svg",
+          "bytes": 468,
+          "sha256": "eb7042a152cabb1e73e6b6ad56274ca388fb855471f9593930e1ec4565b17bcf"
+        },
+        {
+          "path": "skills/aaa-art-direction-reasoning-v1/assets/icon-aaa-v1-128.png",
+          "bytes": 4819,
+          "sha256": "a9fb46cafbdf33cbbcd393e21c4f63dbeab874cbd66f11ae9b27a843939f05bc"
+        },
+        {
+          "path": "skills/aaa-art-direction-reasoning-v1/assets/icon-legacy-before-aaa-v1.svg",
+          "bytes": 1210,
+          "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+        },
+        {
+          "path": "skills/aaa-art-direction-reasoning-v1/agents/openai.yaml",
+          "bytes": 498,
+          "sha256": "fc1004dbe15daf6fd1b829eb15fa9b82d75e3bda2cf234c7faf6aa2c08282bee"
+        }
+      ]
+    },
+    {
+      "id": "threejs-aaa-vfx-builder",
+      "source_version": null,
+      "files": [
+        {
+          "path": "skills/threejs-aaa-vfx-builder/assets/icon.svg",
+          "bytes": 333,
+          "sha256": "97be19ba6b5d9f780ebc07053979b3882ede48862c889881db36e606d90907bf"
+        },
+        {
+          "path": "skills/threejs-aaa-vfx-builder/assets/icon-aaa-v1-128.png",
+          "bytes": 3454,
+          "sha256": "d06fad1fb832f6a0470d8d78318a930bf41b4e042b7008e1657485629af07f05"
+        },
+        {
+          "path": "skills/threejs-aaa-vfx-builder/assets/icon-legacy-before-aaa-v1.svg",
+          "bytes": 786,
+          "sha256": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d"
+        },
+        {
+          "path": "skills/threejs-aaa-vfx-builder/agents/openai.yaml",
+          "bytes": 492,
+          "sha256": "a5ac04c4b79a256ed499e1b779686e0d2b0e8af07a6bedb221a7867a270800b3"
+        }
+      ]
+    },
+    {
+      "id": "aaa-professional-reasoning-translation-v1-0-0",
+      "source_version": "1.0.0",
+      "files": [
+        {
+          "path": "skills/aaa-professional-reasoning-translation-v1-0-0/assets/icon.svg",
+          "bytes": 498,
+          "sha256": "1a9128289eee8757d1e0c56e0e937ada32e85da9d1a9db2141fdfb1ec8ec6944"
+        },
+        {
+          "path": "skills/aaa-professional-reasoning-translation-v1-0-0/assets/icon-aaa-v1-128.png",
+          "bytes": 3442,
+          "sha256": "645583f9a820421e8a7fbe3315f462562bd263840ff90d7a874bf98b0a501f84"
+        },
+        {
+          "path": "skills/aaa-professional-reasoning-translation-v1-0-0/assets/icon-legacy-before-aaa-v1.svg",
+          "bytes": 1210,
+          "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+        },
+        {
+          "path": "skills/aaa-professional-reasoning-translation-v1-0-0/agents/openai.yaml",
+          "bytes": 555,
+          "sha256": "fa2b7fdbf8459edd3a02014e9db0aacd58bd9b6da9728467afe69b1e3479a3c3"
+        }
+      ]
+    }
+  ]
+}

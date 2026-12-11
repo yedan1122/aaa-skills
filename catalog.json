@@ -11,7 +11,9 @@
       "status": "experimental",
       "path": "skills/aaa-engineering-reasoning-v1-0-0",
       "summary": "从模糊工程目标推导项目治理、架构与代码决策，并明确执行和验证依据。",
-      "source_manifest": "docs/imports/2026-12-11-installed-aaa.manifest.json"
+      "source_manifest": "docs/imports/2026-12-11-installed-aaa.manifest.json",
+      "icon": "skills/aaa-engineering-reasoning-v1-0-0/assets/icon.svg",
+      "icon_revision": "aaa-icons-v1"
     },
     {
       "id": "aaa-game-workflow-v2",
@@ -23,7 +25,9 @@
       "status": "experimental",
       "path": "skills/aaa-game-workflow-v2",
       "summary": "从游戏分析、机制逆向推进到玩家体验设计、垂直切片实现与验收。",
-      "source_manifest": "docs/imports/2026-12-11-installed-aaa.manifest.json"
+      "source_manifest": "docs/imports/2026-12-11-installed-aaa.manifest.json",
+      "icon": "skills/aaa-game-workflow-v2/assets/icon.svg",
+      "icon_revision": "aaa-icons-v1"
     },
     {
       "id": "aaa-interaction-design-reasoning-v1",
@@ -35,7 +39,9 @@
       "status": "experimental",
       "path": "skills/aaa-interaction-design-reasoning-v1",
       "summary": "从模糊体验诉求推导交互原理、人机分工、方案取舍和改选条件。",
-      "source_manifest": "docs/imports/2026-12-11-installed-aaa.manifest.json"
+      "source_manifest": "docs/imports/2026-12-11-installed-aaa.manifest.json",
+      "icon": "skills/aaa-interaction-design-reasoning-v1/assets/icon.svg",
+      "icon_revision": "aaa-icons-v1"
     },
     {
       "id": "aaa-art-direction-reasoning-v1",
@@ -47,7 +53,9 @@
       "status": "experimental",
       "path": "skills/aaa-art-direction-reasoning-v1",
       "summary": "从参考与感受词提炼视觉关系，指导系列风格、素材、纹理和评图。",
-      "source_manifest": "docs/imports/2026-12-11-installed-aaa.manifest.json"
+      "source_manifest": "docs/imports/2026-12-11-installed-aaa.manifest.json",
+      "icon": "skills/aaa-art-direction-reasoning-v1/assets/icon.svg",
+      "icon_revision": "aaa-icons-v1"
     },
     {
       "id": "threejs-aaa-vfx-builder",
@@ -61,7 +69,23 @@
       "summary": "设计并实现 Three.js 实时特效、时序、Shader、拖尾与光学后处理。",
       "source_manifest": "docs/imports/2026-12-11-installed-aaa.manifest.json",
       "license": "MIT",
-      "attribution": "Copyright (c) 2026 Majid Manzarpour; preserved from the installed LICENSE."
+      "attribution": "Copyright (c) 2026 Majid Manzarpour; preserved from the installed LICENSE.",
+      "icon": "skills/threejs-aaa-vfx-builder/assets/icon.svg",
+      "icon_revision": "aaa-icons-v1"
+    },
+    {
+      "id": "aaa-professional-reasoning-translation-v1-0-0",
+      "display_name": "AAA_专业推理转化_v1.0.0",
+      "version": "1.0.0",
+      "source_version": "1.0.0",
+      "version_origin": "declared",
+      "category": "general",
+      "status": "experimental",
+      "path": "skills/aaa-professional-reasoning-translation-v1-0-0",
+      "summary": "把模糊意图、现有材料与抽象判断转为有专业依据、适合下游执行的指令，并按需沉淀专项 Skill。",
+      "source_manifest": "docs/imports/2026-12-12-professional-reasoning-translation.manifest.json",
+      "icon": "skills/aaa-professional-reasoning-translation-v1-0-0/assets/icon.svg",
+      "icon_revision": "aaa-icons-v1"
     }
   ]
 }
