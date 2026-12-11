@@ -1,0 +1,36 @@
+name: Skill 反馈与改进
+description: 记录使用效果、问题、改进建议或新 Skill 需求。
+title: "[Skill] "
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill 名称与版本
+      description: 基础框架问题可填写“仓库框架”；新需求可填写“新 Skill”。
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: 任务与输入
+      description: 说明你想完成什么，以及用于复现的输入或操作。
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际表现
+      description: 写明实际观察到的结果；新需求可以填写当前做法。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望表现或改进建议
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 环境与参考资料
+      description: 可填写客户端、模型、截图、日志和脱敏案例；请先移除凭据与私有项目资料。

@@ -1,0 +1,109 @@
+# 技能库维护指南
+
+本仓库统一管理多个 Skill，每个 Skill 有独立目录、版本和验证记录。2026-12-11 完成基础框架初始化；当前收录情况以首页与技能目录为准。
+
+## 新增一个 Skill
+
+1. 从 [创作模板](../templates/README.md) 创建 `skills/<id>/SKILL.md`。
+2. 填写用途、触发条件、任务边界、执行判断和输出要求；按需要添加 `references/`、`scripts/` 或 `assets/`。
+3. 在根目录 `catalog.json` 的 `skills` 数组中登记该 Skill，同步 `skills/README.md` 与首页的收录数量和当前状态；首次迁入时移除已过时的“尚未收录”说明。
+4. 执行结构检查，再用一个实际任务验证效果。
+5. 保存源文件和验证记录，完成后提交到仓库。
+
+### 命名与登记
+
+技术 ID 使用小写英文字母、数字和短横线，长度不超过 64 个字符；不以短横线开头或结尾，不使用连续短横线。目录名与 `SKILL.md` 的 `name` 保持一致。
+
+中文展示名可以延续 `AAA_工程推理_v1.0.0` 等命名。内部 ID 保持稳定，方便安装工具和已有引用继续使用。
+
+以下是登记格式示例，**仅用于说明，尚未作为正式 Skill 收录**：
+
+```json
+{
+  "id": "aaa-example",
+  "display_name": "AAA_示例技能_v0.1.0",
+  "version": "0.1.0",
+  "category": "general",
+  "status": "draft",
+  "path": "skills/aaa-example",
+  "summary": "说明这个 Skill 解决的问题和适用任务。"
+}
+```
+
+| 字段 | 维护约定 |
+|---|---|
+| `id` | 唯一技术标识，与目录名、`name` 一致 |
+| `display_name` | 供人阅读的名称，可使用中文 |
+| `version` | 当前版本，采用 `主版本.次版本.修订号` |
+| `category` | 分类，可按实际用途扩展 |
+| `status` | `draft`、`experimental`、`validated` 或 `deprecated` |
+| `path` | 固定为 `skills/<id>` |
+| `summary` | 一句话说明用途 |
+| `evidence` | 状态为 `validated` 时必填，指向 `docs/validation/` 下已有的验证记录文件 |
+
+建议分类：`engineering`、`game-development`、`interaction-design`、`art-direction`、`vfx`、`general`。分类不影响 Skill 的安装路径。
+
+## 版本与新旧版并存
+
+`catalog.json` 中的 `version` 是本仓库的版本依据。正文展示名、验证报告和发布包使用相同版本；导入的 Skill 若另有版本字段，也应同步。
+
+| 变更类型 | 示例 | 建议处理 |
+|---|---|---|
+| 修订 | 修正错误、补齐边界说明 | `1.0.0` → `1.0.1`，保留 ID |
+| 扩展 | 增加能力，既有用法仍适用 | `1.0.1` → `1.1.0`，保留 ID |
+| 重大调整 | 目标、输入输出或核心工作方式发生变化 | 升级主版本，并记录迁移影响 |
+| 新旧版同时使用 | 保留游戏研发 v1，同时试用 v2 | 分别使用 `aaa-game-development-v1`、`aaa-game-development-v2`，各自登记版本 |
+
+每个 Skill 独立升级。无需因为其中一个 Skill 更新，就调整其它 Skill 的版本。Git 历史保留日常修订；仅在需要同时安装或长期并行维护时增加版本目录。
+
+## 检查与验证
+
+在仓库根目录执行以下命令。下文统一使用 `python`；系统只有 `python3` 时可替换为 `python3`，Windows 也可使用 `py -3`。
+
+```bash
+python -m pip install -r requirements-dev.txt
+python scripts/validate_skills.py
+```
+
+结构检查用于确认目录、登记信息和必要字段符合本仓库约定。GitHub Actions 运行同一检查。**检查通过仅表示结构合格，不能据此宣称 Skill 已验证有效。**
+
+效果验证按 [验证记录说明](validation/README.md) 执行。至少保留实际输入、观察结果、验收判断和局限；重要升级优先沿用相同案例比较前后差异。
+
+| 状态 | 使用含义 |
+|---|---|
+| `draft` | 正在编写，尚未完成实际任务验证 |
+| `experimental` | 已用于试验，需要继续观察效果与边界 |
+| `validated` | 有可回查的验证记录，适用范围和限制已写明 |
+| `deprecated` | 已停止推荐使用，记录替代方案或保留原因 |
+
+`validated` 表示已有范围明确的验证证据，不代表适用于所有任务、模型或客户端。
+
+## 安装与多设备使用
+
+GitHub 保存的是 Skill 源文件。各客户端的安装入口、扫描目录、权限和工具能力由客户端决定；将仓库克隆到电脑后，仍需按目标客户端的规则安装所需 Skill。
+
+建议以这个仓库作为维护源：家中和公司的电脑先拉取最新提交，再更新本机所需 Skill。若在安装目录修改内容，应把有效改动回收到仓库，避免多个副本长期分叉。
+
+每个 Skill 尽量自带运行所需的参考资料和脚本。安装包内引用使用相对路径；仓库维护说明和验证记录保留在 `docs/`，按需查阅。
+
+## 打包与发布
+
+本框架不自动安装或发布 Skill。需要发布时，先完成结构检查、实际验证和版本登记，再为目标 Skill 单独打包。
+
+下面以已经存在的 `aaa-example` 为例。打包前整理其目录，保留所需文件；命令生成的 ZIP 含一个 `aaa-example/` 顶层文件夹。
+
+```bash
+python -c "from pathlib import Path; from shutil import make_archive; Path('dist').mkdir(exist_ok=True); print(make_archive('dist/aaa-example-v0.1.0', 'zip', root_dir='skills', base_dir='aaa-example'))"
+python -m zipfile -l dist/aaa-example-v0.1.0.zip
+```
+
+核对列表中有 `aaa-example/SKILL.md` 和全部必需资源，再按照目标客户端要求检查 ZIP 目录层级。发布标签建议为 `aaa-example/v0.1.0`；在 GitHub Releases 中填写该 Skill 的变更与限制，并上传独立 ZIP 附件。
+
+GitHub 自动生成的 **Source code ZIP** 对应该标签时的整个仓库；单个 Skill 的安装包使用另外上传的 ZIP 附件。仓库通常只提交源文件，`dist/` 中的生成包不重复入库。
+
+迁入第三方或改编 Skill 时，保留明确的来源和原有授权说明。
+
+## 参考规范
+
+- [Agent Skills 格式规范](https://agentskills.io/specification)
+- [GitHub Releases 说明](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
