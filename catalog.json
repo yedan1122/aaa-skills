@@ -1,4 +1,67 @@
 {
   "schema_version": 1,
-  "skills": []
+  "skills": [
+    {
+      "id": "aaa-engineering-reasoning-v1-0-0",
+      "display_name": "AAA_工程推理_v1.0.0",
+      "version": "1.0.0",
+      "source_version": "1.0.0",
+      "version_origin": "declared",
+      "category": "engineering",
+      "status": "experimental",
+      "path": "skills/aaa-engineering-reasoning-v1-0-0",
+      "summary": "从模糊工程目标推导项目治理、架构与代码决策，并明确执行和验证依据。",
+      "source_manifest": "docs/imports/2026-12-11-installed-aaa.manifest.json"
+    },
+    {
+      "id": "aaa-game-workflow-v2",
+      "display_name": "AAA_游戏研发_v2.0.0",
+      "version": "2.0.0",
+      "source_version": "2.0.0",
+      "version_origin": "declared",
+      "category": "game-development",
+      "status": "experimental",
+      "path": "skills/aaa-game-workflow-v2",
+      "summary": "从游戏分析、机制逆向推进到玩家体验设计、垂直切片实现与验收。",
+      "source_manifest": "docs/imports/2026-12-11-installed-aaa.manifest.json"
+    },
+    {
+      "id": "aaa-interaction-design-reasoning-v1",
+      "display_name": "AAA_交互设计推理_v1.0.0",
+      "version": "1.0.0",
+      "source_version": "1.0.0",
+      "version_origin": "declared",
+      "category": "interaction-design",
+      "status": "experimental",
+      "path": "skills/aaa-interaction-design-reasoning-v1",
+      "summary": "从模糊体验诉求推导交互原理、人机分工、方案取舍和改选条件。",
+      "source_manifest": "docs/imports/2026-12-11-installed-aaa.manifest.json"
+    },
+    {
+      "id": "aaa-art-direction-reasoning-v1",
+      "display_name": "AAA_美术指导推理_v1.0.1",
+      "version": "1.0.1",
+      "source_version": "1.0.1",
+      "version_origin": "declared",
+      "category": "art-direction",
+      "status": "experimental",
+      "path": "skills/aaa-art-direction-reasoning-v1",
+      "summary": "从参考与感受词提炼视觉关系，指导系列风格、素材、纹理和评图。",
+      "source_manifest": "docs/imports/2026-12-11-installed-aaa.manifest.json"
+    },
+    {
+      "id": "threejs-aaa-vfx-builder",
+      "display_name": "Three.js AAA VFX Builder",
+      "version": "0.0.0+snapshot.20261211.5094b56c",
+      "source_version": null,
+      "version_origin": "installed-snapshot",
+      "category": "vfx",
+      "status": "experimental",
+      "path": "skills/threejs-aaa-vfx-builder",
+      "summary": "设计并实现 Three.js 实时特效、时序、Shader、拖尾与光学后处理。",
+      "source_manifest": "docs/imports/2026-12-11-installed-aaa.manifest.json",
+      "license": "MIT",
+      "attribution": "Copyright (c) 2026 Majid Manzarpour; preserved from the installed LICENSE."
+    }
+  ]
 }

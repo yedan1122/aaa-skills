@@ -1,0 +1,13 @@
+interface:
+  display_name: AAA_交互设计推理_v1.0.0
+  short_description: 从模糊意图推导工具的人机分工，比较体验取舍并说明何时应改变推荐。
+  default_prompt: 用 $aaa-interaction-design-reasoning-v1 分析这个工具想改善的体验，比较交互方向，给出推荐和会让你改选的条件。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

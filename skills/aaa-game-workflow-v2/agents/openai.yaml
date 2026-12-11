@@ -1,0 +1,13 @@
+interface:
+  display_name: aaa game development workflow v2
+  short_description: 面向游戏研发的完整工作流。用于游戏分析、对标逆向、玩法与系统设计、玩家体验架构、设计规格、原型实现和验证复盘。尤其适用于用户用模糊自然语言提出游戏制作目标、要求制作可玩的手机/HTML
+    游戏，或要求把对标游戏转化为自身项目方案的任务。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

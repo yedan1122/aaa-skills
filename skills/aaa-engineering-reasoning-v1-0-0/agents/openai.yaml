@@ -1,0 +1,13 @@
+interface:
+  display_name: AAA_工程推理_v1.0.0
+  short_description: 工程项目治理、架构与代码研发的顶层推理、决策和验证
+  default_prompt: 使用 $aaa-engineering-reasoning-v1-0-0，根据我的工程目标判断问题本质、合适的抽象层级、取舍和验证依据，并按授权完成任务。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

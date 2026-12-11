@@ -6,7 +6,17 @@
 
 ## 当前状态
 
-仓库基础框架已建立，**当前收录 0 个正式 Skill**。现有个人 Skill 将在核对源文件与版本后逐个迁入；模板与示例不计入已收录技能。
+**当前收录 5 个 Skill，覆盖 5 个分类。** 2026-12-11 从当前已安装的 AAA 相关 Skill 完整迁入，共保留 43 个源文件。每个包的技术标识、入口内容、图标、参考资料和原有测试资料均按安装源保存。
+
+| 分类 | Skill | 来源版本 |
+| --- | --- | --- |
+| 工程研发 | [AAA_工程推理](skills/aaa-engineering-reasoning-v1-0-0/SKILL.md) | 1.0.0 |
+| 游戏开发 | [AAA_游戏研发](skills/aaa-game-workflow-v2/SKILL.md) | 2.0.0 |
+| 交互设计 | [AAA_交互设计推理](skills/aaa-interaction-design-reasoning-v1/SKILL.md) | 1.0.0 |
+| 美术指导 | [AAA_美术指导推理](skills/aaa-art-direction-reasoning-v1/SKILL.md) | 1.0.1 |
+| 特效与 TA | [Three.js AAA VFX Builder](skills/threejs-aaa-vfx-builder/SKILL.md) | 源版本未声明，按安装快照保存 |
+
+5 项当前均登记为 `experimental`，表示已收录、待在本仓库归集效果验证证据。本次已完成源文件一致性与结构检查，详见[迁入记录](docs/imports/2026-12-11-installed-aaa.md)。
 
 ## 快速入口
 
@@ -39,7 +49,7 @@
 | `skills/` | 已收录 Skill 的源文件，每个 Skill 一个目录 |
 | `catalog.json` | 技能索引：名称、版本、分类、状态与源文件位置 |
 | `templates/` | 编写与验证模板；使用 `.template` 后缀区分 Skill 草稿模板 |
-| `docs/` | 维护指南、版本约定与验证记录 |
+| `docs/` | 维护指南、版本约定、迁入清单与验证记录 |
 | `scripts/` | 仓库结构检查工具 |
 | `.github/` | 自动结构检查、反馈表单与 PR 模板 |
 
@@ -70,7 +80,7 @@ python scripts/validate_skills.py
 
 ## 来源与授权
 
-保留各 Skill 原有的作者、来源与许可证声明。仓库统一许可证尚未指定，单个 Skill 的授权信息以其明确声明为准。
+保留各 Skill 原有的作者、来源与许可证声明。Three.js AAA VFX Builder 保留原作者 Majid Manzarpour 的 [MIT 许可证](skills/threejs-aaa-vfx-builder/LICENSE)。仓库统一许可证尚未指定，其他 Skill 的授权信息以其明确声明为准。
 
 ## 参考
 

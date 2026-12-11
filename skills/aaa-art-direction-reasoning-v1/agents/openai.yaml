@@ -1,0 +1,13 @@
+interface:
+  display_name: AAA_美术指导推理_v1.0.1
+  short_description: 从模糊诉求判断美术意图，提炼系列风格，指导生图、纹理设计与改图评审
+  default_prompt: 用 $aaa-art-direction-reasoning-v1 根据参考图和素材用途判断该改什么、该保留什么，给我一条可直接生图的提示词。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

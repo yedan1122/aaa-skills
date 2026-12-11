@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "import_date": "2026-12-11",
+  "source_kind": "currently-installed-personal-skills",
+  "scope": "AAA-prefixed skills and Three.js AAA VFX Builder",
+  "snapshot_hash_method": "SHA-256 of sorted UTF-8 lines: relative_path + NUL + file_sha256 + LF. File hashes use the original raw bytes.",
+  "skills": [
+    {
+      "id": "aaa-engineering-reasoning-v1-0-0",
+      "display_name": "AAA_工程推理_v1.0.0",
+      "installed_display_name": "AAA_工程推理_v1.0.0",
+      "version": "1.0.0",
+      "source_version": "1.0.0",
+      "version_origin": "declared",
+      "category": "engineering",
+      "path": "skills/aaa-engineering-reasoning-v1-0-0",
+      "snapshot_sha256": "62cb6671ad658ac8b5f9ca3c0c3fc17d4ea47c867a2054a82bcc3c1a707d809e",
+      "file_count": 15,
+      "total_bytes": 52874,
+      "files": [
+        {
+          "path": "CHANGELOG.md",
+          "bytes": 461,
+          "sha256": "33fe7cf9101316ae713c0b81dc4679975eb3b27a815ab36b9df21fa0fe8858a3"
+        },
+        {
+          "path": "README.md",
+          "bytes": 2428,
+          "sha256": "f6710b2a0ce256f9354c054efe041f906debfc68ff673cfa74a71fedf4d769dd"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 11790,
+          "sha256": "8b2979f833e91b1238527eae5aa7fbef79873f22d3c913d00d56d245c6e134d5"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 484,
+          "sha256": "9da00bee42a4012bedd8d660dd0c190f36c138139e930a86098ebbc425902c11"
+        },
+        {
+          "path": "assets/decision-record.md",
+          "bytes": 1158,
+          "sha256": "23adcb6a74792893d8331699f21549cea4dbbd7558e3807701802318801971ce"
+        },
+        {
+          "path": "assets/icon.svg",
+          "bytes": 420,
+          "sha256": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b"
+        },
+        {
+          "path": "references/abstraction.md",
+          "bytes": 4024,
+          "sha256": "0a6bca877c74488f5cb19ddcbd4231e6d37ecbc2ba08b8f209bdcdf373ff65b6"
+        },
+        {
+          "path": "references/architecture.md",
+          "bytes": 2846,
+          "sha256": "8ef0d6d4ff5ca7b9ffb377c59c7207b7593373ab81d53bf49f0172004cce7d84"
+        },
+        {
+          "path": "references/evidence.md",
+          "bytes": 3385,
+          "sha256": "065c73ae16785c2c5cfe8af04cac6d2d985452b098ab60a46d2b0ef6cda21505"
+        },
+        {
+          "path": "references/programming.md",
+          "bytes": 4339,
+          "sha256": "276df569be6695d3b3db5e27a2c2a55809bf4f7688bcf31be0f0af0dbe64d620"
+        },
+        {
+          "path": "references/project-governance.md",
+          "bytes": 3578,
+          "sha256": "4cb67107ae9e1226520c345d796d4a3eae08e08f3fc031885fc5dfad4735ec1c"
+        },
+        {
+          "path": "references/sources.md",
+          "bytes": 4008,
+          "sha256": "67e43ffedbcaa9b57d02390603ba72526e84880135059d40d179f41a3e3e3337"
+        },
+        {
+          "path": "tests/cases.json",
+          "bytes": 9264,
+          "sha256": "37fe84d663c78cbb8189a577bb9bc2b4016ea127a6e692071c121778ccf15625"
+        },
+        {
+          "path": "tests/evaluation.md",
+          "bytes": 3978,
+          "sha256": "ccbc63f13b55391655fc24dcf66c44e0a4f9fab7a5d90a5b1167ab8a97207cdb"
+        },
+        {
+          "path": "tests/validation.json",
+          "bytes": 711,
+          "sha256": "90ef475118f78bce592572223d927e0997d38cd2187ed334b859481a25156033"
+        }
+      ]
+    },
+    {
+      "id": "aaa-game-workflow-v2",
+      "display_name": "AAA_游戏研发_v2.0.0",
+      "installed_display_name": "aaa game development workflow v2",
+      "version": "2.0.0",
+      "source_version": "2.0.0",
+      "version_origin": "declared",
+      "category": "game-development",
+      "path": "skills/aaa-game-workflow-v2",
+      "snapshot_sha256": "ed53c136d67c89b7573c83bd99e8c4a6992dd107d9a8b4ae860b247205a694de",
+      "file_count": 9,
+      "total_bytes": 31289,
+      "files": [
+        {
+          "path": "CHANGELOG.md",
+          "bytes": 542,
+          "sha256": "4f815063da8c37990e34afb9655fb88829b52563cd0200b99aecd7bcc3c0854e"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 21172,
+          "sha256": "fb253de41cbed2c1f4000d921bbb2d9831bfe46bcbafdb5d086fa476077db987"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 579,
+          "sha256": "26429d18eb55ab86d49906873c02a1c1a89d1bc496eab4ad1c00e415a2089997"
+        },
+        {
+          "path": "assets/icon.svg",
+          "bytes": 1210,
+          "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+        },
+        {
+          "path": "references/evidence-and-preregistration.md",
+          "bytes": 1558,
+          "sha256": "725e4a3f873d0ff7294db9b2eedef9cad1cef586a5091894d2ea866c489a8b48"
+        },
+        {
+          "path": "references/product-experience-acceptance.md",
+          "bytes": 2125,
+          "sha256": "1881837545c461bc8777ad3c1b137f0640ff2687fc408343df1f0567607ea406"
+        },
+        {
+          "path": "templates/task-brief.md",
+          "bytes": 700,
+          "sha256": "b383936e3ea34ffb4b1ece4eef39ebe03e45a468ca8ed9b31a26fc390b567ba3"
+        },
+        {
+          "path": "templates/vertical-slice-acceptance.md",
+          "bytes": 687,
+          "sha256": "776a224f7086fb4ce984db1a98a79b3e169a99ad054cd3a9b6ee467d5b5b0b60"
+        },
+        {
+          "path": "tests/regression-tests.md",
+          "bytes": 2716,
+          "sha256": "c849a75905982a052c93b6e6783d30629c4262a2ee3ae58a21eab47f68a68327"
+        }
+      ]
+    },
+    {
+      "id": "aaa-interaction-design-reasoning-v1",
+      "display_name": "AAA_交互设计推理_v1.0.0",
+      "installed_display_name": "AAA_交互设计推理_v1.0.0",
+      "version": "1.0.0",
+      "source_version": "1.0.0",
+      "version_origin": "declared",
+      "category": "interaction-design",
+      "path": "skills/aaa-interaction-design-reasoning-v1",
+      "snapshot_sha256": "68fe22fc8a95b40430f891412cf6e745c0e2739f6a8f1bdd5b4b6f4f8afc653a",
+      "file_count": 3,
+      "total_bytes": 7479,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 4066,
+          "sha256": "476817dc219c713a499fcab6cbeaa2ab2f0473621050df56a495df206273bc45"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 491,
+          "sha256": "d8181141f34fa4570a1a49975807a9df7d871ef445b7fa6037fffed6287c72eb"
+        },
+        {
+          "path": "assets/icon.svg",
+          "bytes": 2922,
+          "sha256": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4"
+        }
+      ]
+    },
+    {
+      "id": "aaa-art-direction-reasoning-v1",
+      "display_name": "AAA_美术指导推理_v1.0.1",
+      "installed_display_name": "AAA_美术指导推理_v1.0.1",
+      "version": "1.0.1",
+      "source_version": "1.0.1",
+      "version_origin": "declared",
+      "category": "art-direction",
+      "path": "skills/aaa-art-direction-reasoning-v1",
+      "snapshot_sha256": "8cac2bb46ef80de1ce3516d5fd7ae7afb88637c660a98fa5d44c69c5b2a003a0",
+      "file_count": 3,
+      "total_bytes": 7925,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 6217,
+          "sha256": "1842ea884af8c26499a800f49e478bb2acdbc4b3b1c9de4caffe93810d23843b"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 498,
+          "sha256": "fc1004dbe15daf6fd1b829eb15fa9b82d75e3bda2cf234c7faf6aa2c08282bee"
+        },
+        {
+          "path": "assets/icon.svg",
+          "bytes": 1210,
+          "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+        }
+      ]
+    },
+    {
+      "id": "threejs-aaa-vfx-builder",
+      "display_name": "Three.js AAA VFX Builder",
+      "installed_display_name": "Three.js AAA VFX Builder",
+      "version": "0.0.0+snapshot.20261211.5094b56c",
+      "source_version": null,
+      "version_origin": "installed-snapshot",
+      "category": "vfx",
+      "path": "skills/threejs-aaa-vfx-builder",
+      "snapshot_sha256": "5094b56cc98ca67d7f0f6c88e73b0229d17b3357b77d7576d6169e5415956f5e",
+      "file_count": 13,
+      "total_bytes": 97870,
+      "files": [
+        {
+          "path": "LICENSE",
+          "bytes": 1073,
+          "sha256": "306512561953da83863404efe11ba8845c6a7cf47a8744321c7cbd67f9944304"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 8985,
+          "sha256": "58347477b4cf010670e63bb3fe0b2bd17d726303f8244a6dd115c628f0b40462"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 492,
+          "sha256": "a5ac04c4b79a256ed499e1b779686e0d2b0e8af07a6bedb221a7867a270800b3"
+        },
+        {
+          "path": "assets/icon.svg",
+          "bytes": 786,
+          "sha256": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d"
+        },
+        {
+          "path": "assets/vfx-kit/ImpactPostPass.ts",
+          "bytes": 11214,
+          "sha256": "a59ab54cb3ada3a970b206ed92fa6b3c04dca93aabe24ca8ad5dcbf31fcdc306"
+        },
+        {
+          "path": "assets/vfx-kit/ProceduralVfxTextures.ts",
+          "bytes": 8586,
+          "sha256": "b44e911fe98cf873dfe87cce196b7e8dadd5f5c6eb244e99f0e704dab7176035"
+        },
+        {
+          "path": "assets/vfx-kit/VfxGeometry.ts",
+          "bytes": 15929,
+          "sha256": "75df0cc0ef0830d246572d9ea667be299f2b8f2f441f9e6ba5e49f97445efbf4"
+        },
+        {
+          "path": "assets/vfx-kit/VfxShaders.ts",
+          "bytes": 19760,
+          "sha256": "e4bf8d34284b548383f08746cd201af50e5660e04d2c02ea4683a268252b6149"
+        },
+        {
+          "path": "assets/vfx-kit/VfxTimeline.ts",
+          "bytes": 2841,
+          "sha256": "33fed0e78154a15729b950cb69444cfa93b6e2189c944aed94b855dd161dae0f"
+        },
+        {
+          "path": "assets/vfx-kit/index.ts",
+          "bytes": 167,
+          "sha256": "5a46372e33e14dfa42185d6e12698ff31deb44cc5b3478bcab2b4d5b8543316d"
+        },
+        {
+          "path": "references/vfx-architecture.md",
+          "bytes": 11914,
+          "sha256": "7ac4d78eb5394f4d3dd00c0a7aa7086f9da45e5c8c6eaf80c11b2a43087c7f02"
+        },
+        {
+          "path": "references/vfx-geometry-and-motion.md",
+          "bytes": 7065,
+          "sha256": "01339f324da6001dd0e7408c0b02fab3f8d2e158a4b893b5bed0bf3bdf8cb396"
+        },
+        {
+          "path": "references/vfx-shaders-and-textures.md",
+          "bytes": 9058,
+          "sha256": "06076965d4166f56e9835204897afe296b43ffe56968a591d06da03adf94b508"
+        }
+      ]
+    }
+  ]
+}

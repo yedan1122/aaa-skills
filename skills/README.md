@@ -1,23 +1,71 @@
 # 技能目录
 
-**当前收录：0 个正式 Skill。**
+**当前收录：5 个 Skill，5 个分类。** 这一批来自 2026-12-11 的活动安装源，共保存 43 个源文件。
 
-新仓库的管理框架已经建立。已有 Skill 将在确认源文件、版本与用途后逐个迁入；这里仅展示实际收录的技能。
+| 分类 | 数量 | 入口 |
+| --- | --- | --- |
+| 工程研发 | 1 | [工程推理](#工程研发) |
+| 游戏开发 | 1 | [游戏研发](#游戏开发) |
+| 交互设计 | 1 | [交互设计推理](#交互设计) |
+| 美术指导 | 1 | [美术指导推理](#美术指导) |
+| 特效与 TA | 1 | [Three.js AAA VFX Builder](#特效与-ta) |
 
-| 名称 | 标识 | 版本 | 分类 | 状态 | 入口 |
-| --- | --- | --- | --- | --- | --- |
+分类在本页与 [catalog.json](../catalog.json) 中维护，每个 Skill 源文件保持一个独立目录。技术标识沿用当前安装包中的 `name`。
 
-机器可读索引见 [catalog.json](../catalog.json)。新增 Skill 时同步更新该索引与本页，不把计划中的技能或模板登记为现有内容。
+## 工程研发
 
-## 状态说明
+| 名称 | 来源版本 | 状态 | 源文件 |
+| --- | --- | --- | --- |
+| AAA_工程推理_v1.0.0 | 1.0.0 | `experimental` | [打开 Skill](aaa-engineering-reasoning-v1-0-0/SKILL.md) |
+
+从模糊工程目标推导项目治理、架构与代码决策，并明确执行和验证依据。技术标识：`aaa-engineering-reasoning-v1-0-0`。已收录 15 个文件，包括参考资料、决策模板及原有测试资料。
+
+## 游戏开发
+
+| 名称 | 来源版本 | 状态 | 源文件 |
+| --- | --- | --- | --- |
+| AAA_游戏研发_v2.0.0 | 2.0.0 | `experimental` | [打开 Skill](aaa-game-workflow-v2/SKILL.md) |
+
+从游戏分析、机制逆向推进到玩家体验设计、垂直切片实现与验收。技术标识：`aaa-game-workflow-v2`。已收录 9 个文件；来源包的英文客户端展示名完整保留，目录采用入口正文中的中文名称。
+
+## 交互设计
+
+| 名称 | 来源版本 | 状态 | 源文件 |
+| --- | --- | --- | --- |
+| AAA_交互设计推理_v1.0.0 | 1.0.0 | `experimental` | [打开 Skill](aaa-interaction-design-reasoning-v1/SKILL.md) |
+
+从模糊体验诉求推导交互原理、人机分工、方案取舍和改选条件。技术标识：`aaa-interaction-design-reasoning-v1`。已收录入口、客户端配置与图标，共 3 个文件。
+
+## 美术指导
+
+| 名称 | 来源版本 | 状态 | 源文件 |
+| --- | --- | --- | --- |
+| AAA_美术指导推理_v1.0.1 | 1.0.1 | `experimental` | [打开 Skill](aaa-art-direction-reasoning-v1/SKILL.md) |
+
+从参考与感受词提炼视觉关系，指导系列风格、素材、纹理和评图。技术标识：`aaa-art-direction-reasoning-v1`。已收录 3 个文件；按当前已安装的 **1.0.1** 记录版本。
+
+## 特效与 TA
+
+| 名称 | 来源版本 | 状态 | 源文件 |
+| --- | --- | --- | --- |
+| Three.js AAA VFX Builder | 未声明；按安装快照保存 | `experimental` | [打开 Skill](threejs-aaa-vfx-builder/SKILL.md) |
+
+设计并实现 Three.js 实时特效、时序、Shader、拖尾与光学后处理。技术标识：`threejs-aaa-vfx-builder`。已收录 13 个文件，包括 6 个 TypeScript 源模块、参考文档、图标和原 [MIT 许可证](threejs-aaa-vfx-builder/LICENSE)。原作者署名为 Majid Manzarpour。
+
+仓库快照标识为 `0.0.0+snapshot.20261211.5094b56c`，仅用于追溯本次安装源，不表示作者正式发布了该版本。运行源模块需由目标工程提供 Three.js；包内提及的其他 Skill 属于可选协作项。
+
+## 状态与维护
 
 | 状态 | 含义 |
 | --- | --- |
 | `draft` | 已收录草稿，仍在整理 |
-| `experimental` | 可用于试验，效果仍需验证 |
+| `experimental` | 可用于试验，效果证据和适用边界仍需归集 |
 | `validated` | 已有可核对的实际案例记录；适用边界见报告 |
 | `deprecated` | 保留供追溯，已不作为当前推荐版本 |
 
-结构检查通过不自动改变状态。`validated` 条目应在索引中填写 `evidence`，指向 `docs/validation/` 中的真实验证报告。
+本次完成迁入完整性与结构检查，未重新执行 Skill 的业务任务；原有测试用例或静态验证结果不会自动把状态改为 `validated`。
 
-新增与迁入步骤见[维护指南](../docs/maintenance.md)，编写起点见[模板说明](../templates/README.md)。
+- [迁入记录与来源说明](../docs/imports/2026-12-11-installed-aaa.md)
+- [逐文件 SHA-256 清单](../docs/imports/2026-12-11-installed-aaa.manifest.json)
+- [新增、更新和发布指南](../docs/maintenance.md)
+- [验证记录说明](../docs/validation/README.md)
