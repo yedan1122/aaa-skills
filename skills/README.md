@@ -12,15 +12,15 @@
 | 通用方法 | 1 | [专业推理转化](#通用方法) |
 | 游戏音频 | 1 | [游戏音频设计与评审推理](#游戏音频) |
 
-分类在本页与 [catalog.json](../catalog.json) 中维护，每个 Skill 保持独立目录。技术标识沿用当前安装包真实的 `name`；本轮源包已更换的四个技术标识及历史版本入口见[更新记录](../docs/imports/2026-12-13-installed-aaa-update.md)。
+分类在本页与 [catalog.json](../catalog.json) 中维护，每个 Skill 保持独立目录。技术标识沿用当前安装包真实的 `name`；首批四个技术标识的迁移见[更新记录](../docs/imports/2026-12-13-installed-aaa-update.md)，工程推理的后续迁移见[补充记录](../docs/imports/2026-12-13-engineering-1.1.0.md)。
 
 ## 工程研发
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_工程推理_v1.0.0 | 1.0.0 | `experimental` | [打开 Skill](aaa-engineering-reasoning-v1-0-0/SKILL.md) |
+| AAA_工程推理_v1.1.0 | 1.1.0 | `experimental` | [打开 Skill](aaa-engineering-reasoning-v1-1-0/SKILL.md) |
 
-从模糊工程目标推导项目治理、架构与代码决策，并明确执行和验证依据。 技术标识：`aaa-engineering-reasoning-v1-0-0`。当前包含 14 个与安装源一致的非图标文件。
+从工程目标、参考行为与证据恢复关键结构，设计系统并交付开发、测试和验收要求。 技术标识：`aaa-engineering-reasoning-v1-1-0`。当前包含 15 个与安装源一致的非图标文件。
 
 ## 游戏开发
 
@@ -85,6 +85,7 @@
 
 本轮完成迁入完整性与结构检查，未重新执行 Skill 的业务任务；来源包已有测试用例或静态记录不会自动把状态改为 `validated`。
 
+- [2026-12-13 工程推理 1.1.0 补充记录](../docs/imports/2026-12-13-engineering-1.1.0.md) / [源文件清单](../docs/imports/2026-12-13-engineering-1.1.0.manifest.json)
 - [2026-12-13 更新记录与标识映射](../docs/imports/2026-12-13-installed-aaa-update.md) / [非图标源文件 SHA-256 清单](../docs/imports/2026-12-13-installed-aaa-update.manifest.json)
 - [2026-12-11 历史迁入记录](../docs/imports/2026-12-11-installed-aaa.md) / [历史清单](../docs/imports/2026-12-11-installed-aaa.manifest.json)
 - [2026-12-12 专业推理转化历史迁入记录](../docs/imports/2026-12-12-professional-reasoning-translation.md) / [历史清单](../docs/imports/2026-12-12-professional-reasoning-translation.manifest.json)

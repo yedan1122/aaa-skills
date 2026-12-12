@@ -12,7 +12,7 @@
 
 | 分类 | Skill | 来源版本 | 版本依据 | 文件数 |
 | --- | --- | --- | --- | ---: |
-| 工程研发 | [AAA_工程推理](../../skills/aaa-engineering-reasoning-v1-0-0/SKILL.md) | 1.0.0 | `metadata.version`、标题和客户端展示名一致 | 15 |
+| 工程研发 | [AAA_工程推理](https://github.com/yedan1122/aaa-skills/blob/a36870af59e0e1a1659610efbb066ab1160637c1/skills/aaa-engineering-reasoning-v1-0-0/SKILL.md) | 1.0.0 | `metadata.version`、标题和客户端展示名一致 | 15 |
 | 游戏开发 | [AAA_游戏研发](https://github.com/yedan1122/aaa-skills/blob/67f5778d8351aaec56aa78c412b3ebb56bfe8150/skills/aaa-game-workflow-v2/SKILL.md) | 2.0.0 | 入口标题与原 CHANGELOG 一致 | 9 |
 | 交互设计 | [AAA_交互设计推理](https://github.com/yedan1122/aaa-skills/blob/67f5778d8351aaec56aa78c412b3ebb56bfe8150/skills/aaa-interaction-design-reasoning-v1/SKILL.md) | 1.0.0 | 入口标题与客户端展示名一致 | 3 |
 | 美术指导 | [AAA_美术指导推理](https://github.com/yedan1122/aaa-skills/blob/67f5778d8351aaec56aa78c412b3ebb56bfe8150/skills/aaa-art-direction-reasoning-v1/SKILL.md) | 1.0.1 | 当前入口标题与客户端展示名一致 | 3 |

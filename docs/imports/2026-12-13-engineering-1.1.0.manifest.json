@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "kind": "installed-skill-update",
+  "source": "Current active installed engineering Skill; source bytes read directly.",
+  "previous_repository_commit": "a36870af59e0e1a1659610efbb066ab1160637c1",
+  "previous_id": "aaa-engineering-reasoning-v1-0-0",
+  "previous_version": "1.0.0",
+  "id": "aaa-engineering-reasoning-v1-1-0",
+  "source_version": "1.1.0",
+  "source_file_count": 16,
+  "source_non_icon_file_count": 15,
+  "source_non_icon_bytes": 67924,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 9434,
+      "sha256": "b2b4d32ec6b54625ad04d35350a0ea0d35ef58b7de124094df44f29dc364e6f8"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "bytes": 511,
+      "sha256": "68557908a6b120c54280de580d3747b2a1d27f9a47c7c8265e257c9d7733e83e"
+    },
+    {
+      "path": "assets/decision-record.md",
+      "bytes": 1627,
+      "sha256": "d10f7fbbf338480b9c2a0956a1283f7291e91a409d1020620a6bb3fd4937150a"
+    },
+    {
+      "path": "references/abstraction.md",
+      "bytes": 3980,
+      "sha256": "65ec1d08c687d6a8f1509b1ea0eb84620ce6708bd887662a3ae1a38d50b9756e"
+    },
+    {
+      "path": "references/architecture.md",
+      "bytes": 3103,
+      "sha256": "4b77ae8c100efef7e52125b117b4091f9e300b1485c180bf6b75dfd88a94efb9"
+    },
+    {
+      "path": "references/evidence.md",
+      "bytes": 3851,
+      "sha256": "ea33e02ae371f138300eb9f6738b81dfb7d174e775753d4a8340c4268ab4b791"
+    },
+    {
+      "path": "references/handoff.md",
+      "bytes": 3055,
+      "sha256": "6ca167a8d0d8e76a32fe54fe0bc1fe42c058671a3210c2c54cc8128b6efe7f4f"
+    },
+    {
+      "path": "references/programming.md",
+      "bytes": 4623,
+      "sha256": "9bda3cbe7769a9876c54300ef414a3f952ef68498c1850630ef3eafaf7963592"
+    },
+    {
+      "path": "references/project-governance.md",
+      "bytes": 4242,
+      "sha256": "541458586f99b0f00f06d3598d5fe25bb0dc00666f28b82697668f0e5c96c914"
+    },
+    {
+      "path": "references/reverse.md",
+      "bytes": 4547,
+      "sha256": "ece885f8d2ddda69b57bc18053e7793dced19fd38eac2026eb85e34b0d9cc0cf"
+    },
+    {
+      "path": "references/sources.md",
+      "bytes": 4362,
+      "sha256": "5982f0420a7bb3bda1dcfd84e5966925e29d329ab9c2b0b50fa489e21137f254"
+    },
+    {
+      "path": "references/system-design.md",
+      "bytes": 4375,
+      "sha256": "4d1efcd0038d71e709f1bf6fcc774275050eae7c6b352c975e141e5cabb1dcd4"
+    },
+    {
+      "path": "tests/cases.json",
+      "bytes": 14252,
+      "sha256": "d9974b3acfb07a20c6fc8db369c79d9f1f369d57f2010962af0197121b525fbe"
+    },
+    {
+      "path": "tests/evaluation.md",
+      "bytes": 5258,
+      "sha256": "6f22a9b6c731fdfa809b55d782303ee220bc5883a048361a468037cc59a9240b"
+    },
+    {
+      "path": "tests/validation.json",
+      "bytes": 704,
+      "sha256": "f59377935cd7a9e2a0d56a5f98d36b3702c991c56344165cb85e2b82273cd74c"
+    }
+  ],
+  "source_icon": {
+    "path": "assets/icon.svg",
+    "bytes": 420,
+    "sha256": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b"
+  },
+  "icon_policy": {
+    "authority": "repository",
+    "baseline_commit": "a36870af59e0e1a1659610efbb066ab1160637c1",
+    "baseline_path": "skills/aaa-engineering-reasoning-v1-0-0/assets",
+    "preserved_files": [
+      {
+        "path": "assets/icon.svg",
+        "bytes": 582,
+        "sha256": "fb59e05e169a33ca3cfa9fdb4cc9bec4f042368839f1d891171a26420d04b5a1"
+      },
+      {
+        "path": "assets/icon-aaa-v1-128.png",
+        "bytes": 2354,
+        "sha256": "3c3842e9e6e3daaeedb9ac82c81f5a602ee56d1af0ff6dd0c19679bf15bc0c0d"
+      },
+      {
+        "path": "assets/icon-legacy-before-aaa-v1.svg",
+        "bytes": 420,
+        "sha256": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b"
+      }
+    ]
+  },
+  "added_source_files": [
+    "references/handoff.md",
+    "references/reverse.md",
+    "references/system-design.md"
+  ],
+  "removed_source_files": [
+    "CHANGELOG.md",
+    "README.md"
+  ],
+  "status": "experimental",
+  "validation_scope": "Copy integrity, references, metadata and repository structure; no business behavior reevaluation."
+}

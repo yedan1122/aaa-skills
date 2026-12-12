@@ -2,6 +2,8 @@
 
 当前系列包含 **7 款图标**。2026-12-12 制作首批六款；2026-12-13 在保持原有六款 SVG、PNG 与历史图标字节完全一致的基础上，新增游戏音频图标，并将对应目录链接更新到已安装的新版本。
 
+同日工程推理更新为 1.1.0，图标入口随新目录迁移，七套图标内容保持原样。
+
 图标以仓库为维护来源。同步已安装 Skill 时，迁入新版内容并保留仓库图标资产。
 
 ![AAA 七款图标预览](aaa-icons-v1-seven-preview.png)
@@ -10,7 +12,7 @@
 
 | Skill | 图形 | 对应关系 | 文件 |
 | --- | --- | --- | --- |
-| 工程推理 | 架构模块 | 纵向树形与三个模块，表达系统组织、分解与架构关系。 | [SVG](../../skills/aaa-engineering-reasoning-v1-0-0/assets/icon.svg) · [PNG](../../skills/aaa-engineering-reasoning-v1-0-0/assets/icon-aaa-v1-128.png) |
+| 工程推理 | 架构模块 | 纵向树形与三个模块，表达系统组织、分解与架构关系。 | [SVG](../../skills/aaa-engineering-reasoning-v1-1-0/assets/icon.svg) · [PNG](../../skills/aaa-engineering-reasoning-v1-1-0/assets/icon-aaa-v1-128.png) |
 | 游戏研发 | 手柄 | 双握把和两个主要按键，表达可玩的游戏与体验实现。 | [SVG](../../skills/aaa-game-workflow-v2-1-0/assets/icon.svg) · [PNG](../../skills/aaa-game-workflow-v2-1-0/assets/icon-aaa-v1-128.png) |
 | 交互设计推理 | 鼠标指针 | 斜向指针与明确凹口，表达用户操作、控制与选择。 | [SVG](../../skills/aaa-interaction-design-reasoning-v1-1-0/assets/icon.svg) · [PNG](../../skills/aaa-interaction-design-reasoning-v1-1-0/assets/icon-aaa-v1-128.png) |
 | 美术指导推理 | 视觉之眼 | 横向眼形和菱形瞳心，表达视觉判断、风格与定调。 | [SVG](../../skills/aaa-art-direction-reasoning-v1-1-0/assets/icon.svg) · [PNG](../../skills/aaa-art-direction-reasoning-v1-1-0/assets/icon-aaa-v1-128.png) |
@@ -51,7 +53,7 @@
 
 这属于基于实际渲染图的静态视觉检查，不是用户识别率测试，也不代表 7 个 Skill 的行为效果已完成验证。原有 `experimental` 状态保留。
 
-已核对仓库文件引用、PNG 尺寸与透明通道，以及六款原图标未被安装包预设覆盖。当前资源哈希和旧路径映射见[七款图标清单](aaa-icons-v1-2026-12-13.manifest.json)。首批[六款图标清单](aaa-icons-v1.manifest.json)、原始迁入清单与六款预览保留其历史基线。
+已核对仓库文件引用、PNG 尺寸与透明通道，以及六款原图标未被安装包预设覆盖。当前资源哈希和旧路径映射见[当前七款图标清单](aaa-icons-v1-engineering-1.1.0.manifest.json)。此前[音频加入后的七款清单](aaa-icons-v1-2026-12-13.manifest.json)、首批[六款图标清单](aaa-icons-v1.manifest.json)、原始迁入清单与六款预览保留其历史基线。
 
 ## 维护来源与客户端显示
 
