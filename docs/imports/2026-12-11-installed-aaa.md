@@ -13,9 +13,9 @@
 | 分类 | Skill | 来源版本 | 版本依据 | 文件数 |
 | --- | --- | --- | --- | ---: |
 | 工程研发 | [AAA_工程推理](../../skills/aaa-engineering-reasoning-v1-0-0/SKILL.md) | 1.0.0 | `metadata.version`、标题和客户端展示名一致 | 15 |
-| 游戏开发 | [AAA_游戏研发](../../skills/aaa-game-workflow-v2/SKILL.md) | 2.0.0 | 入口标题与原 CHANGELOG 一致 | 9 |
-| 交互设计 | [AAA_交互设计推理](../../skills/aaa-interaction-design-reasoning-v1/SKILL.md) | 1.0.0 | 入口标题与客户端展示名一致 | 3 |
-| 美术指导 | [AAA_美术指导推理](../../skills/aaa-art-direction-reasoning-v1/SKILL.md) | 1.0.1 | 当前入口标题与客户端展示名一致 | 3 |
+| 游戏开发 | [AAA_游戏研发](https://github.com/yedan1122/aaa-skills/blob/67f5778d8351aaec56aa78c412b3ebb56bfe8150/skills/aaa-game-workflow-v2/SKILL.md) | 2.0.0 | 入口标题与原 CHANGELOG 一致 | 9 |
+| 交互设计 | [AAA_交互设计推理](https://github.com/yedan1122/aaa-skills/blob/67f5778d8351aaec56aa78c412b3ebb56bfe8150/skills/aaa-interaction-design-reasoning-v1/SKILL.md) | 1.0.0 | 入口标题与客户端展示名一致 | 3 |
+| 美术指导 | [AAA_美术指导推理](https://github.com/yedan1122/aaa-skills/blob/67f5778d8351aaec56aa78c412b3ebb56bfe8150/skills/aaa-art-direction-reasoning-v1/SKILL.md) | 1.0.1 | 当前入口标题与客户端展示名一致 | 3 |
 | 特效与 TA | [Three.js AAA VFX Builder](../../skills/threejs-aaa-vfx-builder/SKILL.md) | 未声明 | 全部包内资料未找到 Skill 版本字段，按安装快照标识 | 13 |
 
 Three.js 快照在索引中的版本为 `0.0.0+snapshot.20261211.5094b56c`，`source_version` 为 `null`，`version_origin` 为 `installed-snapshot`。这个编号只用于识别本次归档内容，不推断作者原始发布版本。

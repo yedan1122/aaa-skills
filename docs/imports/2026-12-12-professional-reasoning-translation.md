@@ -12,7 +12,7 @@
 
 | 项目 | 实际记录 |
 | --- | --- |
-| Skill | [AAA_专业推理转化_v1.0.0](../../skills/aaa-professional-reasoning-translation-v1-0-0/SKILL.md) |
+| Skill | [AAA_专业推理转化_v1.0.0](https://github.com/yedan1122/aaa-skills/blob/67f5778d8351aaec56aa78c412b3ebb56bfe8150/skills/aaa-professional-reasoning-translation-v1-0-0/SKILL.md) |
 | 技术标识 | `aaa-professional-reasoning-translation-v1-0-0` |
 | 分类 | 通用方法（`general`） |
 | 来源版本 | `1.0.0` |

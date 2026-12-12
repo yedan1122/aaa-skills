@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 32 32" role="img" aria-label="游戏音频设计与评审 — AAA Icons v1">
+  <title>游戏音频设计与评审 — AAA Icons v1</title>
+  <rect width="32" height="32" rx="7" fill="#151A23"/>
+  <path d="M6 18v-2a10 10 0 0 1 20 0v2" fill="none" stroke="#FFAB7A" stroke-width="3" stroke-linecap="round"/>
+  <rect x="4.5" y="17" width="5.5" height="10" rx="2.5" fill="#FFAB7A"/>
+  <rect x="22" y="17" width="5.5" height="10" rx="2.5" fill="#FFAB7A"/>
+  <rect x="12" y="19" width="2" height="5" rx="1" fill="#FFAB7A"/>
+  <rect x="15" y="16" width="2" height="9" rx="1" fill="#FFAB7A"/>
+  <rect x="18" y="19" width="2" height="5" rx="1" fill="#FFAB7A"/>
+</svg>

@@ -1,0 +1,352 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "kind": "installed-skill-update",
+  "source": "Current active installed Skill packages; source file contents read directly.",
+  "previous_repository_commit": "67f5778d8351aaec56aa78c412b3ebb56bfe8150",
+  "scope": {
+    "updated_skills": 4,
+    "added_skills": 1,
+    "source_files": 32,
+    "source_non_icon_files": 27,
+    "source_non_icon_bytes": 117676
+  },
+  "integrity_notes": [
+    "files records the exact source non-icon bytes and SHA-256 before any repository presentation overrides.",
+    "source_icon records the installed preset for provenance; it must not override established repository icons.",
+    "Four changed source names are retained as new active directory identifiers; old versions remain available at previous_repository_commit.",
+    "Source skills and their original references are not behaviorally re-evaluated during this import."
+  ],
+  "skills": [
+    {
+      "id": "aaa-game-workflow-v2-1-0",
+      "display_name": "AAA_游戏研发_v2.1.0",
+      "source_version": "2.1.0",
+      "source_file_count": 7,
+      "source_non_icon_file_count": 6,
+      "source_non_icon_bytes": 33646,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 24490,
+          "sha256": "c7d7c85ba788fc585e7f308f91179a9bdcc7773a2fa0b276b97cdf5f9e1a1dd4"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 489,
+          "sha256": "17bb309522315fb69f44bf130ee65b741c173432967b0eca18728e8a4de08594"
+        },
+        {
+          "path": "references/evidence-and-preregistration.md",
+          "bytes": 2962,
+          "sha256": "ecf8a1775cd243bd65929eceda2085b63ff16b40e28795df30dab8b0deb7fcbf"
+        },
+        {
+          "path": "references/product-experience-acceptance.md",
+          "bytes": 2805,
+          "sha256": "3ab13ae95141a29c1cefdeab4a3a67729409b6727dfbe2ddf34e7f65ea9f578a"
+        },
+        {
+          "path": "templates/task-brief.md",
+          "bytes": 1229,
+          "sha256": "4540de91a9d2454440758397b6f2b2b0fb1421857a0ba3f9b22ebfa41f3c6b58"
+        },
+        {
+          "path": "templates/vertical-slice-acceptance.md",
+          "bytes": 1671,
+          "sha256": "b67155af8c6a2ac77916655d1d7804c52eaeb04ab34ae3bff72434f3f6b76572"
+        }
+      ],
+      "source_icon": {
+        "path": "assets/icon.svg",
+        "bytes": 420,
+        "sha256": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b"
+      },
+      "previous_id": "aaa-game-workflow-v2",
+      "previous_version": "2.0.0",
+      "removed_source_files": [
+        "CHANGELOG.md",
+        "tests/regression-tests.md"
+      ],
+      "icon_policy": {
+        "authority": "repository",
+        "baseline_commit": "67f5778d8351aaec56aa78c412b3ebb56bfe8150",
+        "baseline_path": "skills/aaa-game-workflow-v2/assets",
+        "preserved_files": [
+          {
+            "path": "assets/icon.svg",
+            "bytes": 606,
+            "sha256": "55f9fecdb3bc6ff3dee07fff063d7bc4815632d0e15cd13ccfec3009cb922115"
+          },
+          {
+            "path": "assets/icon-aaa-v1-128.png",
+            "bytes": 3947,
+            "sha256": "df9e16d43539918d3f062a909900764e473af4574349432d69d863d3c8514d54"
+          },
+          {
+            "path": "assets/icon-legacy-before-aaa-v1.svg",
+            "bytes": 1210,
+            "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+          }
+        ]
+      },
+      "summary": "从本轮游戏问题选择最小充分范围，推进分析、设计与可玩体验，并核对交付版本的验收证据。",
+      "category": "game-development"
+    },
+    {
+      "id": "aaa-interaction-design-reasoning-v1-1-0",
+      "display_name": "AAA_交互设计推理_v1.1.0",
+      "source_version": "1.1.0",
+      "source_file_count": 3,
+      "source_non_icon_file_count": 2,
+      "source_non_icon_bytes": 6212,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 5726,
+          "sha256": "5e574265f2a7f5f5bcbce66fc02f9eb6c648be480a448675e30b07b13caa323a"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 486,
+          "sha256": "0e4798c8c669d2f3a8ea7b670d1f75cc3aa677363fb661ccb3afb0f0e5f05342"
+        }
+      ],
+      "source_icon": {
+        "path": "assets/icon.svg",
+        "bytes": 2922,
+        "sha256": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4"
+      },
+      "previous_id": "aaa-interaction-design-reasoning-v1",
+      "previous_version": "1.0.0",
+      "removed_source_files": [],
+      "icon_policy": {
+        "authority": "repository",
+        "baseline_commit": "67f5778d8351aaec56aa78c412b3ebb56bfe8150",
+        "baseline_path": "skills/aaa-interaction-design-reasoning-v1/assets",
+        "preserved_files": [
+          {
+            "path": "assets/icon.svg",
+            "bytes": 334,
+            "sha256": "661b43e87903e0f93b92531715c46c3d5d10712d1ba043ac0457f7d06bc64cce"
+          },
+          {
+            "path": "assets/icon-aaa-v1-128.png",
+            "bytes": 3095,
+            "sha256": "fe4e85bcc3cac36b41c0224069aff9863d80216287df480cb9628c4e392667b4"
+          },
+          {
+            "path": "assets/icon-legacy-before-aaa-v1.svg",
+            "bytes": 2922,
+            "sha256": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4"
+          }
+        ]
+      },
+      "summary": "从模糊意图与参考行为推导交互，迁移有效关系，并核对反馈、取消与恢复。",
+      "category": "interaction-design"
+    },
+    {
+      "id": "aaa-art-direction-reasoning-v1-1-0",
+      "display_name": "AAA_美术指导推理_v1.1.0",
+      "source_version": "1.1.0",
+      "source_file_count": 3,
+      "source_non_icon_file_count": 2,
+      "source_non_icon_bytes": 7578,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 7076,
+          "sha256": "b15b0c71447acdc3b8d35f604e2babcc9f0dd10b1c03768b08a46be1621c98c1"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 502,
+          "sha256": "90bc510ab3e649bd565c5d05abf580d7bb719593592e7338532f12b0818a85c8"
+        }
+      ],
+      "source_icon": {
+        "path": "assets/icon.svg",
+        "bytes": 1210,
+        "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+      },
+      "previous_id": "aaa-art-direction-reasoning-v1",
+      "previous_version": "1.0.1",
+      "removed_source_files": [],
+      "icon_policy": {
+        "authority": "repository",
+        "baseline_commit": "67f5778d8351aaec56aa78c412b3ebb56bfe8150",
+        "baseline_path": "skills/aaa-art-direction-reasoning-v1/assets",
+        "preserved_files": [
+          {
+            "path": "assets/icon.svg",
+            "bytes": 468,
+            "sha256": "eb7042a152cabb1e73e6b6ad56274ca388fb855471f9593930e1ec4565b17bcf"
+          },
+          {
+            "path": "assets/icon-aaa-v1-128.png",
+            "bytes": 4819,
+            "sha256": "a9fb46cafbdf33cbbcd393e21c4f63dbeab874cbd66f11ae9b27a843939f05bc"
+          },
+          {
+            "path": "assets/icon-legacy-before-aaa-v1.svg",
+            "bytes": 1210,
+            "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+          }
+        ]
+      },
+      "summary": "从参考与感受提炼可迁移风格，区分视觉观察和制作假设，先验证代表素材的实际表现。",
+      "category": "art-direction"
+    },
+    {
+      "id": "aaa-professional-reasoning-translation-v1-1-0",
+      "display_name": "AAA_专业推理转化_v1.1.0",
+      "source_version": "1.1.0",
+      "source_file_count": 9,
+      "source_non_icon_file_count": 8,
+      "source_non_icon_bytes": 30449,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 6432,
+          "sha256": "c46aca212cab040254c68a00c57e7318ec5e4025c554d2a58d8d9a5117211458"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 570,
+          "sha256": "1f4e3e51433c7528f055b991b995c9c4876ddbe648b39d3d70cd64f3cac07f10"
+        },
+        {
+          "path": "references/build-specialist-skill.md",
+          "bytes": 3708,
+          "sha256": "d06e70c8ba990bdf0b641070c38a387a9f54fcc700930baddf6b8eba77ae93fd"
+        },
+        {
+          "path": "references/domain-and-output.md",
+          "bytes": 5094,
+          "sha256": "ae03184727a0a0d2ce0d8333809a59d79cb8f074b3b763df4e46ea2360f7a3a8"
+        },
+        {
+          "path": "references/reasoning-mapping.md",
+          "bytes": 4057,
+          "sha256": "9e28599f314b6b887f1d7ae879c5a25493c9517585a0b44f934dc0b5feaf4328"
+        },
+        {
+          "path": "references/reverse.md",
+          "bytes": 3506,
+          "sha256": "b21ab8967b2c7b66b1522c1f365ec641c2490c01a083a7d35c6d601b3b2e4076"
+        },
+        {
+          "path": "references/transfer.md",
+          "bytes": 3677,
+          "sha256": "ca34c85cadfc83d32fe0409e04d3fbfe2d85a15971c7553f8e86fef3f912d627"
+        },
+        {
+          "path": "references/validation-rounds.md",
+          "bytes": 3405,
+          "sha256": "29d2369b19b2450c47257d066dbf1125fb49d0506984fcca6f9879e2dace8f6d"
+        }
+      ],
+      "source_icon": {
+        "path": "assets/icon.svg",
+        "bytes": 420,
+        "sha256": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b"
+      },
+      "previous_id": "aaa-professional-reasoning-translation-v1-0-0",
+      "previous_version": "1.0.0",
+      "removed_source_files": [],
+      "icon_policy": {
+        "authority": "repository",
+        "baseline_commit": "67f5778d8351aaec56aa78c412b3ebb56bfe8150",
+        "baseline_path": "skills/aaa-professional-reasoning-translation-v1-0-0/assets",
+        "preserved_files": [
+          {
+            "path": "assets/icon.svg",
+            "bytes": 498,
+            "sha256": "1a9128289eee8757d1e0c56e0e937ada32e85da9d1a9db2141fdfb1ec8ec6944"
+          },
+          {
+            "path": "assets/icon-aaa-v1-128.png",
+            "bytes": 3442,
+            "sha256": "645583f9a820421e8a7fbe3315f462562bd263840ff90d7a874bf98b0a501f84"
+          },
+          {
+            "path": "assets/icon-legacy-before-aaa-v1.svg",
+            "bytes": 1210,
+            "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+          }
+        ]
+      },
+      "summary": "从作品和评审中提取专业判断，将模糊意图转为可执行指令、实际成果或独立专项技能。",
+      "category": "general"
+    },
+    {
+      "id": "aaa-game-audio-design-review-v1-1-0",
+      "display_name": "AAA_游戏音频设计与评审推理_v1.1.0",
+      "source_version": "1.1.0",
+      "source_file_count": 10,
+      "source_non_icon_file_count": 9,
+      "source_non_icon_bytes": 39791,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 6261,
+          "sha256": "429a4dc043a853e40a36cc5d1c0577f79867d5bd94889718982b17fb3b83526c"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 574,
+          "sha256": "010062ff6baaa483fad2b9b3ec77788e3e94f80a1bd000bc4b8a7b3b92f09830"
+        },
+        {
+          "path": "references/cases.md",
+          "bytes": 6202,
+          "sha256": "8aa9558fbf6f1dffee8e447ccde14ddb0a617dd40f1d08e16e820a6c48dfff75"
+        },
+        {
+          "path": "references/delivery.md",
+          "bytes": 4349,
+          "sha256": "3a948599b197cfc407a7ee1b03cfed65dc319dd7d1e14718ffb054c8dfad2859"
+        },
+        {
+          "path": "references/evidence.md",
+          "bytes": 6788,
+          "sha256": "95f067c1e2e3b43d6c173808bfe0197b9c747030faa27106c9f9c0c336629da0"
+        },
+        {
+          "path": "references/identity.md",
+          "bytes": 3680,
+          "sha256": "9b8d492106734b6f7f4140f48119c7520b70e8229a9bcdb437ef9c99be69360a"
+        },
+        {
+          "path": "references/music.md",
+          "bytes": 3715,
+          "sha256": "fc374b95226e49ee401b3b70f88e9b4747f911fbeea3c31795fcfc562733ed98"
+        },
+        {
+          "path": "references/reverse.md",
+          "bytes": 3221,
+          "sha256": "d48b9eb7f894ab10779b4588f6b653da860e0299dd68f8b28a7d960c50235d0f"
+        },
+        {
+          "path": "scripts/compare_windows.py",
+          "bytes": 5001,
+          "sha256": "d4288b27e070e74aed365005d59abcbe36d8047740f709fe379f3918f81a8c58"
+        }
+      ],
+      "source_icon": {
+        "path": "assets/icon.svg",
+        "bytes": 1210,
+        "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+      },
+      "previous_id": null,
+      "previous_version": null,
+      "removed_source_files": [],
+      "icon_policy": {
+        "authority": "repository",
+        "action": "Add a new audio icon in the established AAA Icons v1 style; source preset is not the final icon."
+      },
+      "summary": "从参考作品与听感设计游戏音效、环境声、BGM和互动音乐，交付制作要求、评审与版本验收。",
+      "category": "audio"
+    }
+  ]
+}

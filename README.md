@@ -2,22 +2,23 @@
 
 **丹爷的 AI 技能库**
 
-面向工程研发、游戏开发、交互设计、美术、特效与专业推理转化的个人 AI Skill 仓库。统一管理可复用的工作方法、判断规则、参考资料与执行工具，并通过实际案例持续迭代。
+面向工程研发、游戏开发、交互设计、美术、特效、游戏音频与专业推理转化的个人 AI Skill 仓库。统一管理可复用的工作方法、判断规则、参考资料与执行工具，并通过实际案例持续迭代。
 
 ## 当前状态
 
-**当前收录 6 个 Skill，覆盖 6 个分类。** 2026-12-11 迁入 5 个已安装的 AAA 相关 Skill；2026-12-12 补入新检测到的「专业推理转化」。两次迁入共记录 49 个原始源文件，保留各包的技术标识、入口、参考资料和原有测试资料；后续修订见 [CHANGELOG.md](CHANGELOG.md)。
+**当前收录 7 个 Skill，覆盖 7 个分类。** 2026-12-13 按当前安装内容更新游戏研发、交互设计、美术指导和专业推理转化，并新增游戏音频设计与评审推理。工程推理与 Three.js AAA VFX Builder 保持现有版本。已有图标以仓库版本为准，音频图标沿用同一系列规范。
 
 | 图标 | 分类 | Skill | 来源版本 |
 | --- | --- | --- | --- |
 | <img src="skills/aaa-engineering-reasoning-v1-0-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_工程推理_v1.0.0"> | 工程研发 | [AAA_工程推理](skills/aaa-engineering-reasoning-v1-0-0/SKILL.md) | 1.0.0 |
-| <img src="skills/aaa-game-workflow-v2/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_游戏研发_v2.0.0"> | 游戏开发 | [AAA_游戏研发](skills/aaa-game-workflow-v2/SKILL.md) | 2.0.0 |
-| <img src="skills/aaa-interaction-design-reasoning-v1/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_交互设计推理_v1.0.0"> | 交互设计 | [AAA_交互设计推理](skills/aaa-interaction-design-reasoning-v1/SKILL.md) | 1.0.0 |
-| <img src="skills/aaa-art-direction-reasoning-v1/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_美术指导推理_v1.0.1"> | 美术指导 | [AAA_美术指导推理](skills/aaa-art-direction-reasoning-v1/SKILL.md) | 1.0.1 |
+| <img src="skills/aaa-game-workflow-v2-1-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_游戏研发_v2.1.0"> | 游戏开发 | [AAA_游戏研发](skills/aaa-game-workflow-v2-1-0/SKILL.md) | 2.1.0 |
+| <img src="skills/aaa-interaction-design-reasoning-v1-1-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_交互设计推理_v1.1.0"> | 交互设计 | [AAA_交互设计推理](skills/aaa-interaction-design-reasoning-v1-1-0/SKILL.md) | 1.1.0 |
+| <img src="skills/aaa-art-direction-reasoning-v1-1-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_美术指导推理_v1.1.0"> | 美术指导 | [AAA_美术指导推理](skills/aaa-art-direction-reasoning-v1-1-0/SKILL.md) | 1.1.0 |
 | <img src="skills/threejs-aaa-vfx-builder/assets/icon-aaa-v1-128.png" width="28" height="28" alt="Three.js AAA VFX Builder"> | 特效与 TA | [Three.js AAA VFX Builder](skills/threejs-aaa-vfx-builder/SKILL.md) | 源版本未声明，按安装快照保存 |
-| <img src="skills/aaa-professional-reasoning-translation-v1-0-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_专业推理转化_v1.0.0"> | 通用方法 | [AAA_专业推理转化](skills/aaa-professional-reasoning-translation-v1-0-0/SKILL.md) | 1.0.0 |
+| <img src="skills/aaa-professional-reasoning-translation-v1-1-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_专业推理转化_v1.1.0"> | 通用方法 | [AAA_专业推理转化](skills/aaa-professional-reasoning-translation-v1-1-0/SKILL.md) | 1.1.0 |
+| <img src="skills/aaa-game-audio-design-review-v1-1-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_游戏音频设计与评审推理_v1.1.0"> | 游戏音频 | [AAA_游戏音频设计与评审推理](skills/aaa-game-audio-design-review-v1-1-0/SKILL.md) | 1.1.0 |
 
-6 项当前均登记为 `experimental`，表示已收录、待在本仓库归集效果验证证据。各批次的原始来源与完整性检查见 [2026-12-11 迁入记录](docs/imports/2026-12-11-installed-aaa.md)和 [2026-12-12 补充迁入记录](docs/imports/2026-12-12-professional-reasoning-translation.md)。
+7 项均登记为 `experimental`，表示已收录、待归集范围明确的行为效果验证证据。本轮复制了五个安装源包中的 27 个非图标文件；源文件一致性、图标保留策略和旧新标识映射见 [2026-12-13 更新记录](docs/imports/2026-12-13-installed-aaa-update.md)。旧版本保存在 Git 历史中，历史迁入清单保持原样；后续修订见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 快速入口
 
@@ -41,6 +42,7 @@
 | 美术指导 | 风格分析、概念转化、视觉表达与制作判断 |
 | 特效与 TA | 实时特效、Shader、资产制作与技术美术工具 |
 | 通用方法 | 可跨项目复用的分析、推理与协作方法 |
+| 游戏音频 | 音效、环境声、BGM、互动音乐、混音与声音评审 |
 
 分类用于查找；Skill 源文件统一放在 `skills/<skill-id>/`，按自身用途独立维护。
 
