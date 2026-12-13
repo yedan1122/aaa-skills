@@ -2,6 +2,19 @@
   "schema_version": 1,
   "skills": [
     {
+      "id": "aaa-game-qa-release-review-v1-1-0",
+      "display_name": "AAA_游戏QA与发布评审推理_v1.1.0",
+      "version": "1.1.0",
+      "source_version": "1.1.0",
+      "version_origin": "declared",
+      "category": "game-qa",
+      "status": "experimental",
+      "path": "skills/aaa-game-qa-release-review-v1-1-0",
+      "summary": "从玩家行为、体验与经济数据识别风险，验证商业假设并给出发布建议。",
+      "icon": "skills/aaa-game-qa-release-review-v1-1-0/assets/icon.svg",
+      "icon_revision": "aaa-icons-v1"
+    },
+    {
       "id": "aaa-engineering-reasoning-v1-1-0",
       "display_name": "AAA_工程推理_v1.1.0",
       "version": "1.1.0",

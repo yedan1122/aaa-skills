@@ -6,7 +6,7 @@
 
 ## 当前状态
 
-**当前收录 7 个 Skill，覆盖 7 个分类。** 2026-12-13 按当前安装内容更新游戏研发、交互设计、美术指导和专业推理转化，并新增游戏音频设计与评审推理。随后补充同步工程推理 1.1.0；Three.js AAA VFX Builder 保持现有安装快照。已有图标以仓库版本为准，音频图标沿用同一系列规范。
+**当前收录 8 个 Skill，覆盖 8 个分类。** 2026-12-13 按当前安装内容更新游戏研发、交互设计、美术指导和专业推理转化，并新增游戏音频设计与评审推理。随后补充同步工程推理 1.1.0；Three.js AAA VFX Builder 保持现有安装快照。已有图标以仓库版本为准，音频图标沿用同一系列规范。 新增游戏 QA 与发布评审 1.1.0。
 
 | 图标 | 分类 | Skill | 来源版本 |
 | --- | --- | --- | --- |
@@ -17,8 +17,9 @@
 | <img src="skills/threejs-aaa-vfx-builder/assets/icon-aaa-v1-128.png" width="28" height="28" alt="Three.js AAA VFX Builder"> | 特效与 TA | [Three.js AAA VFX Builder](skills/threejs-aaa-vfx-builder/SKILL.md) | 源版本未声明，按安装快照保存 |
 | <img src="skills/aaa-professional-reasoning-translation-v1-1-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_专业推理转化_v1.1.0"> | 通用方法 | [AAA_专业推理转化](skills/aaa-professional-reasoning-translation-v1-1-0/SKILL.md) | 1.1.0 |
 | <img src="skills/aaa-game-audio-design-review-v1-1-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_游戏音频设计与评审推理_v1.1.0"> | 游戏音频 | [AAA_游戏音频设计与评审推理](skills/aaa-game-audio-design-review-v1-1-0/SKILL.md) | 1.1.0 |
+| <img src="skills/aaa-game-qa-release-review-v1-1-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="游戏 QA"> | 游戏 QA | [AAA_游戏QA与发布评审推理](skills/aaa-game-qa-release-review-v1-1-0/SKILL.md) | 1.1.0 |
 
-7 项均登记为 `experimental`，表示已收录、待归集范围明确的行为效果验证证据。本轮复制了五个安装源包中的 27 个非图标文件；源文件一致性、图标保留策略和旧新标识映射见 [2026-12-13 更新记录](docs/imports/2026-12-13-installed-aaa-update.md)。工程推理的后续同步见 [1.1.0 补充记录](docs/imports/2026-12-13-engineering-1.1.0.md)。旧版本保存在 Git 历史中，历史迁入清单保持原样；后续修订见 [CHANGELOG.md](CHANGELOG.md)。
+8 项均登记为 `experimental`，表示已收录、待归集范围明确的行为效果验证证据。本轮复制了五个安装源包中的 28 个非图标文件；源文件一致性、图标保留策略和旧新标识映射见 [2026-12-13 更新记录](docs/imports/2026-12-13-installed-aaa-update.md)。工程推理的后续同步见 [1.1.0 补充记录](docs/imports/2026-12-13-engineering-1.1.0.md)。旧版本保存在 Git 历史中，历史迁入清单保持原样；后续修订见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 快速入口
 
@@ -43,6 +44,7 @@
 | 特效与 TA | 实时特效、Shader、资产制作与技术美术工具 |
 | 通用方法 | 可跨项目复用的分析、推理与协作方法 |
 | 游戏音频 | 音效、环境声、BGM、互动音乐、混音与声音评审 |
+| 游戏 QA | 玩家体验、性能、经济、回归与发布评审 |
 
 分类用于查找；Skill 源文件统一放在 `skills/<skill-id>/`，按自身用途独立维护。
 
