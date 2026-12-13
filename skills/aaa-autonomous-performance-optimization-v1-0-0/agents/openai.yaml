@@ -1,0 +1,13 @@
+interface:
+  display_name: AAA_自主性能优化_v1.0.0
+  short_description: 实测定位瓶颈，逐项优化并复核整体收益，保留正确性和停止依据
+  default_prompt: 使用 $aaa-autonomous-performance-optimization-v1-0-0，定位当前项目的性能瓶颈，在授权范围内优化并复测，报告端到端收益、回归结果和停止原因。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

@@ -1,20 +1,21 @@
 # AAA Icons v1
 
-当前系列共有 **9 款图标**。原有八套图标全部保留。游戏特效设计与评审使用星芒与拖尾，Three.js 制作工具继续使用闪电。见[九款图标与文件摘要](aaa-icons-v1-nine.manifest.json)及[前一轮八款清单](aaa-icons-v1-eight.manifest.json)。
+当前系列共有 **10 款图标**。新增自主性能优化的黄绿色速度表，原有九套资源保持不变。见[十款图标与文件摘要](aaa-icons-v1-ten.manifest.json)及[前一轮九款清单](aaa-icons-v1-nine.manifest.json)。
 
 图标以仓库为维护来源。同步已安装 Skill 时，迁入新版内容并保留仓库图标资产。
 
 ![前七款图标预览](aaa-icons-v1-seven-preview.png)
 
-| 游戏 QA 与发布评审 | 游戏特效设计与评审 |
-| --- | --- |
-| <img src="../../skills/aaa-game-qa-release-review-v1-2-0/assets/icon-aaa-v1-128.png" width="40" height="40" alt="铜色盾牌"> | <img src="../../skills/aaa-game-vfx-design-review-v1-1-0/assets/icon-aaa-v1-128.png" width="40" height="40" alt="橙色星芒与拖尾"> |
+| 游戏 QA 与发布评审 | 游戏特效设计与评审 | 自主性能优化 |
+| --- | --- | --- |
+| <img src="../../skills/aaa-game-qa-release-review-v1-2-0/assets/icon-aaa-v1-128.png" width="40" height="40" alt="铜色盾牌"> | <img src="../../skills/aaa-game-vfx-design-review-v1-1-0/assets/icon-aaa-v1-128.png" width="40" height="40" alt="橙色星芒与拖尾"> | <img src="../../skills/aaa-autonomous-performance-optimization-v1-0-0/assets/icon-aaa-v1-128.png" width="40" height="40" alt="黄绿色速度表"> |
 
 ## 功能与图形
 
 | Skill | 图形 | 对应关系 | 文件 |
 | --- | --- | --- | --- |
 | 工程推理 | 架构模块 | 纵向树形与三个模块，表达系统组织、分解与架构关系。 | [SVG](../../skills/aaa-engineering-reasoning-v1-2-0/assets/icon.svg) · [PNG](../../skills/aaa-engineering-reasoning-v1-2-0/assets/icon-aaa-v1-128.png) |
+| 自主性能优化 | 速度表 | 断开的表弧和向右上方伸出的指针，表达测量与提速。 | [SVG](../../skills/aaa-autonomous-performance-optimization-v1-0-0/assets/icon.svg) · [PNG](../../skills/aaa-autonomous-performance-optimization-v1-0-0/assets/icon-aaa-v1-128.png) |
 | 游戏研发 | 手柄 | 双握把和两个主要按键，表达可玩的游戏与体验实现。 | [SVG](../../skills/aaa-game-workflow-v2-3-0/assets/icon.svg) · [PNG](../../skills/aaa-game-workflow-v2-3-0/assets/icon-aaa-v1-128.png) |
 | 交互设计推理 | 鼠标指针 | 斜向指针与明确凹口，表达用户操作、控制与选择。 | [SVG](../../skills/aaa-interaction-design-reasoning-v1-3-0/assets/icon.svg) · [PNG](../../skills/aaa-interaction-design-reasoning-v1-3-0/assets/icon-aaa-v1-128.png) |
 | 美术指导推理 | 视觉之眼 | 横向眼形和菱形瞳心，表达视觉判断、风格与定调。 | [SVG](../../skills/aaa-art-direction-reasoning-v1-3-0/assets/icon.svg) · [PNG](../../skills/aaa-art-direction-reasoning-v1-3-0/assets/icon-aaa-v1-128.png) |
@@ -34,7 +35,7 @@
 - `assets/icon.svg` 是可编辑矢量源图；`assets/icon-aaa-v1-128.png` 是 128 × 128 RGBA 小图。
 - 仅圆角外侧透明，底板内部完全不透明。已有的旧图标保存在 `assets/icon-legacy-before-aaa-v1.svg`。
 - 仓库包内 `agents/openai.yaml` 的 `icon_small` 和 `icon_large` 均保留 `assets/icon.svg` 路径，对应新版矢量图；PNG 可用于预览和其他客户端。
-- 索引中的 `icon_revision: aaa-icons-v1` 单独标记图标修订。图标修订与 Skill 内容版本独立维护；本轮同步见[迁入说明](../../docs/imports/2026-12-13-aaa-perception-evidence.md)。
+- 索引中的 `icon_revision: aaa-icons-v1` 单独标记图标修订。图标修订与 Skill 内容版本独立维护；本轮同步见[迁入说明](../imports/2026-12-14-autonomous-performance-1.0.0.md)。
 
 ## 制作过程
 
@@ -61,7 +62,7 @@
 
 ## 维护来源与客户端显示
 
-图标以仓库为主。原有八套资源均与更新前相同。新增特效专项沿用源包的定制矢量图和 PNG，平台预设保存在该目录的 `assets/icon-legacy-before-aaa-v1.svg`。内容同步和图标维护分别记录，图标是否在特定客户端显示需要以该客户端实际状态为准。
+图标以仓库为主。自主性能优化沿用安装源自带的定制 SVG 和 PNG，默认闪电保存在该目录的 `assets/icon-legacy-before-aaa-v1.svg`。客户端能否显示速度表需独立核对。
 
 2026-12-12 曾尝试替换 ChatGPT 客户端图标，但客户端重建了预设资源，设置页访问也受限。本轮按用户要求更新仓库资源，不将其报告为客户端显示已更改。
 

@@ -30,6 +30,20 @@
       "icon_revision": "aaa-icons-v1"
     },
     {
+      "id": "aaa-autonomous-performance-optimization-v1-0-0",
+      "display_name": "AAA_自主性能优化_v1.0.0",
+      "version": "1.0.0",
+      "source_version": "1.0.0",
+      "version_origin": "declared",
+      "category": "engineering",
+      "status": "experimental",
+      "path": "skills/aaa-autonomous-performance-optimization-v1-0-0",
+      "summary": "定位性能瓶颈，逐项验证优化与回归，复测端到端收益并说明停止原因。",
+      "source_manifest": "docs/imports/2026-12-14-autonomous-performance-1.0.0.manifest.json",
+      "icon": "skills/aaa-autonomous-performance-optimization-v1-0-0/assets/icon.svg",
+      "icon_revision": "aaa-icons-v1"
+    },
+    {
       "id": "aaa-game-workflow-v2-3-0",
       "display_name": "AAA_游戏研发_v2.3.0",
       "version": "2.3.0",

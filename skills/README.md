@@ -1,10 +1,10 @@
 # 技能目录
 
-**已收录 9 个 Skill，覆盖 8 个分类。** 特效与 TA 下有两个独立入口，可按概念设计、评审或实时制作选择。
+**已收录 10 个 Skill，覆盖 8 个分类。** 工程研发下可选工程推理或自主性能优化。特效与 TA 下可选设计评审或实时制作。
 
 | 分类 | 数量 | 入口 |
 | --- | --- | --- |
-| 工程研发 | 1 | [工程推理](#工程研发) |
+| 工程研发 | 2 | [工程推理、自主性能优化](#工程研发) |
 | 游戏开发 | 1 | [游戏研发](#游戏开发) |
 | 交互设计 | 1 | [交互设计推理](#交互设计) |
 | 美术指导 | 1 | [美术指导推理](#美术指导) |
@@ -13,15 +13,18 @@
 | 游戏音频 | 1 | [游戏音频设计与评审推理](#游戏音频) |
 | 游戏 QA | 1 | [游戏 QA 与发布评审](#游戏-qa) |
 
-技术标识与各包的 `name` 一致。版本见 [catalog.json](../catalog.json)，目录迁移和历史链接见[本轮记录](../docs/imports/2026-12-13-aaa-perception-evidence.md)。
+技术标识与各包的 `name` 一致。版本见 [catalog.json](../catalog.json)，新增内容与验证情况见[本轮记录](../docs/imports/2026-12-14-autonomous-performance-1.0.0.md)。
 
 ## 工程研发
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
 | AAA_工程推理_v1.2.0 | 1.2.0 | `experimental` | [打开 Skill](aaa-engineering-reasoning-v1-2-0/SKILL.md) |
+| AAA_自主性能优化_v1.0.0 | 1.0.0 | `experimental` | [打开 Skill](aaa-autonomous-performance-optimization-v1-0-0/SKILL.md) |
 
-从运行证据推导实现与验收要求，按设备、负载分布、尾部风险和资源竞争比较工程方案。技术标识为 `aaa-engineering-reasoning-v1-2-0`，包含 15 个非图标文件。
+**工程推理**　从运行证据推导实现与验收要求，按设备、负载分布、尾部风险和资源竞争比较工程方案。技术标识为 `aaa-engineering-reasoning-v1-2-0`，包含 15 个非图标文件。
+
+**自主性能优化**　定位性能瓶颈，逐项验证优化与回归，复测端到端收益并说明停止原因。技术标识为 `aaa-autonomous-performance-optimization-v1-0-0`，包含 6 个非图标文件。详见[测量方法](aaa-autonomous-performance-optimization-v1-0-0/references/measurement.md)和[基准比较脚本](aaa-autonomous-performance-optimization-v1-0-0/scripts/compare_runs.py)。
 
 ## 游戏开发
 
@@ -95,7 +98,9 @@
 | `validated` | 已有可核对的实际案例记录；适用边界见报告 |
 | `deprecated` | 保留供追溯，已不作为当前推荐版本 |
 
-本轮对照已安装版本核查 9 项，更新 5 项并新增游戏特效设计与评审。工程、QA 和 Three.js 制作工具沿用原目录。
+本轮新增自主性能优化 1.0.0，原有九项目录和版本保持不变。
+
+- [2026-12-14 自主性能优化迁入与验证](../docs/imports/2026-12-14-autonomous-performance-1.0.0.md) / [源文件 SHA-256](../docs/imports/2026-12-14-autonomous-performance-1.0.0.manifest.json)
 
 - [感知与证据更新及检查范围](../docs/imports/2026-12-13-aaa-perception-evidence.md) / [源文件 SHA-256](../docs/imports/2026-12-13-aaa-perception-evidence.manifest.json)
 

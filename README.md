@@ -6,13 +6,14 @@
 
 ## 当前状态
 
-**9 个 Skill，8 个分类。** 2026-12-13 本轮更新 5 项，首次收录游戏特效设计与评审推理。新版本加强了对实际结果的核对，能区分哪些判断仍成立，哪些制作要求和验收条件需要修订。
+**10 个 Skill，8 个分类。** 2026-12-14 在工程研发分类新增[自主性能优化 1.0.0](skills/aaa-autonomous-performance-optimization-v1-0-0/SKILL.md)，可用于定位瓶颈、实测提速和比较两个版本。
 
 需要判断特效该怎么设计、玩家能否看懂，先用[游戏特效设计与评审推理](skills/aaa-game-vfx-design-review-v1-1-0/SKILL.md)。要在 Three.js 里制作实时效果，用 [Three.js AAA VFX Builder](skills/threejs-aaa-vfx-builder/SKILL.md)。
 
 | 图标 | 分类 | Skill | 来源版本 |
 | --- | --- | --- | --- |
 | <img src="skills/aaa-engineering-reasoning-v1-2-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_工程推理_v1.2.0"> | 工程研发 | [AAA_工程推理](skills/aaa-engineering-reasoning-v1-2-0/SKILL.md) | 1.2.0 |
+| <img src="skills/aaa-autonomous-performance-optimization-v1-0-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_自主性能优化_v1.0.0"> | 工程研发 | [AAA_自主性能优化](skills/aaa-autonomous-performance-optimization-v1-0-0/SKILL.md) | 1.0.0 |
 | <img src="skills/aaa-game-workflow-v2-3-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_游戏研发_v2.3.0"> | 游戏开发 | [AAA_游戏研发](skills/aaa-game-workflow-v2-3-0/SKILL.md) | 2.3.0 |
 | <img src="skills/aaa-interaction-design-reasoning-v1-3-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_交互设计推理_v1.3.0"> | 交互设计 | [AAA_交互设计推理](skills/aaa-interaction-design-reasoning-v1-3-0/SKILL.md) | 1.3.0 |
 | <img src="skills/aaa-art-direction-reasoning-v1-3-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_美术指导推理_v1.3.0"> | 美术指导 | [AAA_美术指导推理](skills/aaa-art-direction-reasoning-v1-3-0/SKILL.md) | 1.3.0 |
@@ -22,7 +23,7 @@
 | <img src="skills/aaa-game-audio-design-review-v1-3-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_游戏音频设计与评审推理_v1.3.0"> | 游戏音频 | [AAA_游戏音频设计与评审推理](skills/aaa-game-audio-design-review-v1-3-0/SKILL.md) | 1.3.0 |
 | <img src="skills/aaa-game-qa-release-review-v1-2-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="游戏 QA"> | 游戏 QA | [AAA_游戏QA与发布评审推理](skills/aaa-game-qa-release-review-v1-2-0/SKILL.md) | 1.2.0 |
 
-九项均为 `experimental`。查看[版本映射与验证范围](docs/imports/2026-12-13-aaa-perception-evidence.md)、[本轮源文件清单](docs/imports/2026-12-13-aaa-perception-evidence.manifest.json)和[九款图标清单](docs/icons/aaa-icons-v1-nine.manifest.json)。历史版本可从更新记录中的固定链接回查。
+十项均为 `experimental`。查看[自主性能优化迁入与验证记录](docs/imports/2026-12-14-autonomous-performance-1.0.0.md)、[源文件清单](docs/imports/2026-12-14-autonomous-performance-1.0.0.manifest.json)和[十款图标清单](docs/icons/aaa-icons-v1-ten.manifest.json)。上次更新见[感知与证据](docs/imports/2026-12-13-aaa-perception-evidence.md)。
 
 ## 快速入口
 
@@ -40,7 +41,7 @@
 
 | 方向 | 主要内容 |
 | --- | --- |
-| 工程研发 | 需求澄清、工程推理、代码开发、项目维护与验收 |
+| 工程研发 | 需求澄清、工程推理、代码开发、性能优化、项目维护与验收 |
 | 游戏开发 | 游戏分析、玩法拆解、研发工作流与垂直切片 |
 | 交互设计 | 意图识别、操作流程、信息组织与体验权衡 |
 | 美术指导 | 风格分析、概念转化、视觉表达与制作判断 |

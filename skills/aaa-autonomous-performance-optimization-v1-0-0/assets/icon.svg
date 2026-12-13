@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="128" height="128" role="img" aria-label="自主性能优化 — AAA Icons v1">
+  <title>自主性能优化 — AAA Icons v1</title>
+  <rect width="32" height="32" rx="7" fill="#151A23"/>
+  <path d="M5.53 22.95A11.15 11.15 0 0 1 22.86 10.35M26.18 14.61A11.15 11.15 0 0 1 26.47 22.95" stroke="#D1F875" stroke-width="2.95" fill="none"/>
+  <circle cx="5.53" cy="22.95" r="1.475" fill="#D1F875"/>
+  <circle cx="26.47" cy="22.95" r="1.475" fill="#D1F875"/>
+  <path d="M16.43 18.1 28.25 8.28 18.84 20.24A2.94 2.94 0 1 1 16.43 18.1Z" fill="#D1F875"/>
+</svg>

@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "kind": "installed-skill-import",
+  "source": "Active installation. Six non-icon files copied verbatim, three icon files preserved with repository naming.",
+  "previous_repository_commit": "1a2936b303d7ec234aa3ad6ad9dcf1f918d36dcd",
+  "scope": {
+    "updated_skills": 0,
+    "added_skills": 1,
+    "unchanged_skills": 9,
+    "source_files": 9,
+    "source_non_icon_files": 6,
+    "repository_files_in_scope": 9,
+    "unchanged_icon_files": 26
+  },
+  "unchanged_ids": [
+    "aaa-game-qa-release-review-v1-2-0",
+    "aaa-engineering-reasoning-v1-2-0",
+    "aaa-game-workflow-v2-3-0",
+    "aaa-interaction-design-reasoning-v1-3-0",
+    "aaa-art-direction-reasoning-v1-3-0",
+    "aaa-game-vfx-design-review-v1-1-0",
+    "threejs-aaa-vfx-builder",
+    "aaa-professional-reasoning-translation-v1-3-0",
+    "aaa-game-audio-design-review-v1-3-0"
+  ],
+  "icon_manifest": "docs/icons/aaa-icons-v1-ten.manifest.json",
+  "skills": [
+    {
+      "id": "aaa-autonomous-performance-optimization-v1-0-0",
+      "previous_id": null,
+      "display_name": "AAA_自主性能优化_v1.0.0",
+      "source_version": "1.0.0",
+      "previous_version": null,
+      "source_file_count": 9,
+      "source_non_icon_file_count": 6,
+      "repository_file_count": 9,
+      "files": [
+        {
+          "path": "skills/aaa-autonomous-performance-optimization-v1-0-0/SKILL.md",
+          "bytes": 5166,
+          "sha256": "f4563c2e596982da280f6e13735197d258b73fb986643176dd67c56e082845ac"
+        },
+        {
+          "path": "skills/aaa-autonomous-performance-optimization-v1-0-0/agents/openai.yaml",
+          "bytes": 522,
+          "sha256": "4988b111a26b6b9529b8d3eccf9cfc47bac65a53b744e537ba74bbed3a424108"
+        },
+        {
+          "path": "skills/aaa-autonomous-performance-optimization-v1-0-0/assets/report.md",
+          "bytes": 1056,
+          "sha256": "aed61ba4d1672953b54d8192de2a1c7a9e2709ac47db19fb2b16b82c49d345b2"
+        },
+        {
+          "path": "skills/aaa-autonomous-performance-optimization-v1-0-0/references/experiments.md",
+          "bytes": 3586,
+          "sha256": "09eb219393d2253abc97801bafcbb3f69ec407be37cfc16ddaf39e266ef23491"
+        },
+        {
+          "path": "skills/aaa-autonomous-performance-optimization-v1-0-0/references/measurement.md",
+          "bytes": 5738,
+          "sha256": "db962873c5d5304b312503253683ace651c3d1835f3a0a5ae979e8076b0bdd93"
+        },
+        {
+          "path": "skills/aaa-autonomous-performance-optimization-v1-0-0/scripts/compare_runs.py",
+          "bytes": 7492,
+          "sha256": "b6e2bb3e9640fcbf46fe4d417c040cf81a2955ae83145e3399ecb43b172abb68"
+        }
+      ],
+      "source_icons": [
+        {
+          "path": "assets/icon-aaa-v1-128.png",
+          "bytes": 5136,
+          "sha256": "84e6682d14a63f118bdc4ccaaa6e0244c608e910d7036eabab6dc0353ec762c3"
+        },
+        {
+          "path": "assets/icon-aaa-v1.svg",
+          "bytes": 617,
+          "sha256": "2576aa9e0f92f2fa3624cdb6c1a9cd14d19b43cabbb7fbf63e955341a2ee8286"
+        },
+        {
+          "path": "assets/icon.svg",
+          "bytes": 786,
+          "sha256": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d"
+        }
+      ],
+      "icons": [
+        {
+          "path": "skills/aaa-autonomous-performance-optimization-v1-0-0/assets/icon-aaa-v1-128.png",
+          "bytes": 5136,
+          "sha256": "84e6682d14a63f118bdc4ccaaa6e0244c608e910d7036eabab6dc0353ec762c3"
+        },
+        {
+          "path": "skills/aaa-autonomous-performance-optimization-v1-0-0/assets/icon-legacy-before-aaa-v1.svg",
+          "bytes": 786,
+          "sha256": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d"
+        },
+        {
+          "path": "skills/aaa-autonomous-performance-optimization-v1-0-0/assets/icon.svg",
+          "bytes": 617,
+          "sha256": "2576aa9e0f92f2fa3624cdb6c1a9cd14d19b43cabbb7fbf63e955341a2ee8286"
+        }
+      ]
+    }
+  ]
+}
