@@ -2,24 +2,24 @@
 
 **丹爷的 AI 技能库**
 
-面向工程研发、游戏开发、交互设计、美术、特效、游戏音频与专业推理转化的个人 AI Skill 仓库。统一管理可复用的工作方法、判断规则、参考资料与执行工具，并通过实际案例持续迭代。
+面向工程研发、游戏开发、交互设计、美术、特效、游戏音频、游戏 QA 与专业推理转化的个人 AI Skill 仓库。统一管理可复用的工作方法、判断规则、参考资料与执行工具，并通过实际案例持续迭代。
 
 ## 当前状态
 
-**当前收录 8 个 Skill，覆盖 8 个分类。** 2026-12-13 按当前安装内容更新游戏研发、交互设计、美术指导和专业推理转化，并新增游戏音频设计与评审推理。随后补充同步工程推理 1.1.0；Three.js AAA VFX Builder 保持现有安装快照。已有图标以仓库版本为准，音频图标沿用同一系列规范。 新增游戏 QA 与发布评审 1.1.0。
+**当前收录 8 个 Skill，覆盖 8 个分类。** 2026-12-13 同步七个独立版本包。游戏研发更新至 2.2.0，美术指导、交互设计、游戏音频、工程、游戏 QA 和专业推理转化更新至 1.2.0。Three.js AAA VFX Builder 继续使用原快照。全部系列图标保持不变。
 
 | 图标 | 分类 | Skill | 来源版本 |
 | --- | --- | --- | --- |
-| <img src="skills/aaa-engineering-reasoning-v1-1-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_工程推理_v1.1.0"> | 工程研发 | [AAA_工程推理](skills/aaa-engineering-reasoning-v1-1-0/SKILL.md) | 1.1.0 |
-| <img src="skills/aaa-game-workflow-v2-1-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_游戏研发_v2.1.0"> | 游戏开发 | [AAA_游戏研发](skills/aaa-game-workflow-v2-1-0/SKILL.md) | 2.1.0 |
-| <img src="skills/aaa-interaction-design-reasoning-v1-1-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_交互设计推理_v1.1.0"> | 交互设计 | [AAA_交互设计推理](skills/aaa-interaction-design-reasoning-v1-1-0/SKILL.md) | 1.1.0 |
-| <img src="skills/aaa-art-direction-reasoning-v1-1-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_美术指导推理_v1.1.0"> | 美术指导 | [AAA_美术指导推理](skills/aaa-art-direction-reasoning-v1-1-0/SKILL.md) | 1.1.0 |
+| <img src="skills/aaa-engineering-reasoning-v1-2-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_工程推理_v1.2.0"> | 工程研发 | [AAA_工程推理](skills/aaa-engineering-reasoning-v1-2-0/SKILL.md) | 1.2.0 |
+| <img src="skills/aaa-game-workflow-v2-2-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_游戏研发_v2.2.0"> | 游戏开发 | [AAA_游戏研发](skills/aaa-game-workflow-v2-2-0/SKILL.md) | 2.2.0 |
+| <img src="skills/aaa-interaction-design-reasoning-v1-2-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_交互设计推理_v1.2.0"> | 交互设计 | [AAA_交互设计推理](skills/aaa-interaction-design-reasoning-v1-2-0/SKILL.md) | 1.2.0 |
+| <img src="skills/aaa-art-direction-reasoning-v1-2-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_美术指导推理_v1.2.0"> | 美术指导 | [AAA_美术指导推理](skills/aaa-art-direction-reasoning-v1-2-0/SKILL.md) | 1.2.0 |
 | <img src="skills/threejs-aaa-vfx-builder/assets/icon-aaa-v1-128.png" width="28" height="28" alt="Three.js AAA VFX Builder"> | 特效与 TA | [Three.js AAA VFX Builder](skills/threejs-aaa-vfx-builder/SKILL.md) | 源版本未声明，按安装快照保存 |
-| <img src="skills/aaa-professional-reasoning-translation-v1-1-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_专业推理转化_v1.1.0"> | 通用方法 | [AAA_专业推理转化](skills/aaa-professional-reasoning-translation-v1-1-0/SKILL.md) | 1.1.0 |
-| <img src="skills/aaa-game-audio-design-review-v1-1-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_游戏音频设计与评审推理_v1.1.0"> | 游戏音频 | [AAA_游戏音频设计与评审推理](skills/aaa-game-audio-design-review-v1-1-0/SKILL.md) | 1.1.0 |
-| <img src="skills/aaa-game-qa-release-review-v1-1-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="游戏 QA"> | 游戏 QA | [AAA_游戏QA与发布评审推理](skills/aaa-game-qa-release-review-v1-1-0/SKILL.md) | 1.1.0 |
+| <img src="skills/aaa-professional-reasoning-translation-v1-2-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_专业推理转化_v1.2.0"> | 通用方法 | [AAA_专业推理转化](skills/aaa-professional-reasoning-translation-v1-2-0/SKILL.md) | 1.2.0 |
+| <img src="skills/aaa-game-audio-design-review-v1-2-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_游戏音频设计与评审推理_v1.2.0"> | 游戏音频 | [AAA_游戏音频设计与评审推理](skills/aaa-game-audio-design-review-v1-2-0/SKILL.md) | 1.2.0 |
+| <img src="skills/aaa-game-qa-release-review-v1-2-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="游戏 QA"> | 游戏 QA | [AAA_游戏QA与发布评审推理](skills/aaa-game-qa-release-review-v1-2-0/SKILL.md) | 1.2.0 |
 
-8 项均登记为 `experimental`，表示已收录、待归集范围明确的行为效果验证证据。本轮复制了五个安装源包中的 28 个非图标文件；源文件一致性、图标保留策略和旧新标识映射见 [2026-12-13 更新记录](docs/imports/2026-12-13-installed-aaa-update.md)。工程推理的后续同步见 [1.1.0 补充记录](docs/imports/2026-12-13-engineering-1.1.0.md)。旧版本保存在 Git 历史中，历史迁入清单保持原样；后续修订见 [CHANGELOG.md](CHANGELOG.md)。
+八项均保留 `experimental` 状态。查看[本次更新与验证范围](docs/imports/2026-12-13-aaa-seven-update.md)、[源文件清单](docs/imports/2026-12-13-aaa-seven-update.manifest.json)和[图标清单](docs/icons/aaa-icons-v1-eight.manifest.json)。旧版可通过更新记录中的固定链接回查。
 
 ## 快速入口
 
@@ -61,7 +61,7 @@
 
 ## 管理约定
 
-- **一个 Skill 一个稳定标识。** 中文展示名可以保留 `AAA_工程推理_v1.1.0` 的风格，目录与 `name` 使用小写英文、数字和短横线。
+- **一个 Skill 一个稳定标识。** 中文展示名可以保留 `AAA_工程推理_v1.2.0` 的风格，目录与 `name` 使用小写英文、数字和短横线。
 - **每个 Skill 独立版本。** 版本与状态登记在 `catalog.json`；普通修订保留目录名，明确需要并存的大版本使用不同标识。
 - **源文件集中维护，安装包按需发布。** 每个 Skill 应能独立取用；客户端安装与启用方式以该客户端的规则为准。
 - **验证结论留有依据。** `validated` 状态需要对应的实际案例记录；结构检查通过只说明文件组织符合仓库约定。

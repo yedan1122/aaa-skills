@@ -1,0 +1,13 @@
+interface:
+  display_name: "AAA_工程推理_v1.2.0"
+  short_description: "从参考和证据推导工程方案，按负载分布、资源代价和失效风险验证"
+  default_prompt: "使用 $aaa-engineering-reasoning-v1-2-0，结合目标、基线与现有证据定位关键约束，给出可实施和能复核的工程决策，按授权完成改动。"
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
+policy:
+  allow_implicit_invocation: true
+  products:
+    - "chatgpt"
+    - "codex"
+    - "api"
+    - "atlas"

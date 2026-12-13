@@ -1,0 +1,13 @@
+interface:
+  display_name: "AAA_游戏QA与发布评审推理_v1.2.0"
+  short_description: "核对玩家行为与视听误判，检验经济、商业增量及发布风险"
+  default_prompt: "使用 $aaa-game-qa-release-review-v1-2-0，依据现有构建、反馈或测试数据，查找决定性的失败路径，区分体验、经营与发布结论并给出最小复核动作。"
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
+policy:
+  allow_implicit_invocation: true
+  products:
+    - "chatgpt"
+    - "codex"
+    - "api"
+    - "atlas"

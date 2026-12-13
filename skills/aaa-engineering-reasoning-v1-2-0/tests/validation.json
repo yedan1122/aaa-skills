@@ -1,0 +1,27 @@
+{
+  "historical": true,
+  "scope": "历史记录，仅对应 v1.1.0 的 19 题及当时包结构。不能作为 v1.2.0 的测试或安装结果。",
+  "skill": "AAA_工程推理_v1.1.0",
+  "version": "1.1.0",
+  "checks": {
+    "frontmatter": "PASS",
+    "directory_name": "PASS",
+    "display_name_metadata": "PASS",
+    "nine_dimensions": "PASS",
+    "four_abstraction_actions": "PASS",
+    "test_case_schema": "PASS",
+    "original_14_fixtures_unchanged": "PASS",
+    "icon_and_interface": "PASS",
+    "fixture_arithmetic": "PASS",
+    "relative_reference_links": {
+      "status": "PASS",
+      "count": 10
+    }
+  },
+  "case_count": 19,
+  "behavior_tests": "NOT_RUN",
+  "platform_installation": "NOT_TESTED",
+  "main_lines": 78,
+  "main_bytes": 9434,
+  "note": "19 条包内回归用例仅校验结构。未执行完整行为回归或安装。"
+}

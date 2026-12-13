@@ -7,7 +7,7 @@
 | 项目 | 结果 |
 | --- | --- |
 | 版本 | 1.0.0 → 1.1.0 |
-| 当前入口 | [AAA_工程推理_v1.1.0](../../skills/aaa-engineering-reasoning-v1-1-0/SKILL.md) |
+| 当前入口 | [AAA_工程推理_v1.1.0](https://github.com/yedan1122/aaa-skills/blob/b66e6b69e89023716e7f7ac7de7f8ec947ee7429/skills/aaa-engineering-reasoning-v1-1-0/SKILL.md) |
 | 历史入口 | [AAA_工程推理_v1.0.0](https://github.com/yedan1122/aaa-skills/tree/a36870af59e0e1a1659610efbb066ab1160637c1/skills/aaa-engineering-reasoning-v1-0-0) |
 | 当前源包 | 16 个文件，其中 15 个非图标文件 |
 | 内容一致性 | 15 个非图标文件、67,924 字节与当前安装源逐字节一致 |

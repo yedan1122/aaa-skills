@@ -1,0 +1,13 @@
+interface:
+  display_name: "AAA_专业推理转化_v1.2.0"
+  short_description: "提取可迁移的关系和适用条件，转成专业决策、执行指令或独立专项能力"
+  default_prompt: "使用 $aaa-professional-reasoning-translation-v1-2-0，结合现有材料对齐目标，提取会改变决策的关系与条件，按我的要求转为专业指令、交付成果或独立专项。"
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
+policy:
+  allow_implicit_invocation: true
+  products:
+    - "chatgpt"
+    - "codex"
+    - "api"
+    - "atlas"

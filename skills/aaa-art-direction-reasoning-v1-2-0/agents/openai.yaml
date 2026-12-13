@@ -1,0 +1,13 @@
+interface:
+  display_name: "AAA_美术指导推理_v1.2.0"
+  short_description: "从模糊感受与参考推导系列风格、观看时机、视觉差异和外观价值"
+  default_prompt: "使用 $aaa-art-direction-reasoning-v1-2-0，根据参考和用途保留认可的风格，判断谁需要在何时读懂什么，交付可执行的美术方案及改选依据。"
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
+policy:
+  allow_implicit_invocation: true
+  products:
+    - "chatgpt"
+    - "codex"
+    - "api"
+    - "atlas"

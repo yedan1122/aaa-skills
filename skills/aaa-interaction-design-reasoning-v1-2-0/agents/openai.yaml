@@ -1,0 +1,13 @@
+interface:
+  display_name: "AAA_交互设计推理_v1.2.0"
+  short_description: "从真实操作路径识别意图与误解，权衡学习、自动化控制和错误恢复"
+  default_prompt: "使用 $aaa-interaction-design-reasoning-v1-2-0，根据目标和真实使用路径判断交互瓶颈，保留有效选择，给出可落地的策略和需要改变推荐的条件。"
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
+policy:
+  allow_implicit_invocation: true
+  products:
+    - "chatgpt"
+    - "codex"
+    - "api"
+    - "atlas"
