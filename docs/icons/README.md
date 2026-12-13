@@ -1,24 +1,27 @@
 # AAA Icons v1
 
-当前系列共有 **8 款图标**。七个新版 Skill 沿用原有 SVG 和 PNG，Three.js AAA VFX Builder 保持原样。全部图标与已有历史图标的路径和 SHA-256 见[八款图标清单](aaa-icons-v1-eight.manifest.json)。
+当前系列共有 **9 款图标**。原有八套图标全部保留。游戏特效设计与评审使用星芒与拖尾，Three.js 制作工具继续使用闪电。见[九款图标与文件摘要](aaa-icons-v1-nine.manifest.json)及[前一轮八款清单](aaa-icons-v1-eight.manifest.json)。
 
 图标以仓库为维护来源。同步已安装 Skill 时，迁入新版内容并保留仓库图标资产。
 
 ![前七款图标预览](aaa-icons-v1-seven-preview.png)
 
-游戏 QA 新增的铜色盾牌图标　<img src="../../skills/aaa-game-qa-release-review-v1-2-0/assets/icon-aaa-v1-128.png" width="40" height="40" alt="游戏 QA">
+| 游戏 QA 与发布评审 | 游戏特效设计与评审 |
+| --- | --- |
+| <img src="../../skills/aaa-game-qa-release-review-v1-2-0/assets/icon-aaa-v1-128.png" width="40" height="40" alt="铜色盾牌"> | <img src="../../skills/aaa-game-vfx-design-review-v1-1-0/assets/icon-aaa-v1-128.png" width="40" height="40" alt="橙色星芒与拖尾"> |
 
 ## 功能与图形
 
 | Skill | 图形 | 对应关系 | 文件 |
 | --- | --- | --- | --- |
 | 工程推理 | 架构模块 | 纵向树形与三个模块，表达系统组织、分解与架构关系。 | [SVG](../../skills/aaa-engineering-reasoning-v1-2-0/assets/icon.svg) · [PNG](../../skills/aaa-engineering-reasoning-v1-2-0/assets/icon-aaa-v1-128.png) |
-| 游戏研发 | 手柄 | 双握把和两个主要按键，表达可玩的游戏与体验实现。 | [SVG](../../skills/aaa-game-workflow-v2-2-0/assets/icon.svg) · [PNG](../../skills/aaa-game-workflow-v2-2-0/assets/icon-aaa-v1-128.png) |
-| 交互设计推理 | 鼠标指针 | 斜向指针与明确凹口，表达用户操作、控制与选择。 | [SVG](../../skills/aaa-interaction-design-reasoning-v1-2-0/assets/icon.svg) · [PNG](../../skills/aaa-interaction-design-reasoning-v1-2-0/assets/icon-aaa-v1-128.png) |
-| 美术指导推理 | 视觉之眼 | 横向眼形和菱形瞳心，表达视觉判断、风格与定调。 | [SVG](../../skills/aaa-art-direction-reasoning-v1-2-0/assets/icon.svg) · [PNG](../../skills/aaa-art-direction-reasoning-v1-2-0/assets/icon-aaa-v1-128.png) |
+| 游戏研发 | 手柄 | 双握把和两个主要按键，表达可玩的游戏与体验实现。 | [SVG](../../skills/aaa-game-workflow-v2-3-0/assets/icon.svg) · [PNG](../../skills/aaa-game-workflow-v2-3-0/assets/icon-aaa-v1-128.png) |
+| 交互设计推理 | 鼠标指针 | 斜向指针与明确凹口，表达用户操作、控制与选择。 | [SVG](../../skills/aaa-interaction-design-reasoning-v1-3-0/assets/icon.svg) · [PNG](../../skills/aaa-interaction-design-reasoning-v1-3-0/assets/icon-aaa-v1-128.png) |
+| 美术指导推理 | 视觉之眼 | 横向眼形和菱形瞳心，表达视觉判断、风格与定调。 | [SVG](../../skills/aaa-art-direction-reasoning-v1-3-0/assets/icon.svg) · [PNG](../../skills/aaa-art-direction-reasoning-v1-3-0/assets/icon-aaa-v1-128.png) |
+| 游戏特效设计与评审 | 星芒与拖尾 | 星芒标记视觉峰值，弧形拖尾表达运动方向。 | [SVG](../../skills/aaa-game-vfx-design-review-v1-1-0/assets/icon.svg) · [PNG](../../skills/aaa-game-vfx-design-review-v1-1-0/assets/icon-aaa-v1-128.png) |
 | Three.js AAA VFX | 闪电 | 单个折线实体，表达能量、冲击和瞬时变化。 | [SVG](../../skills/threejs-aaa-vfx-builder/assets/icon.svg) · [PNG](../../skills/threejs-aaa-vfx-builder/assets/icon-aaa-v1-128.png) |
-| 专业推理转化 | 汇流箭头 | 三路输入汇为向右输出，表达意图与材料转成专业执行指令。 | [SVG](../../skills/aaa-professional-reasoning-translation-v1-2-0/assets/icon.svg) · [PNG](../../skills/aaa-professional-reasoning-translation-v1-2-0/assets/icon-aaa-v1-128.png) |
-| 游戏音频设计与评审 | 耳机与声波 | 耳机表达听评，三段声波表达音效、音乐与声音组织。 | [SVG](../../skills/aaa-game-audio-design-review-v1-2-0/assets/icon.svg) · [PNG](../../skills/aaa-game-audio-design-review-v1-2-0/assets/icon-aaa-v1-128.png) |
+| 专业推理转化 | 汇流箭头 | 三路输入汇为向右输出，表达意图与材料转成专业执行指令。 | [SVG](../../skills/aaa-professional-reasoning-translation-v1-3-0/assets/icon.svg) · [PNG](../../skills/aaa-professional-reasoning-translation-v1-3-0/assets/icon-aaa-v1-128.png) |
+| 游戏音频设计与评审 | 耳机与声波 | 耳机表达听评，三段声波表达音效、音乐与声音组织。 | [SVG](../../skills/aaa-game-audio-design-review-v1-3-0/assets/icon.svg) · [PNG](../../skills/aaa-game-audio-design-review-v1-3-0/assets/icon-aaa-v1-128.png) |
 | 游戏 QA 与发布评审 | 盾牌与勾选 | 铜色盾牌表示质量保护，勾选表示对照验收。 | [SVG](../../skills/aaa-game-qa-release-review-v1-2-0/assets/icon.svg) · [PNG](../../skills/aaa-game-qa-release-review-v1-2-0/assets/icon-aaa-v1-128.png) |
 
 工程与专业转化分别使用纵向静态结构、横向单向汇流。交互图标保留鼠标指针的斜向轮廓和凹口，与专业转化的水平箭头形成区别。颜色辅助查找，主体轮廓承担主要辨识作用。
@@ -31,7 +34,7 @@
 - `assets/icon.svg` 是可编辑矢量源图；`assets/icon-aaa-v1-128.png` 是 128 × 128 RGBA 小图。
 - 仅圆角外侧透明，底板内部完全不透明。已有的旧图标保存在 `assets/icon-legacy-before-aaa-v1.svg`。
 - 仓库包内 `agents/openai.yaml` 的 `icon_small` 和 `icon_large` 均保留 `assets/icon.svg` 路径，对应新版矢量图；PNG 可用于预览和其他客户端。
-- 索引中的 `icon_revision: aaa-icons-v1` 单独标记图标修订。图标修订与 Skill 内容版本独立维护；本轮七项更新见[迁入说明](../imports/2026-12-13-aaa-seven-update.md)。
+- 索引中的 `icon_revision: aaa-icons-v1` 单独标记图标修订。图标修订与 Skill 内容版本独立维护；本轮同步见[迁入说明](../../docs/imports/2026-12-13-aaa-perception-evidence.md)。
 
 ## 制作过程
 
@@ -58,7 +61,7 @@
 
 ## 维护来源与客户端显示
 
-图标以仓库为主。八套资源均与更新前相同。内容同步和图标维护分别记录，图标是否在特定客户端显示需要以该客户端实际状态为准。
+图标以仓库为主。原有八套资源均与更新前相同。新增特效专项沿用源包的定制矢量图和 PNG，平台预设保存在该目录的 `assets/icon-legacy-before-aaa-v1.svg`。内容同步和图标维护分别记录，图标是否在特定客户端显示需要以该客户端实际状态为准。
 
 2026-12-12 曾尝试替换 ChatGPT 客户端图标，但客户端重建了预设资源，设置页访问也受限。本轮按用户要求更新仓库资源，不将其报告为客户端显示已更改。
 

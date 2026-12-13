@@ -18,7 +18,7 @@ Square canvas, centered. Tile uses a corner radius around 22% of its size and fi
 
 ## 最终文件
 
-- [SVG 源图](../../skills/aaa-game-audio-design-review-v1-2-0/assets/icon.svg)
-- [128 px PNG](../../skills/aaa-game-audio-design-review-v1-2-0/assets/icon-aaa-v1-128.png)
+- [SVG 源图](../../skills/aaa-game-audio-design-review-v1-3-0/assets/icon.svg)
+- [128 px PNG](../../skills/aaa-game-audio-design-review-v1-3-0/assets/icon-aaa-v1-128.png)
 - [音频图标与尺寸预览](aaa-audio-icon-v1-preview.png)
 - [七款系列预览](aaa-icons-v1-seven-preview.png)

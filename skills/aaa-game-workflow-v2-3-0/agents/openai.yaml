@@ -1,0 +1,13 @@
+interface:
+  display_name: AAA_游戏研发_v2.3.0
+  short_description: 将参考与实际玩家路径转成玩法、原型与验收，按证据修订设计和商业假设
+  default_prompt: 使用 $aaa-game-workflow-v2-3-0，根据现有游戏和参考确定本轮目标，把玩家选择、规则与体验落实到方案或可玩版本，按实际路径修订判断与验收。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

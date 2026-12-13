@@ -1,15 +1,15 @@
 # 2026-12-13 · 七项 AAA 专项更新
 
-本轮从七个独立版本包同步源码。游戏研发为 2.2.0，其余六项为 1.2.0。标识取自新版入口，目录和默认提示词与之对应。每个专项只保留一个当前版本。可从[迁移前的仓库目录](https://github.com/yedan1122/aaa-skills/tree/b66e6b69e89023716e7f7ac7de7f8ec947ee7429/skills)回查旧版。
+本轮从七个独立版本包同步源码。游戏研发为 2.2.0，其余六项为 1.2.0。标识取自新版入口，目录和默认提示词与之对应。当时每个专项只保留一个版本。可从[迁移前的仓库目录](https://github.com/yedan1122/aaa-skills/tree/b66e6b69e89023716e7f7ac7de7f8ec947ee7429/skills)回查旧版。
 
-| 专项 | 旧版与历史目录 | 新版与当前入口 | 包内文件数 |
+| 专项 | 旧版与历史目录 | 本轮对应版本 | 包内文件数 |
 | --- | --- | --- | ---: |
 | AAA_工程推理 | [aaa-engineering-reasoning-v1-1-0](https://github.com/yedan1122/aaa-skills/tree/b66e6b69e89023716e7f7ac7de7f8ec947ee7429/skills/aaa-engineering-reasoning-v1-1-0) | [aaa-engineering-reasoning-v1-2-0](../../skills/aaa-engineering-reasoning-v1-2-0/SKILL.md) | 17 |
-| AAA_游戏研发 | [aaa-game-workflow-v2-1-0](https://github.com/yedan1122/aaa-skills/tree/b66e6b69e89023716e7f7ac7de7f8ec947ee7429/skills/aaa-game-workflow-v2-1-0) | [aaa-game-workflow-v2-2-0](../../skills/aaa-game-workflow-v2-2-0/SKILL.md) | 10 |
-| AAA_交互设计推理 | [aaa-interaction-design-reasoning-v1-1-0](https://github.com/yedan1122/aaa-skills/tree/b66e6b69e89023716e7f7ac7de7f8ec947ee7429/skills/aaa-interaction-design-reasoning-v1-1-0) | [aaa-interaction-design-reasoning-v1-2-0](../../skills/aaa-interaction-design-reasoning-v1-2-0/SKILL.md) | 6 |
-| AAA_美术指导推理 | [aaa-art-direction-reasoning-v1-1-0](https://github.com/yedan1122/aaa-skills/tree/b66e6b69e89023716e7f7ac7de7f8ec947ee7429/skills/aaa-art-direction-reasoning-v1-1-0) | [aaa-art-direction-reasoning-v1-2-0](../../skills/aaa-art-direction-reasoning-v1-2-0/SKILL.md) | 6 |
-| AAA_专业推理转化 | [aaa-professional-reasoning-translation-v1-1-0](https://github.com/yedan1122/aaa-skills/tree/b66e6b69e89023716e7f7ac7de7f8ec947ee7429/skills/aaa-professional-reasoning-translation-v1-1-0) | [aaa-professional-reasoning-translation-v1-2-0](../../skills/aaa-professional-reasoning-translation-v1-2-0/SKILL.md) | 11 |
-| AAA_游戏音频设计与评审推理 | [aaa-game-audio-design-review-v1-1-0](https://github.com/yedan1122/aaa-skills/tree/b66e6b69e89023716e7f7ac7de7f8ec947ee7429/skills/aaa-game-audio-design-review-v1-1-0) | [aaa-game-audio-design-review-v1-2-0](../../skills/aaa-game-audio-design-review-v1-2-0/SKILL.md) | 11 |
+| AAA_游戏研发 | [aaa-game-workflow-v2-1-0](https://github.com/yedan1122/aaa-skills/tree/b66e6b69e89023716e7f7ac7de7f8ec947ee7429/skills/aaa-game-workflow-v2-1-0) | [aaa-game-workflow-v2-2-0](https://github.com/yedan1122/aaa-skills/blob/888270357cbc70eef9508e032feb8d8d383a804b/skills/aaa-game-workflow-v2-2-0/SKILL.md) | 10 |
+| AAA_交互设计推理 | [aaa-interaction-design-reasoning-v1-1-0](https://github.com/yedan1122/aaa-skills/tree/b66e6b69e89023716e7f7ac7de7f8ec947ee7429/skills/aaa-interaction-design-reasoning-v1-1-0) | [aaa-interaction-design-reasoning-v1-2-0](https://github.com/yedan1122/aaa-skills/blob/888270357cbc70eef9508e032feb8d8d383a804b/skills/aaa-interaction-design-reasoning-v1-2-0/SKILL.md) | 6 |
+| AAA_美术指导推理 | [aaa-art-direction-reasoning-v1-1-0](https://github.com/yedan1122/aaa-skills/tree/b66e6b69e89023716e7f7ac7de7f8ec947ee7429/skills/aaa-art-direction-reasoning-v1-1-0) | [aaa-art-direction-reasoning-v1-2-0](https://github.com/yedan1122/aaa-skills/blob/888270357cbc70eef9508e032feb8d8d383a804b/skills/aaa-art-direction-reasoning-v1-2-0/SKILL.md) | 6 |
+| AAA_专业推理转化 | [aaa-professional-reasoning-translation-v1-1-0](https://github.com/yedan1122/aaa-skills/tree/b66e6b69e89023716e7f7ac7de7f8ec947ee7429/skills/aaa-professional-reasoning-translation-v1-1-0) | [aaa-professional-reasoning-translation-v1-2-0](https://github.com/yedan1122/aaa-skills/blob/888270357cbc70eef9508e032feb8d8d383a804b/skills/aaa-professional-reasoning-translation-v1-2-0/SKILL.md) | 11 |
+| AAA_游戏音频设计与评审推理 | [aaa-game-audio-design-review-v1-1-0](https://github.com/yedan1122/aaa-skills/tree/b66e6b69e89023716e7f7ac7de7f8ec947ee7429/skills/aaa-game-audio-design-review-v1-1-0) | [aaa-game-audio-design-review-v1-2-0](https://github.com/yedan1122/aaa-skills/blob/888270357cbc70eef9508e032feb8d8d383a804b/skills/aaa-game-audio-design-review-v1-2-0/SKILL.md) | 11 |
 | AAA_游戏QA与发布评审推理 | [aaa-game-qa-release-review-v1-1-0](https://github.com/yedan1122/aaa-skills/tree/b66e6b69e89023716e7f7ac7de7f8ec947ee7429/skills/aaa-game-qa-release-review-v1-1-0) | [aaa-game-qa-release-review-v1-2-0](../../skills/aaa-game-qa-release-review-v1-2-0/SKILL.md) | 26 |
 
 ## 文件与图标
@@ -28,7 +28,7 @@
 
 ## 检查与局限
 
-使用 Python 3.12 和 PyYAML 6.0.3。仓库结构检查覆盖全部 8 个 Skill。QA 的 21 项本地测试均通过，覆盖帧统计、玩家分群和逐次提示判断，包括错误方向、观察缺失与零分母。可在仓库根目录复跑。
+使用 Python 3.12 和 PyYAML 6.0.3。仓库结构检查覆盖全部 8 个 Skill。QA 的 21 项本地测试均通过，覆盖帧统计、玩家分群和逐次提示判断，包括错误方向、观察缺失与零分母。可在[当时的仓库版本](https://github.com/yedan1122/aaa-skills/tree/888270357cbc70eef9508e032feb8d8d383a804b)根目录复跑。
 
 ```bash
 python3 scripts/validate_skills.py

@@ -1,6 +1,6 @@
 # 技能目录
 
-**已收录 8 个 Skill，覆盖 8 个分类。** 七项以独立版本包为来源，Three.js AAA VFX Builder 沿用原快照。非图标文件包括入口、客户端配置、参考资料、脚本、模板及测试。
+**已收录 9 个 Skill，覆盖 8 个分类。** 特效与 TA 下有两个独立入口，可按概念设计、评审或实时制作选择。
 
 | 分类 | 数量 | 入口 |
 | --- | --- | --- |
@@ -8,12 +8,12 @@
 | 游戏开发 | 1 | [游戏研发](#游戏开发) |
 | 交互设计 | 1 | [交互设计推理](#交互设计) |
 | 美术指导 | 1 | [美术指导推理](#美术指导) |
-| 特效与 TA | 1 | [Three.js AAA VFX Builder](#特效与-ta) |
+| 特效与 TA | 2 | [游戏特效设计与评审推理、Three.js AAA VFX Builder](#特效与-ta) |
 | 通用方法 | 1 | [专业推理转化](#通用方法) |
 | 游戏音频 | 1 | [游戏音频设计与评审推理](#游戏音频) |
 | 游戏 QA | 1 | [游戏 QA 与发布评审](#游戏-qa) |
 
-技术标识与各包的 `name` 一致。版本见 [catalog.json](../catalog.json)，目录迁移和历史链接见[本轮记录](../docs/imports/2026-12-13-aaa-seven-update.md)。
+技术标识与各包的 `name` 一致。版本见 [catalog.json](../catalog.json)，目录迁移和历史链接见[本轮记录](../docs/imports/2026-12-13-aaa-perception-evidence.md)。
 
 ## 工程研发
 
@@ -27,33 +27,36 @@
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_游戏研发_v2.2.0 | 2.2.0 | `experimental` | [打开 Skill](aaa-game-workflow-v2-2-0/SKILL.md) |
+| AAA_游戏研发_v2.3.0 | 2.3.0 | `experimental` | [打开 Skill](aaa-game-workflow-v2-3-0/SKILL.md) |
 
-从玩家选择与失败路径生成可玩规则，检验学习、多人协作、经济供需和商业假设。技术标识为 `aaa-game-workflow-v2-2-0`，包含 8 个非图标文件。
+把玩家路径、分层与经营假设落实到可玩方案。分开检验抵达目标和掌握机制，按真实行为修正设计与验收。技术标识为 `aaa-game-workflow-v2-3-0`，包含 8 个非图标文件。
 
 ## 交互设计
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_交互设计推理_v1.2.0 | 1.2.0 | `experimental` | [打开 Skill](aaa-interaction-design-reasoning-v1-2-0/SKILL.md) |
+| AAA_交互设计推理_v1.3.0 | 1.3.0 | `experimental` | [打开 Skill](aaa-interaction-design-reasoning-v1-3-0/SKILL.md) |
 
-对照多条操作路径与恢复成本，判断使用者能否理解反馈、独立完成任务并迁移所学。技术标识为 `aaa-interaction-design-reasoning-v1-2-0`，包含 4 个非图标文件。
+核对操作预期、可见反馈、实际写入与恢复结果，定位误操作和返工原因，修订交互要求。技术标识为 `aaa-interaction-design-reasoning-v1-3-0`，包含 4 个非图标文件。
 
 ## 美术指导
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_美术指导推理_v1.2.0 | 1.2.0 | `experimental` | [打开 Skill](aaa-art-direction-reasoning-v1-2-0/SKILL.md) |
+| AAA_美术指导推理_v1.3.0 | 1.3.0 | `experimental` | [打开 Skill](aaa-art-direction-reasoning-v1-3-0/SKILL.md) |
 
-提炼系列风格，按观看情境、误读方向和判断时机选择视觉表现，区分个人审美与身份展示。技术标识为 `aaa-art-direction-reasoning-v1-2-0`，包含 4 个非图标文件。
+提炼系列风格，对照认可稿、导入资源和最终画面，区分源稿返工、显示修复与审美选择。技术标识为 `aaa-art-direction-reasoning-v1-3-0`，包含 4 个非图标文件。
 
 ## 特效与 TA
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
+| AAA_游戏特效设计与评审推理_v1.1.0 | 1.1.0 | `experimental` | [打开 Skill](aaa-game-vfx-design-review-v1-1-0/SKILL.md) |
 | Three.js AAA VFX Builder | 未声明；按安装快照保存 | `experimental` | [打开 Skill](threejs-aaa-vfx-builder/SKILL.md) |
 
-设计并实现 Three.js 实时特效、时序、Shader、拖尾与光学后处理。 技术标识：`threejs-aaa-vfx-builder`。当前包含 12 个与安装源一致的非图标文件。
+**游戏特效设计与评审推理**　从动态参考推导特效创意和制作方案，对齐可见线索、生效范围与行动时机，评审同屏表现与接入。技术标识为 `aaa-game-vfx-design-review-v1-1-0`。含 5 份参考资料和 2 个可选脚本，具体依赖见[量测说明](aaa-game-vfx-design-review-v1-1-0/references/measurement.md)。
+
+**Three.js AAA VFX Builder**　设计并实现 Three.js 实时特效、时序、Shader、拖尾与光学后处理。 技术标识：`threejs-aaa-vfx-builder`。当前包含 12 个与安装源一致的非图标文件。
 
 仓库快照标识为 `0.0.0+snapshot.20261211.5094b56c`，仅用于追溯原安装源，不表示作者正式发布了该版本。保留 Majid Manzarpour 的 [MIT 许可证](threejs-aaa-vfx-builder/LICENSE)。运行源模块需由目标工程提供 Three.js；包内提及的其他 Skill 属于可选协作项。
 
@@ -61,9 +64,9 @@
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_专业推理转化_v1.2.0 | 1.2.0 | `experimental` | [打开 Skill](aaa-professional-reasoning-translation-v1-2-0/SKILL.md) |
+| AAA_专业推理转化_v1.3.0 | 1.3.0 | `experimental` | [打开 Skill](aaa-professional-reasoning-translation-v1-3-0/SKILL.md) |
 
-将模糊输入和专业案例转成可执行的判断，检验条件差异、资源约束、反事实和类比边界。技术标识为 `aaa-professional-reasoning-translation-v1-2-0`，包含 9 个非图标文件。
+将模糊输入和参考转为专业判断或独立专项。当依据失效时，区分同源报告与独立证据，更新受影响的交付。技术标识为 `aaa-professional-reasoning-translation-v1-3-0`，包含 9 个非图标文件。
 
 ## 游戏 QA
 
@@ -77,9 +80,9 @@
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_游戏音频设计与评审推理_v1.2.0 | 1.2.0 | `experimental` | [打开 Skill](aaa-game-audio-design-review-v1-2-0/SKILL.md) |
+| AAA_游戏音频设计与评审推理_v1.3.0 | 1.3.0 | `experimental` | [打开 Skill](aaa-game-audio-design-review-v1-3-0/SKILL.md) |
 
-设计音效与互动音乐，结合设备、声部竞争、双向误听和重复疲劳确定制作与复听要求。技术标识为 `aaa-game-audio-design-review-v1-2-0`，包含 9 个非图标文件。
+设计游戏音效与互动音乐，按设备和同场条件区分听感、出声、误听与迟答，修订混音和验收要求。技术标识为 `aaa-game-audio-design-review-v1-3-0`，包含 9 个非图标文件。
 
 含 6 份参考资料及 1 个可选的本地音轨窗口检查脚本。常规设计与评审可独立完成。
 
@@ -92,9 +95,11 @@
 | `validated` | 已有可核对的实际案例记录；适用边界见报告 |
 | `deprecated` | 保留供追溯，已不作为当前推荐版本 |
 
-本轮核对了七个版本包的文件、图标和结构，并复跑 QA 的离线自动化测试。脚本结果不代表实际游戏效果。
+本轮对照已安装版本核查 9 项，更新 5 项并新增游戏特效设计与评审。工程、QA 和 Three.js 制作工具沿用原目录。
 
-- [七项更新及适用范围](../docs/imports/2026-12-13-aaa-seven-update.md) / [源文件 SHA-256](../docs/imports/2026-12-13-aaa-seven-update.manifest.json)
+- [感知与证据更新及检查范围](../docs/imports/2026-12-13-aaa-perception-evidence.md) / [源文件 SHA-256](../docs/imports/2026-12-13-aaa-perception-evidence.manifest.json)
+
+- [前一轮七项更新及适用范围](../docs/imports/2026-12-13-aaa-seven-update.md) / [源文件 SHA-256](../docs/imports/2026-12-13-aaa-seven-update.manifest.json)
 
 - [2026-12-13 工程推理 1.1.0 补充记录](../docs/imports/2026-12-13-engineering-1.1.0.md) / [源文件清单](../docs/imports/2026-12-13-engineering-1.1.0.manifest.json)
 - [2026-12-13 更新记录与标识映射](../docs/imports/2026-12-13-installed-aaa-update.md) / [非图标源文件 SHA-256 清单](../docs/imports/2026-12-13-installed-aaa-update.manifest.json)

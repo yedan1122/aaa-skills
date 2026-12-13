@@ -1,0 +1,13 @@
+interface:
+  display_name: AAA_游戏音频设计与评审推理_v1.3.0
+  short_description: 从听感与玩法设计音效和配乐，按设备与同场条件复听，修订混音和验收要求
+  default_prompt: 使用 $aaa-game-audio-design-review-v1-3-0，从玩法与听感推导声音方案，根据设备、混音和实际反馈区分偏好、误听与漏播，交付制作要求及必要的复听方法。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

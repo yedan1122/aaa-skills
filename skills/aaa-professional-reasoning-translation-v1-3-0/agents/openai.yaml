@@ -1,0 +1,13 @@
+interface:
+  display_name: AAA_专业推理转化_v1.3.0
+  short_description: 从模糊意图和参考提炼专业决策，用现实结果校正判断、任务书与专项能力
+  default_prompt: 使用 $aaa-professional-reasoning-translation-v1-3-0，从现有材料提炼专业选择，按我的目标交付方案、指令或独立专项。遇到相反证据时，保留有效部分，更新受影响的判断与执行要求。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
