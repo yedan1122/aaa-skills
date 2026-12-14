@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "kind": "installed-skill-import",
+  "source": "Active installation. Six non-icon files copied verbatim. Three icon files mapped to AAA repository names.",
+  "previous_repository_commit": "53d352d3b742ed2f7dfeb104169f8a312b73b563",
+  "scope": {
+    "updated_skills": 0,
+    "added_skills": 1,
+    "unchanged_skills": 10,
+    "source_files": 9,
+    "source_non_icon_files": 6,
+    "repository_files_in_scope": 9,
+    "unchanged_icon_files": 29
+  },
+  "unchanged_ids": [
+    "aaa-game-qa-release-review-v1-2-0",
+    "aaa-engineering-reasoning-v1-2-0",
+    "aaa-autonomous-performance-optimization-v1-0-0",
+    "aaa-game-workflow-v2-3-0",
+    "aaa-interaction-design-reasoning-v1-3-0",
+    "aaa-art-direction-reasoning-v1-3-0",
+    "aaa-game-vfx-design-review-v1-1-0",
+    "threejs-aaa-vfx-builder",
+    "aaa-professional-reasoning-translation-v1-3-0",
+    "aaa-game-audio-design-review-v1-3-0"
+  ],
+  "icon_manifest": "docs/icons/aaa-icons-v1-eleven.manifest.json",
+  "skills": [
+    {
+      "id": "aaa-story-screenwriting-reasoning-v1-0-0",
+      "previous_id": null,
+      "display_name": "AAA_故事与剧本创作推理_v1.0.0",
+      "source_version": "1.0.0",
+      "previous_version": null,
+      "source_file_count": 9,
+      "source_non_icon_file_count": 6,
+      "repository_file_count": 9,
+      "files": [
+        {
+          "path": "skills/aaa-story-screenwriting-reasoning-v1-0-0/SKILL.md",
+          "bytes": 5932,
+          "sha256": "b7af250e2b856b6023d245409ac169d9cf6a8e289ffeb95c1930818741f2e695"
+        },
+        {
+          "path": "skills/aaa-story-screenwriting-reasoning-v1-0-0/agents/openai.yaml",
+          "bytes": 543,
+          "sha256": "567b05ecd7331c23f1df3f495b9eda2836595615daa1bc4311a9f2556c45f5fa"
+        },
+        {
+          "path": "skills/aaa-story-screenwriting-reasoning-v1-0-0/references/audience-and-revision.md",
+          "bytes": 4431,
+          "sha256": "eb7443f95c5fb5a9d96a1b92cc9c8abbed7dc7f0072daebb6d607acd03c0f9d1"
+        },
+        {
+          "path": "skills/aaa-story-screenwriting-reasoning-v1-0-0/references/interactive.md",
+          "bytes": 3468,
+          "sha256": "d90c51b9892acec9b9a4db63e595ce001938a410c6385b7bfea7cee60e4aa96c"
+        },
+        {
+          "path": "skills/aaa-story-screenwriting-reasoning-v1-0-0/references/invention-and-character.md",
+          "bytes": 4234,
+          "sha256": "945db767f53103e063ae5329dbd5a6be1cb870875cd7e9bd5b6a372b15b146a5"
+        },
+        {
+          "path": "skills/aaa-story-screenwriting-reasoning-v1-0-0/references/screen-and-series.md",
+          "bytes": 4381,
+          "sha256": "d71cd4514d925fbba69da725c588f5a076a5781c3a8e52d93e527f9d9d114e2c"
+        }
+      ],
+      "source_icons": [
+        {
+          "path": "assets/icon-aaa-v1-128.png",
+          "bytes": 4212,
+          "sha256": "8f0db5f3092d53dd0e17af9d49a3b85d2ac44659097cc5b77c04ee3a4fc099de"
+        },
+        {
+          "path": "assets/icon-aaa-v1.svg",
+          "bytes": 720,
+          "sha256": "e902253dad407e60ad368c290ddeac00757e6340dd3af8f59fd672832369ddfb"
+        },
+        {
+          "path": "assets/icon.svg",
+          "bytes": 1210,
+          "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+        }
+      ],
+      "icons": [
+        {
+          "path": "skills/aaa-story-screenwriting-reasoning-v1-0-0/assets/icon-aaa-v1-128.png",
+          "bytes": 4212,
+          "sha256": "8f0db5f3092d53dd0e17af9d49a3b85d2ac44659097cc5b77c04ee3a4fc099de"
+        },
+        {
+          "path": "skills/aaa-story-screenwriting-reasoning-v1-0-0/assets/icon-legacy-before-aaa-v1.svg",
+          "bytes": 1210,
+          "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+        },
+        {
+          "path": "skills/aaa-story-screenwriting-reasoning-v1-0-0/assets/icon.svg",
+          "bytes": 720,
+          "sha256": "e902253dad407e60ad368c290ddeac00757e6340dd3af8f59fd672832369ddfb"
+        }
+      ]
+    }
+  ]
+}

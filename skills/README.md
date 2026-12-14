@@ -1,6 +1,6 @@
 # 技能目录
 
-**已收录 10 个 Skill，覆盖 8 个分类。** 工程研发下可选工程推理或自主性能优化。特效与 TA 下可选设计评审或实时制作。
+**已收录 11 个 Skill，覆盖 9 个分类。** 工程研发下可选工程推理或自主性能优化。特效与 TA 下可选设计评审或实时制作。
 
 | 分类 | 数量 | 入口 |
 | --- | --- | --- |
@@ -12,8 +12,9 @@
 | 通用方法 | 1 | [专业推理转化](#通用方法) |
 | 游戏音频 | 1 | [游戏音频设计与评审推理](#游戏音频) |
 | 游戏 QA | 1 | [游戏 QA 与发布评审](#游戏-qa) |
+| 故事与编剧 | 1 | [故事与剧本创作推理](#故事与编剧) |
 
-技术标识与各包的 `name` 一致。版本见 [catalog.json](../catalog.json)，新增内容与验证情况见[本轮记录](../docs/imports/2026-12-14-autonomous-performance-1.0.0.md)。
+技术标识与各包的 `name` 一致。版本见 [catalog.json](../catalog.json)，新增内容与验证情况见[本轮记录](../docs/imports/2026-12-14-story-screenwriting-1.0.0.md)。
 
 ## 工程研发
 
@@ -89,6 +90,14 @@
 
 含 6 份参考资料及 1 个可选的本地音轨窗口检查脚本。常规设计与评审可独立完成。
 
+## 故事与编剧
+
+| 名称 | 来源版本 | 状态 | 源文件 |
+| --- | --- | --- | --- |
+| AAA_故事与剧本创作推理_v1.0.0 | 1.0.0 | `experimental` | [打开 Skill](aaa-story-screenwriting-reasoning-v1-0-0/SKILL.md) |
+
+从人物的处境与选择推演剧情，安排观众得知真相的时机。可写短片、电影、连续剧和游戏剧情，也可只改一句台词。技术标识为 `aaa-story-screenwriting-reasoning-v1-0-0`，包含 6 个非图标文件。按需查阅[创意与人物](aaa-story-screenwriting-reasoning-v1-0-0/references/invention-and-character.md)、[观众预期与改稿](aaa-story-screenwriting-reasoning-v1-0-0/references/audience-and-revision.md)、[影视与剧集](aaa-story-screenwriting-reasoning-v1-0-0/references/screen-and-series.md)及[交互叙事](aaa-story-screenwriting-reasoning-v1-0-0/references/interactive.md)。
+
 ## 状态与维护
 
 | 状态 | 含义 |
@@ -98,7 +107,9 @@
 | `validated` | 已有可核对的实际案例记录；适用边界见报告 |
 | `deprecated` | 保留供追溯，已不作为当前推荐版本 |
 
-本轮新增自主性能优化 1.0.0，原有九项目录和版本保持不变。
+本轮新增故事与编剧分类及故事与剧本创作推理 1.0.0。
+
+- [2026-12-14 故事与剧本创作推理迁入与试写](../docs/imports/2026-12-14-story-screenwriting-1.0.0.md) / [源文件 SHA-256](../docs/imports/2026-12-14-story-screenwriting-1.0.0.manifest.json)
 
 - [2026-12-14 自主性能优化迁入与验证](../docs/imports/2026-12-14-autonomous-performance-1.0.0.md) / [源文件 SHA-256](../docs/imports/2026-12-14-autonomous-performance-1.0.0.manifest.json)
 

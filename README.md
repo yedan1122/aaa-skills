@@ -2,11 +2,11 @@
 
 **丹爷的 AI 技能库**
 
-面向工程研发、游戏开发、交互设计、美术、特效、游戏音频、游戏 QA 与专业推理转化的个人 AI Skill 仓库。统一管理可复用的工作方法、判断规则、参考资料与执行工具，并通过实际案例持续迭代。
+面向工程研发、游戏开发、交互设计、美术、特效、游戏音频、游戏 QA、故事与编剧及专业推理转化的个人 AI Skill 仓库。统一管理可复用的工作方法、判断规则、参考资料与执行工具，并通过实际案例持续迭代。
 
 ## 当前状态
 
-**10 个 Skill，8 个分类。** 2026-12-14 在工程研发分类新增[自主性能优化 1.0.0](skills/aaa-autonomous-performance-optimization-v1-0-0/SKILL.md)，可用于定位瓶颈、实测提速和比较两个版本。
+**11 个 Skill，9 个分类。** 2026-12-14 新增故事与编剧分类，收录[故事与剧本创作推理 1.0.0](skills/aaa-story-screenwriting-reasoning-v1-0-0/SKILL.md)，用于开发原创故事、编写影视与游戏剧本、诊断剧情和改稿。
 
 需要判断特效该怎么设计、玩家能否看懂，先用[游戏特效设计与评审推理](skills/aaa-game-vfx-design-review-v1-1-0/SKILL.md)。要在 Three.js 里制作实时效果，用 [Three.js AAA VFX Builder](skills/threejs-aaa-vfx-builder/SKILL.md)。
 
@@ -22,8 +22,9 @@
 | <img src="skills/aaa-professional-reasoning-translation-v1-3-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_专业推理转化_v1.3.0"> | 通用方法 | [AAA_专业推理转化](skills/aaa-professional-reasoning-translation-v1-3-0/SKILL.md) | 1.3.0 |
 | <img src="skills/aaa-game-audio-design-review-v1-3-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_游戏音频设计与评审推理_v1.3.0"> | 游戏音频 | [AAA_游戏音频设计与评审推理](skills/aaa-game-audio-design-review-v1-3-0/SKILL.md) | 1.3.0 |
 | <img src="skills/aaa-game-qa-release-review-v1-2-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="游戏 QA"> | 游戏 QA | [AAA_游戏QA与发布评审推理](skills/aaa-game-qa-release-review-v1-2-0/SKILL.md) | 1.2.0 |
+| <img src="skills/aaa-story-screenwriting-reasoning-v1-0-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="场记板"> | 故事与编剧 | [AAA_故事与剧本创作推理](skills/aaa-story-screenwriting-reasoning-v1-0-0/SKILL.md) | 1.0.0 |
 
-十项均为 `experimental`。查看[自主性能优化迁入与验证记录](docs/imports/2026-12-14-autonomous-performance-1.0.0.md)、[源文件清单](docs/imports/2026-12-14-autonomous-performance-1.0.0.manifest.json)和[十款图标清单](docs/icons/aaa-icons-v1-ten.manifest.json)。上次更新见[感知与证据](docs/imports/2026-12-13-aaa-perception-evidence.md)。
+十一项均为 `experimental`。查看[故事与剧本创作推理迁入与试写记录](docs/imports/2026-12-14-story-screenwriting-1.0.0.md)、[源文件清单](docs/imports/2026-12-14-story-screenwriting-1.0.0.manifest.json)和[十一款图标清单](docs/icons/aaa-icons-v1-eleven.manifest.json)。上次更新见[自主性能优化](docs/imports/2026-12-14-autonomous-performance-1.0.0.md)。
 
 ## 快速入口
 
@@ -49,6 +50,7 @@
 | 通用方法 | 可跨项目复用的分析、推理与协作方法 |
 | 游戏音频 | 音效、环境声、BGM、互动音乐、混音与声音评审 |
 | 游戏 QA | 玩家体验、性能、经济、回归与发布评审 |
+| 故事与编剧 | 原创故事、人物心理、观众预期、影视分场、剧集、互动叙事与改稿 |
 
 分类用于查找；Skill 源文件统一放在 `skills/<skill-id>/`，按自身用途独立维护。
 

@@ -1,6 +1,6 @@
 # Skill 验证记录
 
-这里保存实际使用与对照验证的证据。当前收录 10 个 Skill，均保留 `experimental` 状态。新增[自主性能优化的实测与限制](../imports/2026-12-14-autonomous-performance-1.0.0.md)。历史记录见[感知与证据](../imports/2026-12-13-aaa-perception-evidence.md)和[七个版本包检查](../imports/2026-12-13-aaa-seven-update.md)。
+这里保存实际使用与对照验证的证据。当前收录 11 个 Skill，均保留 `experimental` 状态。最新记录见[故事与剧本创作的四项试写](../imports/2026-12-14-story-screenwriting-1.0.0.md)。历史记录见[自主性能优化的实测与限制](../imports/2026-12-14-autonomous-performance-1.0.0.md)、[感知与证据](../imports/2026-12-13-aaa-perception-evidence.md)和[七个版本包检查](../imports/2026-12-13-aaa-seven-update.md)。
 
 2026-12-11 的[迁入记录](../imports/2026-12-11-installed-aaa.md)与 2026-12-12 的[专业推理转化补充记录](../imports/2026-12-12-professional-reasoning-translation.md)说明各批次原始源文件一致性与结构检查。来源包自带的测试用例、静态验证结果和未执行的对照方案保持原样，不能据此判定行为验证已经完成。
 
