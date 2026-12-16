@@ -156,6 +156,20 @@
       "source_manifest": "docs/imports/2026-12-16-aaa-first-principles.manifest.json",
       "icon": "skills/aaa-story-screenwriting-reasoning-v1-1-0/assets/icon.svg",
       "icon_revision": "aaa-icons-v1"
+    },
+    {
+      "id": "aaa-motion-design-animation-direction-v1-0-0",
+      "display_name": "AAA_动态表现与动画指导推理_v1.0.0",
+      "version": "1.0.0",
+      "source_version": "1.0.0",
+      "version_origin": "declared",
+      "category": "animation",
+      "status": "experimental",
+      "path": "skills/aaa-motion-design-animation-direction-v1-0-0",
+      "summary": "从题材、材质、情绪与玩法判断动静和节奏，制作和评审角色、Spine 界面、自然物、破碎与机械动画。",
+      "source_manifest": "docs/imports/2026-12-17-motion-direction-1.0.0.manifest.json",
+      "icon": "skills/aaa-motion-design-animation-direction-v1-0-0/assets/icon.svg",
+      "icon_revision": "aaa-icons-v1"
     }
   ]
 }

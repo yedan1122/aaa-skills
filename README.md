@@ -2,11 +2,11 @@
 
 **丹爷的 AI 技能库**
 
-面向工程研发、游戏开发、交互设计、美术、特效、游戏音频、游戏 QA、故事与编剧及专业推理转化的个人 AI Skill 仓库。统一管理可复用的工作方法、判断规则、参考资料与执行工具，并通过实际案例持续迭代。
+面向工程研发、游戏开发、交互设计、美术、动画、特效、游戏音频、游戏 QA、故事与编剧及专业推理转化的个人 AI Skill 仓库。统一管理可复用的工作方法、判断规则、参考资料与执行工具，并通过实际案例持续迭代。
 
 ## 当前状态
 
-**11 个 Skill，9 个分类。** 2026-12-16 更新八项。遇到“必须这样做吗”，专业推理转化会按需检查能否替换手段。游戏研发、美术、交互、特效、音频、故事和 Three.js 各自补充了可操作的判断与验证方法。工程、自主性能优化和游戏 QA 沿用原版。
+**12 个 Skill，10 个分类。** 2026-12-17 新增[动态表现与动画指导推理](skills/aaa-motion-design-animation-direction-v1-0-0/SKILL.md)。从角色眼神、界面待机到风吹草动、物件破碎和机械联动，按对象、镜头与玩法决定动作，附轨迹检查工具。原有十一项维持现版。
 
 需要判断特效该怎么设计、玩家能否看懂，先用[游戏特效设计与评审推理](skills/aaa-game-vfx-design-review-v1-2-0/SKILL.md)。要在 Three.js 里制作实时效果，用 [Three.js AAA VFX Builder](skills/threejs-aaa-vfx-builder/SKILL.md)。
 
@@ -17,6 +17,7 @@
 | <img src="skills/aaa-game-workflow-v2-4-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_游戏研发_v2.4.0"> | 游戏开发 | [AAA_游戏研发](skills/aaa-game-workflow-v2-4-0/SKILL.md) | 2.4.0 |
 | <img src="skills/aaa-interaction-design-reasoning-v1-4-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_交互设计推理_v1.4.0"> | 交互设计 | [AAA_交互设计推理](skills/aaa-interaction-design-reasoning-v1-4-0/SKILL.md) | 1.4.0 |
 | <img src="skills/aaa-art-direction-reasoning-v1-5-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_美术指导推理_v1.5.0"> | 美术指导 | [AAA_美术指导推理](skills/aaa-art-direction-reasoning-v1-5-0/SKILL.md) | 1.5.0 |
+| <img src="skills/aaa-motion-design-animation-direction-v1-0-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="关键帧与运动弧线"> | 动画指导 | [AAA_动态表现与动画指导推理](skills/aaa-motion-design-animation-direction-v1-0-0/SKILL.md) | 1.0.0 |
 | <img src="skills/aaa-game-vfx-design-review-v1-2-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_游戏特效设计与评审推理_v1.2.0"> | 特效与 TA | [AAA_游戏特效设计与评审推理](skills/aaa-game-vfx-design-review-v1-2-0/SKILL.md) | 1.2.0 |
 | <img src="skills/threejs-aaa-vfx-builder/assets/icon-aaa-v1-128.png" width="28" height="28" alt="Three.js AAA VFX Builder"> | 特效与 TA | [Three.js AAA VFX Builder](skills/threejs-aaa-vfx-builder/SKILL.md) | 源版本未声明，按安装快照保存 |
 | <img src="skills/aaa-professional-reasoning-translation-v1-4-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_专业推理转化_v1.4.0"> | 通用方法 | [AAA_专业推理转化](skills/aaa-professional-reasoning-translation-v1-4-0/SKILL.md) | 1.4.0 |
@@ -24,7 +25,7 @@
 | <img src="skills/aaa-game-qa-release-review-v1-2-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="游戏 QA"> | 游戏 QA | [AAA_游戏QA与发布评审推理](skills/aaa-game-qa-release-review-v1-2-0/SKILL.md) | 1.2.0 |
 | <img src="skills/aaa-story-screenwriting-reasoning-v1-1-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="场记板"> | 故事与编剧 | [AAA_故事与剧本创作推理](skills/aaa-story-screenwriting-reasoning-v1-1-0/SKILL.md) | 1.1.0 |
 
-十一项均为 `experimental`。查看[本轮升级与版本映射](docs/imports/2026-12-16-aaa-first-principles.md)、[对照结果与局限](docs/validation/2026-12-16-aaa-first-principles.md)、[源文件清单](docs/imports/2026-12-16-aaa-first-principles.manifest.json)和[十一款图标清单](docs/icons/aaa-icons-v1-2026-12-16.manifest.json)。
+十二项均为 `experimental`。查看[动画制作示例与验证边界](docs/validation/2026-12-17-motion-direction-1.0.0.md)、[本次迁入记录](docs/imports/2026-12-17-motion-direction-1.0.0.md)、[十二款图标清单](docs/icons/aaa-icons-v1-2026-12-17.manifest.json)及[上一轮八项升级](docs/imports/2026-12-16-aaa-first-principles.md)。
 
 ## 快速入口
 
@@ -46,6 +47,7 @@
 | 游戏开发 | 游戏分析、玩法拆解、研发工作流与垂直切片 |
 | 交互设计 | 意图识别、操作流程、信息组织与体验权衡 |
 | 美术指导 | 风格分析、概念转化、视觉表达与制作判断 |
+| 动画指导 | 动作设计与评审、角色表演、界面动效、环境运动、物理与机构约束 |
 | 特效与 TA | 特效设计、动态表现评审、Shader、实时效果与技术美术工具 |
 | 通用方法 | 可跨项目复用的分析、推理与协作方法 |
 | 游戏音频 | 音效、环境声、BGM、互动音乐、混音与声音评审 |

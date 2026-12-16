@@ -1,6 +1,6 @@
 # 技能目录
 
-**已收录 11 个 Skill，覆盖 9 个分类。** 工程研发下可选工程推理或自主性能优化。特效与 TA 下可选设计评审或实时制作。
+**已收录 12 个 Skill，覆盖 10 个分类。** 工程研发下可选工程推理或自主性能优化。特效与 TA 下可选设计评审或实时制作。
 
 | 分类 | 数量 | 入口 |
 | --- | --- | --- |
@@ -8,13 +8,14 @@
 | 游戏开发 | 1 | [游戏研发](#游戏开发) |
 | 交互设计 | 1 | [交互设计推理](#交互设计) |
 | 美术指导 | 1 | [美术指导推理](#美术指导) |
+| 动画指导 | 1 | [动态表现与动画指导推理](#动画指导) |
 | 特效与 TA | 2 | [游戏特效设计与评审推理、Three.js AAA VFX Builder](#特效与-ta) |
 | 通用方法 | 1 | [专业推理转化](#通用方法) |
 | 游戏音频 | 1 | [游戏音频设计与评审推理](#游戏音频) |
 | 游戏 QA | 1 | [游戏 QA 与发布评审](#游戏-qa) |
 | 故事与编剧 | 1 | [故事与剧本创作推理](#故事与编剧) |
 
-技术标识与各包的 `name` 一致。版本见 [catalog.json](../catalog.json)，使用示例和验证情况见[本轮记录](../docs/validation/2026-12-16-aaa-first-principles.md)。
+技术标识与各包的 `name` 一致。版本见 [catalog.json](../catalog.json)，使用示例和验证情况见[动画指导](../docs/validation/2026-12-17-motion-direction-1.0.0.md)和[上一轮升级](../docs/validation/2026-12-16-aaa-first-principles.md)。
 
 ## 工程研发
 
@@ -50,6 +51,18 @@
 | AAA_美术指导推理_v1.5.0 | 1.5.0 | `experimental` | [打开 Skill](aaa-art-direction-reasoning-v1-5-0/SKILL.md) |
 
 提炼系列风格和动作身份，对照轮廓、支点与实屏表现，按需进行独立评审和反例复查。技术标识为 `aaa-art-direction-reasoning-v1-5-0`，包含 8 个非图标文件。
+
+## 动画指导
+
+| 名称 | 来源版本 | 状态 | 源文件 |
+| --- | --- | --- | --- |
+| AAA_动态表现与动画指导推理_v1.0.0 | 1.0.0 | `experimental` | [打开 Skill](aaa-motion-design-animation-direction-v1-0-0/SKILL.md) |
+
+从静态图、实录、工程或一句感受，判断动作的原因、支点、先后和收尾。技术标识为 `aaa-motion-design-animation-direction-v1-0-0`。含五份参考资料和一个可选的 Python 轨迹检查脚本。
+
+- 做主界面时，先看[Spine 分层、遮挡与打断](aaa-motion-design-animation-direction-v1-0-0/references/spine-ui.md)。做角色或怪物时，看[性格表演与支撑](aaa-motion-design-animation-direction-v1-0-0/references/performance.md)。
+- 给环境、物件和机关安排节奏时，看[对象与约束](aaa-motion-design-animation-direction-v1-0-0/references/world-and-machines.md)和[风格迁移](aaa-motion-design-animation-direction-v1-0-0/references/rhythm-and-style.md)。
+- 已有动作样本时，看[检查方法和示例输入](aaa-motion-design-animation-direction-v1-0-0/references/verification.md)。[轨迹脚本](aaa-motion-design-animation-direction-v1-0-0/scripts/motion_probe.py)读取本地 CSV，无需第三方库。
 
 ## 特效与 TA
 
@@ -107,9 +120,11 @@
 | `validated` | 已有可核对的实际案例记录；适用边界见报告 |
 | `deprecated` | 保留供追溯，已不作为当前推荐版本 |
 
-2026-12-16 更新八项，三项维持现版。
+2026-12-17 新增动画指导，既有十一项沿用原版本。
 
-- [升级内容与前后版本](../docs/imports/2026-12-16-aaa-first-principles.md) / [文件清单](../docs/imports/2026-12-16-aaa-first-principles.manifest.json) / [对照与验证](../docs/validation/2026-12-16-aaa-first-principles.md)
+- [动态表现与动画指导推理迁入](../docs/imports/2026-12-17-motion-direction-1.0.0.md) / [逐文件清单](../docs/imports/2026-12-17-motion-direction-1.0.0.manifest.json) / [试用与验证](../docs/validation/2026-12-17-motion-direction-1.0.0.md)
+
+- [2026-12-16 升级内容与前后版本](../docs/imports/2026-12-16-aaa-first-principles.md) / [文件清单](../docs/imports/2026-12-16-aaa-first-principles.manifest.json) / [对照与验证](../docs/validation/2026-12-16-aaa-first-principles.md)
 
 - [2026-12-14 故事与剧本创作推理迁入与试写](../docs/imports/2026-12-14-story-screenwriting-1.0.0.md) / [源文件 SHA-256](../docs/imports/2026-12-14-story-screenwriting-1.0.0.manifest.json)
 

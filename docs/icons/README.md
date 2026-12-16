@@ -1,10 +1,12 @@
 # AAA Icons v1
 
-当前系列共有 **11 款图标**。新版本目录沿用原图，见[现行清单](aaa-icons-v1-2026-12-16.manifest.json)和[上次清单](aaa-icons-v1-eleven.manifest.json)。
+当前系列共有 **12 款图标**。新增动态表现与动画指导，已有十一款沿用原图。见[现行清单](aaa-icons-v1-2026-12-17.manifest.json)和[上次清单](aaa-icons-v1-2026-12-16.manifest.json)。
 
 图标以仓库为维护来源。同步已安装 Skill 时，迁入新版内容并保留仓库图标资产。
 
-![前七款图标预览](aaa-icons-v1-seven-preview.png)
+![十二款图标按首页顺序并排，含 48、32、24、16 像素与单色对照。第六列为动画指导。](aaa-icons-v1-twelve-check.png)
+
+[前七款图标历史预览](aaa-icons-v1-seven-preview.png)
 
 | 游戏 QA 与发布评审 | 游戏特效设计与评审 | 自主性能优化 | 故事与剧本创作 |
 | --- | --- | --- | --- |
@@ -19,6 +21,7 @@
 | 游戏研发 | 手柄 | 双握把和两个主要按键，表达可玩的游戏与体验实现。 | [SVG](../../skills/aaa-game-workflow-v2-4-0/assets/icon.svg) · [PNG](../../skills/aaa-game-workflow-v2-4-0/assets/icon-aaa-v1-128.png) |
 | 交互设计推理 | 鼠标指针 | 斜向指针与明确凹口，表达用户操作、控制与选择。 | [SVG](../../skills/aaa-interaction-design-reasoning-v1-4-0/assets/icon.svg) · [PNG](../../skills/aaa-interaction-design-reasoning-v1-4-0/assets/icon-aaa-v1-128.png) |
 | 美术指导推理 | 视觉之眼 | 横向眼形和菱形瞳心，表达视觉判断、风格与定调。 | [SVG](../../skills/aaa-art-direction-reasoning-v1-5-0/assets/icon.svg) · [PNG](../../skills/aaa-art-direction-reasoning-v1-5-0/assets/icon-aaa-v1-128.png) |
+| 动态表现与动画指导推理 | 关键帧与运动弧线 | 菱形标记转折，弧线带向圆形落点。 | [SVG](../../skills/aaa-motion-design-animation-direction-v1-0-0/assets/icon.svg) · [PNG](../../skills/aaa-motion-design-animation-direction-v1-0-0/assets/icon-aaa-v1-128.png) |
 | 游戏特效设计与评审 | 星芒与拖尾 | 星芒标记视觉峰值，弧形拖尾表达运动方向。 | [SVG](../../skills/aaa-game-vfx-design-review-v1-2-0/assets/icon.svg) · [PNG](../../skills/aaa-game-vfx-design-review-v1-2-0/assets/icon-aaa-v1-128.png) |
 | Three.js AAA VFX | 闪电 | 单个折线实体，表达能量、冲击和瞬时变化。 | [SVG](../../skills/threejs-aaa-vfx-builder/assets/icon.svg) · [PNG](../../skills/threejs-aaa-vfx-builder/assets/icon-aaa-v1-128.png) |
 | 专业推理转化 | 汇流箭头 | 三路输入汇为向右输出，表达意图与材料转成专业执行指令。 | [SVG](../../skills/aaa-professional-reasoning-translation-v1-4-0/assets/icon.svg) · [PNG](../../skills/aaa-professional-reasoning-translation-v1-4-0/assets/icon-aaa-v1-128.png) |
@@ -39,6 +42,8 @@
 - 索引中的 `icon_revision: aaa-icons-v1` 单独标记图标修订。图标修订与 Skill 内容版本独立维护；本轮同步见[迁入说明](../imports/2026-12-16-aaa-first-principles.md)。
 
 ## 制作过程
+
+动画指导参考系列几何比例生成概念稿，按 32 × 32 网格绘制 SVG。薄荷绿 `#57E6CD`，弧线宽 3，采用圆头。用 Chromium 栅格化为 128 像素 PNG。16 像素下菱形下尖与弧线靠近，拱形与单侧圆点仍可见。另核对了 24、32、48 像素和单色版。以上为静态并排检查，未做用户辨认实验。
 
 故事与剧本创作图标参考同系列速度表、耳机与视觉之眼的几何比例生成初稿。用 32 × 32 坐标重建单色场记板，选用 `#F5A6DC`，用 Inkscape 导出 128 px PNG。16、24、32 px 静态检查可见开合轮廓及两道文字留白，16 px 下斜条细节减弱。
 
@@ -64,6 +69,8 @@
 已核对仓库文件引用、PNG 尺寸与透明通道，以及六款原图标未被安装包预设覆盖。当时的资源哈希和旧路径映射见[历史七款图标清单](aaa-icons-v1-engineering-1.1.0.manifest.json)。此前[音频加入后的七款清单](aaa-icons-v1-2026-12-13.manifest.json)、首批[六款图标清单](aaa-icons-v1.manifest.json)、原始迁入清单与六款预览保留其历史基线。
 
 ## 维护来源与客户端显示
+
+2026-12-17 动画指导。个人安装包已保留系列 SVG 与 PNG。两次保存后的默认图标均回到铅笔预设。仓库以系列 SVG 作为默认图标，预设另存。客户端界面显示未单独验收。
 
 2026-12-16 核对了全部 11 套图标的文件摘要。仓库仍以定制 SVG 和 PNG 为准。已安装包另存同一份图形，客户端可能重新指定默认图标，展示效果未单独验证。
 

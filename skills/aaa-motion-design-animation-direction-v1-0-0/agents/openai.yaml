@@ -1,0 +1,13 @@
+interface:
+  display_name: AAA_动态表现与动画指导推理_v1.0.0
+  short_description: 把题材、材质与情绪转成游戏动态，设计、制作和评审角色、界面、自然物与机械动画
+  default_prompt: 使用 $aaa-motion-design-animation-direction-v1-0-0，根据对象、风格和玩法判断哪里动、哪里静，把我想要的感觉落到可制作的动作、节奏、绑定和验收上。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

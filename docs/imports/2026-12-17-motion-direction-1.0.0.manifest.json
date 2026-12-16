@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-17",
+  "id": "aaa-motion-design-animation-direction-v1-0-0",
+  "version": "1.0.0",
+  "source": "Active installed package after readback",
+  "hash": "SHA-256",
+  "files_count": 11,
+  "non_icon_files": 8,
+  "notes": "All file bytes match. The default SVG and the client preset follow the repository naming convention. See source_path for the mapping.",
+  "files": [
+    {
+      "source_path": "SKILL.md",
+      "path": "skills/aaa-motion-design-animation-direction-v1-0-0/SKILL.md",
+      "bytes": 6959,
+      "sha256": "ecdb002d74c68d5934c84cab0d3345df3198290daf7daba267730d285b6ea808"
+    },
+    {
+      "source_path": "agents/openai.yaml",
+      "path": "skills/aaa-motion-design-animation-direction-v1-0-0/agents/openai.yaml",
+      "bytes": 574,
+      "sha256": "7797566b25826f906d8f563d4e58f1e4d269b179ef2c247a430182b70309b121"
+    },
+    {
+      "source_path": "assets/icon-aaa-v1-128.png",
+      "path": "skills/aaa-motion-design-animation-direction-v1-0-0/assets/icon-aaa-v1-128.png",
+      "bytes": 3897,
+      "sha256": "ffdb34a465fe53932a5ce0504b218cdd1e553eb30a64eef704750fb6021bb7ec"
+    },
+    {
+      "source_path": "assets/icon-aaa-v1.svg",
+      "path": "skills/aaa-motion-design-animation-direction-v1-0-0/assets/icon.svg",
+      "bytes": 561,
+      "sha256": "0a5c76d0c99b0145923f3964c5586f8cc4d18d9c6b33abdfcc6bc9400bf912fe"
+    },
+    {
+      "source_path": "assets/icon.svg",
+      "path": "skills/aaa-motion-design-animation-direction-v1-0-0/assets/icon-legacy-before-aaa-v1.svg",
+      "bytes": 1210,
+      "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+    },
+    {
+      "source_path": "references/performance.md",
+      "path": "skills/aaa-motion-design-animation-direction-v1-0-0/references/performance.md",
+      "bytes": 4821,
+      "sha256": "cfd7fd14543e9690fe2100969b371bb4c5e9ecf877309e6770b68008dbfb5b74"
+    },
+    {
+      "source_path": "references/rhythm-and-style.md",
+      "path": "skills/aaa-motion-design-animation-direction-v1-0-0/references/rhythm-and-style.md",
+      "bytes": 5295,
+      "sha256": "821ddf65dc8f8244b61d27efe27cedd211da4ef7e871a097911e6d6d12f684b5"
+    },
+    {
+      "source_path": "references/spine-ui.md",
+      "path": "skills/aaa-motion-design-animation-direction-v1-0-0/references/spine-ui.md",
+      "bytes": 5711,
+      "sha256": "a0987376bbe04fadc3435914dfea58927a5919c36bad589c5f9591e727345439"
+    },
+    {
+      "source_path": "references/verification.md",
+      "path": "skills/aaa-motion-design-animation-direction-v1-0-0/references/verification.md",
+      "bytes": 5963,
+      "sha256": "d0423b969d96024e8cb910c4dc708f995afe6c03ce564d4d89b666d6be8be3cc"
+    },
+    {
+      "source_path": "references/world-and-machines.md",
+      "path": "skills/aaa-motion-design-animation-direction-v1-0-0/references/world-and-machines.md",
+      "bytes": 6165,
+      "sha256": "333bd775b01860b5c6118954299d01b1ab587a590c815e861d3e26c5074f9c14"
+    },
+    {
+      "source_path": "scripts/motion_probe.py",
+      "path": "skills/aaa-motion-design-animation-direction-v1-0-0/scripts/motion_probe.py",
+      "bytes": 5911,
+      "sha256": "04aa5101c7b55d00f99aa1d9e4ee34df377eefa925134e05676dca6254a1051d"
+    }
+  ]
+}
