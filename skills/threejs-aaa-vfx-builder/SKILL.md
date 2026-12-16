@@ -15,6 +15,7 @@ Resolve `<this-skill-dir>` from the actual loaded skill file; resolve sibling sk
 - 提供项目入口、相机视角、参考图或素材、特效持续时间、目标设备，以及希望交付方案还是直接实现。
 - 示例：使用 Three.js AAA VFX Builder，在现有 Three.js 项目里实现 0.8 秒俯视角雷刃斩击。重点做刀光轮廓、命中闪光和余电收尾，提供可重播预览，按移动端预算验收。
 - 模板面向 Three.js + TypeScript，可按项目结构接入。用于 Unity URP 时可参考分层、时序和验收方法，代码需按 URP 的渲染接口实现。
+- 拖动、暂停、循环或卡顿恢复时，先分清画面状态、可放弃的装饰音和需要核实的关键事件。见 [播放与提示点](references/vfx-architecture.md)。
 - 原文提及的其他 Three.js Skills 是可选协作项。若当前环境缺少相关项，使用项目已有的玩法、音频和验证入口。
 
 ## References and Starter Kit
@@ -28,10 +29,10 @@ Load only what the current VFX task needs:
 | `references/vfx-geometry-and-motion.md` | building parametric ribbons/domes/beams/shards, dynamic camera-facing lightning or weapon/hand trails, instanced burst/suction sparks, bone-anchored anticipation VFX, character rim/cloth wind coupling, or audio-VFX sync |
 | `<this-skill-dir>/assets/vfx-kit/` | drop-in strict-TypeScript modules (`VfxTimeline.ts`, `ProceduralVfxTextures.ts`, `VfxGeometry.ts`, `VfxShaders.ts`, `ImpactPostPass.ts`, `index.ts`) ready to copy into `src/vfx/` and adapt |
 
-## Six Non-Negotiable Laws
+## Six design principles for signature effects
 
 1. **Shape and value before bloom.** Every effect must read as a crisp dark-to-bright silhouette with bloom disabled. Use a `HalfFloatType` MSAA `EffectComposer` with selective `UnrealBloomPass` (`threshold >= 1.05`, tight `radius` `0.22–0.34`, restrained `strength` `0.25–0.45`) so only hot cores, impact edges, and flares bloom.
-2. **5-beat timing grammar.** Signature VFX are never flat loops or instant pop-ins: *Anticipation* (socket buildup / inward suction) → *Telegraph* (readable threat/lane shape) → *Hold + Impact Climax* (brief 50–110ms stillness/implosion dip before a 1–3 frame visual punch + optical shockwave) → *Sustained Payload* → *Cooling Aftermath* (scorch, embers, settling smoke).
+2. **5-beat timing grammar.** For a signature effect with a readable buildup, use this starting structure — *Anticipation* (socket buildup / inward suction) → *Telegraph* (readable threat/lane shape) → *Hold + Impact Climax* (brief 50–110ms stillness/implosion dip before a 1–3 frame visual punch + optical shockwave) → *Sustained Payload* → *Cooling Aftermath* (scorch, embers, settling smoke).
 3. **Anti-"spinning circle" topology diversity.** Distinct abilities, weapons, or hazards must use distinct 3D geometric silhouettes (linear rails, 60° cones, 90° orthogonal cages, spline-growth tendrils, catenary chains, cresting fluid waves, flocking swarms, sculpted summons, vertical architectural drops, curved barriers, fault-line ruptures) — never recolored spinning toruses.
 4. **Depth-softened scene integration.** Smoke puffs, shields, beams, and energy domes must sample an opaque pre-pass `DepthTexture` (`uHasDepth = 1.0` on WebGL2 desktop; `0.0` fallback on low-end mobile) to fade hard intersections and paint luminous contact rims where VFX touch floors, walls, and characters. Never leave depth-sampling VFX meshes visible during the opaque depth pass (causes WebGL feedback loops).
 5. **Zero-alloc, NaN-safe, deterministic.** Pre-allocate all `BufferGeometry`, `InstancedMesh` matrices, ribbon vertex buffers (`DynamicDrawUsage`), and scratch `Vector3`/`Quaternion`/`Matrix4` objects at init. Guard every fractional GLSL power with `pow(max(0.0001, x), p)` and `normalize(v + vec3(1e-5))` — a single `NaN` fragment blacks out the entire `HalfFloatType` bloom framebuffer. Drive effects from accumulated effect time + seeded RNG so `setState`, `setPausedForScreenshot`, and `setReducedMotion` stay deterministic.
@@ -39,12 +40,14 @@ Load only what the current VFX task needs:
 
 ## Workflow
 
+**Separate animation state from events before wiring a clock.** If the effect can seek, pause, loop or resume after a stall, read [Playback and cue ownership](references/vfx-architecture.md). Decide which state to sample now and which occurrences can still be delivered. An elapsed-time threshold cannot identify intent. For a silent still, sample the pose directly.
+
 1. **Audit the game context.** Check active camera distance/angle, renderer/composer setup, art direction palette, and the gameplay events that need VFX.
-2. **Author a VFX brief per effect.** Assign each effect a unique 3D topology, 3-value palette (dark rim, mid body, hot HDR core), duration, 5-beat timing markers, socket anchors, and gameplay-clarity clearance (must never hide hitboxes, telegraphs, or the next player decision).
+2. **Author a VFX brief per effect.** Choose a readable shape, value structure, duration, timing markers appropriate to the task, anchors, and gameplay-clarity clearance (must never hide hitboxes, telegraphs, or the next player decision).
 3. **Stand up shared infrastructure once.** Copy or adapt `<this-skill-dir>/assets/vfx-kit/` into `src/vfx/`: one shared procedural texture atlas (`noise`, `flowmap`, `smokePuff`, `starGlint`), optional opaque `DepthTexture` pre-pass (`opaqueGroup` vs `vfxRootGroup`), `HalfFloatType` MSAA composer, and unified `ImpactPostPass`.
 4. **Build layered effects, not single meshes.** Combine 3–5 complementary layers per signature effect (e.g., dark contrast backing + carved shader ribbon/shell + instanced debris/glints + socket anticipation + brief pooled `PointLight` + optical shockwave) sharing geometry/materials and respecting the budget below.
 5. **Wire deterministic hooks & disposal.** Expose clean `trigger(event)`, `update(dt, elapsed, camera)`, `evaluateAt(t)` (for scrubbable abilities/cutscenes), `setReducedMotion(on)`, and `dispose()` freeing every geometry, material, texture, and render target.
-6. **Verify in motion.** Capture unpaused motion sequences (not only paused stills) through `threejs-qa-release` covering anticipation, impact frame/climax, sustain, and cool-off; inspect with bloom on/off and check desktop + mobile renderer diagnostics.
+6. **Verify in motion.** Capture unpaused motion sequences (not only paused stills) through `threejs-qa-release` covering anticipation, impact frame/climax, sustain, and cool-off where applicable. Inspect with bloom on/off and check desktop + mobile renderer diagnostics.
 
 ## VFX Budget Guardrails
 

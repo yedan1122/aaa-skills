@@ -1,11 +1,11 @@
 # 故事与剧本创作推理 1.0.0 · 2026-12-14
 
-在「故事与编剧」分类中新增 [AAA_故事与剧本创作推理_v1.0.0](../../skills/aaa-story-screenwriting-reasoning-v1-0-0/SKILL.md)。状态为 `experimental`。版本取自正式标题及客户端展示名。使用时可从一段生活观察、已有场面、人物抉择或玩家动作开始。创意和人物、观众预期与改稿、影视与剧集、交互叙事四份资料按需读取。
+在「故事与编剧」分类中新增 [AAA_故事与剧本创作推理_v1.0.0](https://github.com/yedan1122/aaa-skills/blob/88e4a83d767ab2233d84aa43a0f2164932884bbb/skills/aaa-story-screenwriting-reasoning-v1-0-0/SKILL.md)。状态为 `experimental`。版本取自正式标题及客户端展示名。使用时可从一段生活观察、已有场面、人物抉择或玩家动作开始。创意和人物、观众预期与改稿、影视与剧集、交互叙事四份资料按需读取。
 
 ## 迁入范围
 
 - 从已启用版本读取 9 个文件。入口、客户端配置和四份参考逐字节迁入。见[逐文件清单](./2026-12-14-story-screenwriting-1.0.0.manifest.json)。
-- 仓库以定制场记板为 [icon.svg](../../skills/aaa-story-screenwriting-reasoning-v1-0-0/assets/icon.svg)，保留 [128 px PNG](../../skills/aaa-story-screenwriting-reasoning-v1-0-0/assets/icon-aaa-v1-128.png)。安装源保存后自动指定铅笔预设，显式指定自定义资源路径后仍恢复预设。仓库将铅笔保存为 `assets/icon-legacy-before-aaa-v1.svg`。详见[图标映射](../icons/aaa-icons-v1-eleven.manifest.json)。
+- 仓库以定制场记板为 [icon.svg](https://github.com/yedan1122/aaa-skills/blob/88e4a83d767ab2233d84aa43a0f2164932884bbb/skills/aaa-story-screenwriting-reasoning-v1-0-0/assets/icon.svg)，保留 [128 px PNG](https://github.com/yedan1122/aaa-skills/blob/88e4a83d767ab2233d84aa43a0f2164932884bbb/skills/aaa-story-screenwriting-reasoning-v1-0-0/assets/icon-aaa-v1-128.png)。安装源保存后自动指定铅笔预设，显式指定自定义资源路径后仍恢复预设。仓库将铅笔保存为 `assets/icon-legacy-before-aaa-v1.svg`。详见[图标映射](../icons/aaa-icons-v1-eleven.manifest.json)。
 - 与[迁入前版本](https://github.com/yedan1122/aaa-skills/tree/53d352d3b742ed2f7dfeb104169f8a312b73b563/skills)核对原有 10 项的 29 个图标文件。Linux、Python 3.12.16、PyYAML 6.0.3 环境执行 `python3 scripts/validate_skills.py`，11 项通过结构检查。
 
 ## 四项独立试写

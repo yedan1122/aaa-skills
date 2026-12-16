@@ -167,3 +167,23 @@ Every VFX system integrated into a game with `threejs-qa-release` must honor the
 - **`setPausedForScreenshot(true)`**: freeze effect age `t` immediately; keep `composer.render()` active so paused screenshots capture crisp mid-climax frames.
 - **`setReducedMotion(true)`**: clamp or disable full-screen strobing impact frames (`uImpactFrame = 0`), rapid chromatic aberration, and heavy camera shake while preserving readable 3D shapes, telegraphs, and color washes.
 - **Named VFX states**: expose representative combat states (e.g., `vfx-anticipation`, `vfx-climax`) in `setState(name)` so visual baselines can assert both silhouettes and post-pass integration.
+
+## Playback and cue ownership
+
+Start with the visible or audible promise. Use the five beats when the effect needs buildup, warning, impact and release. A short confirmation may need just a clean onset and decay. Never insert a hold that shifts a required response past its deadline.
+
+**Inspect the caller.** Find the authoritative clock, run identifier, pause/seek signals, loop handling and final output path. A frame delta, a change in playback position and a change in game state need not agree. Reconstruct the pose from effect age and deterministic inputs. If a simulation requires history, restore a checkpoint and advance silently. Do not replay side effects just to rebuild a frame.
+
+| Change from 0.10 s to 0.40 s | Pose | One-shot at 0.20 s |
+| --- | --- | --- |
+| User drags a silent preview | Evaluate at 0.40 and reset the cursor | Suppress even on a small forward drag. Audition only if explicitly enabled |
+| Running game stalls and advances | Show the current authoritative phase | Drop stale decoration. For a required cue, check the event record, relevance window and previous delivery before dispatching once |
+| Game clock was paused during 0.30 s of wall time | Hold the prior pose if that clock owns the effect | No crossing. Resume from the held game time |
+
+**Starter helper contract.** In `assets/vfx-kit/VfxTimeline.ts`, `collectCrossedCues` returns matching entries in input order for `prev < at <= now` when `0 < now - prev <= maxStep`. With the default 0.25 s, 0.10 → 0.30 includes 0.20, while 0.10 → 0.40 yields none. A small forward seek can return a cue. An ordinary long frame can return none. Increasing the threshold for every call solves neither ambiguity.
+
+- If time zero has a cue, initialize it once on an actual start. Polling from zero excludes it. Pause and reverse do not erase delivery history.
+- Give each intended occurrence an identity within a run and, where relevant, a loop. Repeating a sound asset twice can be intentional. The helper has no memory and returns duplicate entries. Deduplicate by occurrence, never just by sound name. Let the authoritative event owner decide whether an explicit replay opens a new run. Split wraparound into two forward intervals when the product really loops.
+- On recovery reconcile required state against the event owner. Never derive gameplay outcomes from sound or particle callbacks. If an old cue is no longer useful, expose the current state without a burst of overdue events. Track request, accepted playback and audible result separately.
+
+**Check the policy.** Compare a short scrub and a real tick of equal length, a long frame and a long seek, exact endpoints, repeated timestamps, backwards then forwards, cancellation and a new run. Count expected occurrences, returned entries, actual dispatches and observed output separately. A helper test establishes only the returned entries.

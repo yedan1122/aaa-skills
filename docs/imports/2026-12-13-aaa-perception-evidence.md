@@ -4,12 +4,12 @@
 
 | 专项 | 上个版本 | 本轮版本与入口 | 非图标文件数 |
 | --- | --- | --- | ---: |
-| AAA_专业推理转化 | [aaa-professional-reasoning-translation-v1-2-0](https://github.com/yedan1122/aaa-skills/tree/888270357cbc70eef9508e032feb8d8d383a804b/skills/aaa-professional-reasoning-translation-v1-2-0) | [aaa-professional-reasoning-translation-v1-3-0](../../skills/aaa-professional-reasoning-translation-v1-3-0/SKILL.md) | 9 |
-| AAA_美术指导推理 | [aaa-art-direction-reasoning-v1-2-0](https://github.com/yedan1122/aaa-skills/tree/888270357cbc70eef9508e032feb8d8d383a804b/skills/aaa-art-direction-reasoning-v1-2-0) | [aaa-art-direction-reasoning-v1-3-0](../../skills/aaa-art-direction-reasoning-v1-3-0/SKILL.md) | 4 |
-| AAA_游戏研发 | [aaa-game-workflow-v2-2-0](https://github.com/yedan1122/aaa-skills/tree/888270357cbc70eef9508e032feb8d8d383a804b/skills/aaa-game-workflow-v2-2-0) | [aaa-game-workflow-v2-3-0](../../skills/aaa-game-workflow-v2-3-0/SKILL.md) | 8 |
-| AAA_交互设计推理 | [aaa-interaction-design-reasoning-v1-2-0](https://github.com/yedan1122/aaa-skills/tree/888270357cbc70eef9508e032feb8d8d383a804b/skills/aaa-interaction-design-reasoning-v1-2-0) | [aaa-interaction-design-reasoning-v1-3-0](../../skills/aaa-interaction-design-reasoning-v1-3-0/SKILL.md) | 4 |
-| AAA_游戏音频设计与评审推理 | [aaa-game-audio-design-review-v1-2-0](https://github.com/yedan1122/aaa-skills/tree/888270357cbc70eef9508e032feb8d8d383a804b/skills/aaa-game-audio-design-review-v1-2-0) | [aaa-game-audio-design-review-v1-3-0](../../skills/aaa-game-audio-design-review-v1-3-0/SKILL.md) | 9 |
-| AAA_游戏特效设计与评审推理 | 首次收录 | [aaa-game-vfx-design-review-v1-1-0](../../skills/aaa-game-vfx-design-review-v1-1-0/SKILL.md) | 9 |
+| AAA_专业推理转化 | [aaa-professional-reasoning-translation-v1-2-0](https://github.com/yedan1122/aaa-skills/tree/888270357cbc70eef9508e032feb8d8d383a804b/skills/aaa-professional-reasoning-translation-v1-2-0) | [aaa-professional-reasoning-translation-v1-3-0](https://github.com/yedan1122/aaa-skills/blob/88e4a83d767ab2233d84aa43a0f2164932884bbb/skills/aaa-professional-reasoning-translation-v1-3-0/SKILL.md) | 9 |
+| AAA_美术指导推理 | [aaa-art-direction-reasoning-v1-2-0](https://github.com/yedan1122/aaa-skills/tree/888270357cbc70eef9508e032feb8d8d383a804b/skills/aaa-art-direction-reasoning-v1-2-0) | [aaa-art-direction-reasoning-v1-3-0](https://github.com/yedan1122/aaa-skills/blob/88e4a83d767ab2233d84aa43a0f2164932884bbb/skills/aaa-art-direction-reasoning-v1-3-0/SKILL.md) | 4 |
+| AAA_游戏研发 | [aaa-game-workflow-v2-2-0](https://github.com/yedan1122/aaa-skills/tree/888270357cbc70eef9508e032feb8d8d383a804b/skills/aaa-game-workflow-v2-2-0) | [aaa-game-workflow-v2-3-0](https://github.com/yedan1122/aaa-skills/blob/88e4a83d767ab2233d84aa43a0f2164932884bbb/skills/aaa-game-workflow-v2-3-0/SKILL.md) | 8 |
+| AAA_交互设计推理 | [aaa-interaction-design-reasoning-v1-2-0](https://github.com/yedan1122/aaa-skills/tree/888270357cbc70eef9508e032feb8d8d383a804b/skills/aaa-interaction-design-reasoning-v1-2-0) | [aaa-interaction-design-reasoning-v1-3-0](https://github.com/yedan1122/aaa-skills/blob/88e4a83d767ab2233d84aa43a0f2164932884bbb/skills/aaa-interaction-design-reasoning-v1-3-0/SKILL.md) | 4 |
+| AAA_游戏音频设计与评审推理 | [aaa-game-audio-design-review-v1-2-0](https://github.com/yedan1122/aaa-skills/tree/888270357cbc70eef9508e032feb8d8d383a804b/skills/aaa-game-audio-design-review-v1-2-0) | [aaa-game-audio-design-review-v1-3-0](https://github.com/yedan1122/aaa-skills/blob/88e4a83d767ab2233d84aa43a0f2164932884bbb/skills/aaa-game-audio-design-review-v1-3-0/SKILL.md) | 9 |
+| AAA_游戏特效设计与评审推理 | 首次收录 | [aaa-game-vfx-design-review-v1-1-0](https://github.com/yedan1122/aaa-skills/blob/88e4a83d767ab2233d84aa43a0f2164932884bbb/skills/aaa-game-vfx-design-review-v1-1-0/SKILL.md) | 9 |
 
 ## 哪些判断会变
 
@@ -39,7 +39,7 @@ python3 -B -m unittest discover -s skills/aaa-game-qa-release-review-v1-2-0/test
 | --- | --- | --- |
 | 当前目录和索引 | 9 项通过结构检查，逐文件复核内容和图标 | 不能据此认定客户端显示效果 |
 | QA 离线用例 | 21 项通过，覆盖帧统计、玩家分群与提示判断 | 不含真实经营或玩家数据 |
-| [特效区间示例](../../skills/aaa-game-vfx-design-review-v1-1-0/references/measurement.md) | 1 秒内平均 1.3 层，峰值 2 层，累计峰值 400 毫秒。重复实例编号被拒绝 | 只验证时间区间，不代表像素覆盖或 GPU 开销 |
+| [特效区间示例](https://github.com/yedan1122/aaa-skills/blob/88e4a83d767ab2233d84aa43a0f2164932884bbb/skills/aaa-game-vfx-design-review-v1-1-0/references/measurement.md) | 1 秒内平均 1.3 层，峰值 2 层，累计峰值 400 毫秒。重复实例编号被拒绝 | 只验证时间区间，不代表像素覆盖或 GPU 开销 |
 | 特效颜色轮廓 | 同一片段三帧重测与原记录一致。空掩膜没有输出虚构位移 | 原视频未入库。颜色外框不能证明玩法判定 |
 
 更新前后的对照案例中，旧版与新版都能在加载了错误图集时暂缓改画。补充低配设备的独立观察后，新版保留了低配画面模糊的现象，撤回对其图集版本的推断。该案例只检查这一项返修决定。尚未对全部专业进行重复盲评、真机或真人效果验收，也未取得用户对新版实际表现的确认。

@@ -88,8 +88,9 @@ export interface VfxAudioCue {
 }
 
 /**
- * Collects one-shot cues crossed between prevTime and currTime without firing
- * duplicates on pause, reverse scrub, or large discontinuity jumps.
+ * Returns all entries in (prevTime, currTime] in input order for a positive
+ * step up to maxStep. No history or deduplication. The caller owns start cues,
+ * seek vs playback, stall recovery and once-per-occurrence delivery.
  */
 export function collectCrossedCues(
   cues: readonly VfxAudioCue[],

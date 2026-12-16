@@ -14,7 +14,7 @@
 | 游戏 QA | 1 | [游戏 QA 与发布评审](#游戏-qa) |
 | 故事与编剧 | 1 | [故事与剧本创作推理](#故事与编剧) |
 
-技术标识与各包的 `name` 一致。版本见 [catalog.json](../catalog.json)，新增内容与验证情况见[本轮记录](../docs/imports/2026-12-14-story-screenwriting-1.0.0.md)。
+技术标识与各包的 `name` 一致。版本见 [catalog.json](../catalog.json)，使用示例和验证情况见[本轮记录](../docs/validation/2026-12-16-aaa-first-principles.md)。
 
 ## 工程研发
 
@@ -31,46 +31,46 @@
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_游戏研发_v2.3.0 | 2.3.0 | `experimental` | [打开 Skill](aaa-game-workflow-v2-3-0/SKILL.md) |
+| AAA_游戏研发_v2.4.0 | 2.4.0 | `experimental` | [打开 Skill](aaa-game-workflow-v2-4-0/SKILL.md) |
 
-把玩家路径、分层与经营假设落实到可玩方案。分开检验抵达目标和掌握机制，按真实行为修正设计与验收。技术标识为 `aaa-game-workflow-v2-3-0`，包含 8 个非图标文件。
+从玩家选择反推规则与可玩原型，拆开便利、路线取舍、资格、入账与反馈，检验成长节奏。技术标识为 `aaa-game-workflow-v2-4-0`，包含 8 个非图标文件。
 
 ## 交互设计
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_交互设计推理_v1.3.0 | 1.3.0 | `experimental` | [打开 Skill](aaa-interaction-design-reasoning-v1-3-0/SKILL.md) |
+| AAA_交互设计推理_v1.4.0 | 1.4.0 | `experimental` | [打开 Skill](aaa-interaction-design-reasoning-v1-4-0/SKILL.md) |
 
-核对操作预期、可见反馈、实际写入与恢复结果，定位误操作和返工原因，修订交互要求。技术标识为 `aaa-interaction-design-reasoning-v1-3-0`，包含 4 个非图标文件。
+核对操作和实际结果，按意图区分更新目标、单次预约与逐项办理，明确切换、取消和失败恢复。技术标识为 `aaa-interaction-design-reasoning-v1-4-0`，包含 4 个非图标文件。
 
 ## 美术指导
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_美术指导推理_v1.3.0 | 1.3.0 | `experimental` | [打开 Skill](aaa-art-direction-reasoning-v1-3-0/SKILL.md) |
+| AAA_美术指导推理_v1.5.0 | 1.5.0 | `experimental` | [打开 Skill](aaa-art-direction-reasoning-v1-5-0/SKILL.md) |
 
-提炼系列风格，对照认可稿、导入资源和最终画面，区分源稿返工、显示修复与审美选择。技术标识为 `aaa-art-direction-reasoning-v1-3-0`，包含 4 个非图标文件。
+提炼系列风格和动作身份，对照轮廓、支点与实屏表现，按需进行独立评审和反例复查。技术标识为 `aaa-art-direction-reasoning-v1-5-0`，包含 8 个非图标文件。
 
 ## 特效与 TA
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_游戏特效设计与评审推理_v1.1.0 | 1.1.0 | `experimental` | [打开 Skill](aaa-game-vfx-design-review-v1-1-0/SKILL.md) |
-| Three.js AAA VFX Builder | 未声明；按安装快照保存 | `experimental` | [打开 Skill](threejs-aaa-vfx-builder/SKILL.md) |
+| AAA_游戏特效设计与评审推理_v1.2.0 | 1.2.0 | `experimental` | [打开 Skill](aaa-game-vfx-design-review-v1-2-0/SKILL.md) |
+| Three.js AAA VFX Builder | 未声明，按安装快照保存 | `experimental` | [打开 Skill](threejs-aaa-vfx-builder/SKILL.md) |
 
-**游戏特效设计与评审推理**　从动态参考推导特效创意和制作方案，对齐可见线索、生效范围与行动时机，评审同屏表现与接入。技术标识为 `aaa-game-vfx-design-review-v1-1-0`。含 5 份参考资料和 2 个可选脚本，具体依赖见[量测说明](aaa-game-vfx-design-review-v1-1-0/references/measurement.md)。
+**游戏特效设计与评审推理**　从动态参考推导特效方案，分开验证轨迹、同帧分布与拖尾叠加，保护玩法可读性。技术标识为 `aaa-game-vfx-design-review-v1-2-0`。含 5 份参考资料和 2 个可选脚本，具体依赖见[量测说明](aaa-game-vfx-design-review-v1-2-0/references/measurement.md)。
 
-**Three.js AAA VFX Builder**　设计并实现 Three.js 实时特效、时序、Shader、拖尾与光学后处理。 技术标识：`threejs-aaa-vfx-builder`。当前包含 12 个与安装源一致的非图标文件。
+**Three.js AAA VFX Builder**　制作 Three.js 实时特效与着色器，分开处理画面采样、拖动预览、停顿恢复与一次性提示。技术标识为 `threejs-aaa-vfx-builder`。当前包含 12 个与安装源一致的非图标文件。
 
-仓库快照标识为 `0.0.0+snapshot.20261211.5094b56c`，仅用于追溯原安装源，不表示作者正式发布了该版本。保留 Majid Manzarpour 的 [MIT 许可证](threejs-aaa-vfx-builder/LICENSE)。运行源模块需由目标工程提供 Three.js；包内提及的其他 Skill 属于可选协作项。
+仓库快照标识为 `0.0.0+snapshot.20261216.3dc8e599`，仅用于追溯本次安装源，不表示作者正式发布了该版本。保留 Majid Manzarpour 的 [MIT 许可证](threejs-aaa-vfx-builder/LICENSE)。运行源模块需由目标工程提供 Three.js。包内提及的其他 Skill 属于可选协作项。
 
 ## 通用方法
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_专业推理转化_v1.3.0 | 1.3.0 | `experimental` | [打开 Skill](aaa-professional-reasoning-translation-v1-3-0/SKILL.md) |
+| AAA_专业推理转化_v1.4.0 | 1.4.0 | `experimental` | [打开 Skill](aaa-professional-reasoning-translation-v1-4-0/SKILL.md) |
 
-将模糊输入和参考转为专业判断或独立专项。当依据失效时，区分同源报告与独立证据，更新受影响的交付。技术标识为 `aaa-professional-reasoning-translation-v1-3-0`，包含 9 个非图标文件。
+将参考和模糊意图转为可验证的专业决定、任务书与独立专项，按需辨析必要条件、可替换手段和充分性。技术标识为 `aaa-professional-reasoning-translation-v1-4-0`，包含 9 个非图标文件。
 
 ## 游戏 QA
 
@@ -84,9 +84,9 @@
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_游戏音频设计与评审推理_v1.3.0 | 1.3.0 | `experimental` | [打开 Skill](aaa-game-audio-design-review-v1-3-0/SKILL.md) |
+| AAA_游戏音频设计与评审推理_v1.4.0 | 1.4.0 | `experimental` | [打开 Skill](aaa-game-audio-design-review-v1-4-0/SKILL.md) |
 
-设计游戏音效与互动音乐，按设备和同场条件区分听感、出声、误听与迟答，修订混音和验收要求。技术标识为 `aaa-game-audio-design-review-v1-3-0`，包含 9 个非图标文件。
+按玩家听觉任务编排音乐与音效，在疏密场景中区分输出中断、混音遮蔽和注意转移。技术标识为 `aaa-game-audio-design-review-v1-4-0`，包含 9 个非图标文件。
 
 含 6 份参考资料及 1 个可选的本地音轨窗口检查脚本。常规设计与评审可独立完成。
 
@@ -94,9 +94,9 @@
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_故事与剧本创作推理_v1.0.0 | 1.0.0 | `experimental` | [打开 Skill](aaa-story-screenwriting-reasoning-v1-0-0/SKILL.md) |
+| AAA_故事与剧本创作推理_v1.1.0 | 1.1.0 | `experimental` | [打开 Skill](aaa-story-screenwriting-reasoning-v1-1-0/SKILL.md) |
 
-从人物的处境与选择推演剧情，安排观众得知真相的时机。可写短片、电影、连续剧和游戏剧情，也可只改一句台词。技术标识为 `aaa-story-screenwriting-reasoning-v1-0-0`，包含 6 个非图标文件。按需查阅[创意与人物](aaa-story-screenwriting-reasoning-v1-0-0/references/invention-and-character.md)、[观众预期与改稿](aaa-story-screenwriting-reasoning-v1-0-0/references/audience-and-revision.md)、[影视与剧集](aaa-story-screenwriting-reasoning-v1-0-0/references/screen-and-series.md)及[交互叙事](aaa-story-screenwriting-reasoning-v1-0-0/references/interactive.md)。
+以人物选择、动作与观众预期发展原创故事、影视和游戏剧本，区分性格表达与无意的停顿。技术标识为 `aaa-story-screenwriting-reasoning-v1-1-0`，包含 6 个非图标文件。按需查阅[创意与人物](aaa-story-screenwriting-reasoning-v1-1-0/references/invention-and-character.md)、[观众预期与改稿](aaa-story-screenwriting-reasoning-v1-1-0/references/audience-and-revision.md)、[影视与剧集](aaa-story-screenwriting-reasoning-v1-1-0/references/screen-and-series.md)及[交互叙事](aaa-story-screenwriting-reasoning-v1-1-0/references/interactive.md)。
 
 ## 状态与维护
 
@@ -107,7 +107,9 @@
 | `validated` | 已有可核对的实际案例记录；适用边界见报告 |
 | `deprecated` | 保留供追溯，已不作为当前推荐版本 |
 
-本轮新增故事与编剧分类及故事与剧本创作推理 1.0.0。
+2026-12-16 更新八项，三项维持现版。
+
+- [升级内容与前后版本](../docs/imports/2026-12-16-aaa-first-principles.md) / [文件清单](../docs/imports/2026-12-16-aaa-first-principles.manifest.json) / [对照与验证](../docs/validation/2026-12-16-aaa-first-principles.md)
 
 - [2026-12-14 故事与剧本创作推理迁入与试写](../docs/imports/2026-12-14-story-screenwriting-1.0.0.md) / [源文件 SHA-256](../docs/imports/2026-12-14-story-screenwriting-1.0.0.manifest.json)
 

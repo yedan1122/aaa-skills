@@ -1,0 +1,13 @@
+interface:
+  display_name: AAA_交互设计推理_v1.4.0
+  short_description: 从意图和真实操作推导交互，分清点击、受理与兑现，检验忙碌、切换与失败后的恢复
+  default_prompt: 使用 $aaa-interaction-design-reasoning-v1-4-0，结合用户目标和真实操作判断交互瓶颈，区分预览、实际写入与恢复结果，给出能直接执行的改进方案和复核条件。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

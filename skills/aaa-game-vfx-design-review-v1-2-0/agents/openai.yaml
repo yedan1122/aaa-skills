@@ -1,0 +1,13 @@
+interface:
+  display_name: AAA_游戏特效设计与评审推理_v1.2.0
+  short_description: 从动态参考推导游戏特效，分清轨迹、叠加与感知，按实战可读性和玩法时机评审
+  default_prompt: 使用 $aaa-game-vfx-design-review-v1-2-0，根据现有参考和真实用途设计或评审特效。区分画面、实际生效范围和玩家判断，给出可执行的表现方案与相应的复核方法。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

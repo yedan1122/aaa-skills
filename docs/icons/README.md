@@ -1,6 +1,6 @@
 # AAA Icons v1
 
-当前系列共有 **11 款图标**。新增浅玫红色场记板，见[十一款图标与文件摘要](aaa-icons-v1-eleven.manifest.json)和[前一轮十款清单](aaa-icons-v1-ten.manifest.json)。
+当前系列共有 **11 款图标**。新版本目录沿用原图，见[现行清单](aaa-icons-v1-2026-12-16.manifest.json)和[上次清单](aaa-icons-v1-eleven.manifest.json)。
 
 图标以仓库为维护来源。同步已安装 Skill 时，迁入新版内容并保留仓库图标资产。
 
@@ -8,7 +8,7 @@
 
 | 游戏 QA 与发布评审 | 游戏特效设计与评审 | 自主性能优化 | 故事与剧本创作 |
 | --- | --- | --- | --- |
-| <img src="../../skills/aaa-game-qa-release-review-v1-2-0/assets/icon-aaa-v1-128.png" width="40" height="40" alt="铜色盾牌"> | <img src="../../skills/aaa-game-vfx-design-review-v1-1-0/assets/icon-aaa-v1-128.png" width="40" height="40" alt="橙色星芒与拖尾"> | <img src="../../skills/aaa-autonomous-performance-optimization-v1-0-0/assets/icon-aaa-v1-128.png" width="40" height="40" alt="黄绿色速度表"> | <img src="../../skills/aaa-story-screenwriting-reasoning-v1-0-0/assets/icon-aaa-v1-128.png" width="40" height="40" alt="浅玫红色场记板"> |
+| <img src="../../skills/aaa-game-qa-release-review-v1-2-0/assets/icon-aaa-v1-128.png" width="40" height="40" alt="铜色盾牌"> | <img src="../../skills/aaa-game-vfx-design-review-v1-2-0/assets/icon-aaa-v1-128.png" width="40" height="40" alt="橙色星芒与拖尾"> | <img src="../../skills/aaa-autonomous-performance-optimization-v1-0-0/assets/icon-aaa-v1-128.png" width="40" height="40" alt="黄绿色速度表"> | <img src="../../skills/aaa-story-screenwriting-reasoning-v1-1-0/assets/icon-aaa-v1-128.png" width="40" height="40" alt="浅玫红色场记板"> |
 
 ## 功能与图形
 
@@ -16,15 +16,15 @@
 | --- | --- | --- | --- |
 | 工程推理 | 架构模块 | 纵向树形与三个模块，表达系统组织、分解与架构关系。 | [SVG](../../skills/aaa-engineering-reasoning-v1-2-0/assets/icon.svg) · [PNG](../../skills/aaa-engineering-reasoning-v1-2-0/assets/icon-aaa-v1-128.png) |
 | 自主性能优化 | 速度表 | 断开的表弧和向右上方伸出的指针，表达测量与提速。 | [SVG](../../skills/aaa-autonomous-performance-optimization-v1-0-0/assets/icon.svg) · [PNG](../../skills/aaa-autonomous-performance-optimization-v1-0-0/assets/icon-aaa-v1-128.png) |
-| 游戏研发 | 手柄 | 双握把和两个主要按键，表达可玩的游戏与体验实现。 | [SVG](../../skills/aaa-game-workflow-v2-3-0/assets/icon.svg) · [PNG](../../skills/aaa-game-workflow-v2-3-0/assets/icon-aaa-v1-128.png) |
-| 交互设计推理 | 鼠标指针 | 斜向指针与明确凹口，表达用户操作、控制与选择。 | [SVG](../../skills/aaa-interaction-design-reasoning-v1-3-0/assets/icon.svg) · [PNG](../../skills/aaa-interaction-design-reasoning-v1-3-0/assets/icon-aaa-v1-128.png) |
-| 美术指导推理 | 视觉之眼 | 横向眼形和菱形瞳心，表达视觉判断、风格与定调。 | [SVG](../../skills/aaa-art-direction-reasoning-v1-3-0/assets/icon.svg) · [PNG](../../skills/aaa-art-direction-reasoning-v1-3-0/assets/icon-aaa-v1-128.png) |
-| 游戏特效设计与评审 | 星芒与拖尾 | 星芒标记视觉峰值，弧形拖尾表达运动方向。 | [SVG](../../skills/aaa-game-vfx-design-review-v1-1-0/assets/icon.svg) · [PNG](../../skills/aaa-game-vfx-design-review-v1-1-0/assets/icon-aaa-v1-128.png) |
+| 游戏研发 | 手柄 | 双握把和两个主要按键，表达可玩的游戏与体验实现。 | [SVG](../../skills/aaa-game-workflow-v2-4-0/assets/icon.svg) · [PNG](../../skills/aaa-game-workflow-v2-4-0/assets/icon-aaa-v1-128.png) |
+| 交互设计推理 | 鼠标指针 | 斜向指针与明确凹口，表达用户操作、控制与选择。 | [SVG](../../skills/aaa-interaction-design-reasoning-v1-4-0/assets/icon.svg) · [PNG](../../skills/aaa-interaction-design-reasoning-v1-4-0/assets/icon-aaa-v1-128.png) |
+| 美术指导推理 | 视觉之眼 | 横向眼形和菱形瞳心，表达视觉判断、风格与定调。 | [SVG](../../skills/aaa-art-direction-reasoning-v1-5-0/assets/icon.svg) · [PNG](../../skills/aaa-art-direction-reasoning-v1-5-0/assets/icon-aaa-v1-128.png) |
+| 游戏特效设计与评审 | 星芒与拖尾 | 星芒标记视觉峰值，弧形拖尾表达运动方向。 | [SVG](../../skills/aaa-game-vfx-design-review-v1-2-0/assets/icon.svg) · [PNG](../../skills/aaa-game-vfx-design-review-v1-2-0/assets/icon-aaa-v1-128.png) |
 | Three.js AAA VFX | 闪电 | 单个折线实体，表达能量、冲击和瞬时变化。 | [SVG](../../skills/threejs-aaa-vfx-builder/assets/icon.svg) · [PNG](../../skills/threejs-aaa-vfx-builder/assets/icon-aaa-v1-128.png) |
-| 专业推理转化 | 汇流箭头 | 三路输入汇为向右输出，表达意图与材料转成专业执行指令。 | [SVG](../../skills/aaa-professional-reasoning-translation-v1-3-0/assets/icon.svg) · [PNG](../../skills/aaa-professional-reasoning-translation-v1-3-0/assets/icon-aaa-v1-128.png) |
-| 游戏音频设计与评审 | 耳机与声波 | 耳机表达听评，三段声波表达音效、音乐与声音组织。 | [SVG](../../skills/aaa-game-audio-design-review-v1-3-0/assets/icon.svg) · [PNG](../../skills/aaa-game-audio-design-review-v1-3-0/assets/icon-aaa-v1-128.png) |
+| 专业推理转化 | 汇流箭头 | 三路输入汇为向右输出，表达意图与材料转成专业执行指令。 | [SVG](../../skills/aaa-professional-reasoning-translation-v1-4-0/assets/icon.svg) · [PNG](../../skills/aaa-professional-reasoning-translation-v1-4-0/assets/icon-aaa-v1-128.png) |
+| 游戏音频设计与评审 | 耳机与声波 | 耳机表达听评，三段声波表达音效、音乐与声音组织。 | [SVG](../../skills/aaa-game-audio-design-review-v1-4-0/assets/icon.svg) · [PNG](../../skills/aaa-game-audio-design-review-v1-4-0/assets/icon-aaa-v1-128.png) |
 | 游戏 QA 与发布评审 | 盾牌与勾选 | 铜色盾牌表示质量保护，勾选表示对照验收。 | [SVG](../../skills/aaa-game-qa-release-review-v1-2-0/assets/icon.svg) · [PNG](../../skills/aaa-game-qa-release-review-v1-2-0/assets/icon-aaa-v1-128.png) |
-| 故事与剧本创作 | 场记板 | 打开的斜板标记场次，两行留白代表剧本对白。 | [SVG](../../skills/aaa-story-screenwriting-reasoning-v1-0-0/assets/icon.svg) · [PNG](../../skills/aaa-story-screenwriting-reasoning-v1-0-0/assets/icon-aaa-v1-128.png) |
+| 故事与剧本创作 | 场记板 | 打开的斜板标记场次，两行留白代表剧本对白。 | [SVG](../../skills/aaa-story-screenwriting-reasoning-v1-1-0/assets/icon.svg) · [PNG](../../skills/aaa-story-screenwriting-reasoning-v1-1-0/assets/icon-aaa-v1-128.png) |
 
 工程与专业转化分别使用纵向静态结构、横向单向汇流。交互图标保留鼠标指针的斜向轮廓和凹口，与专业转化的水平箭头形成区别。颜色辅助查找，主体轮廓承担主要辨识作用。
 
@@ -36,7 +36,7 @@
 - `assets/icon.svg` 是可编辑矢量源图；`assets/icon-aaa-v1-128.png` 是 128 × 128 RGBA 小图。
 - 仅圆角外侧透明，底板内部完全不透明。已有的旧图标保存在 `assets/icon-legacy-before-aaa-v1.svg`。
 - 仓库包内 `agents/openai.yaml` 的 `icon_small` 和 `icon_large` 均保留 `assets/icon.svg` 路径，对应新版矢量图；PNG 可用于预览和其他客户端。
-- 索引中的 `icon_revision: aaa-icons-v1` 单独标记图标修订。图标修订与 Skill 内容版本独立维护；本轮同步见[迁入说明](../imports/2026-12-14-story-screenwriting-1.0.0.md)。
+- 索引中的 `icon_revision: aaa-icons-v1` 单独标记图标修订。图标修订与 Skill 内容版本独立维护；本轮同步见[迁入说明](../imports/2026-12-16-aaa-first-principles.md)。
 
 ## 制作过程
 
@@ -64,6 +64,8 @@
 已核对仓库文件引用、PNG 尺寸与透明通道，以及六款原图标未被安装包预设覆盖。当时的资源哈希和旧路径映射见[历史七款图标清单](aaa-icons-v1-engineering-1.1.0.manifest.json)。此前[音频加入后的七款清单](aaa-icons-v1-2026-12-13.manifest.json)、首批[六款图标清单](aaa-icons-v1.manifest.json)、原始迁入清单与六款预览保留其历史基线。
 
 ## 维护来源与客户端显示
+
+2026-12-16 核对了全部 11 套图标的文件摘要。仓库仍以定制 SVG 和 PNG 为准。已安装包另存同一份图形，客户端可能重新指定默认图标，展示效果未单独验证。
 
 故事与剧本创作的安装包里保存了场记板 SVG 与 PNG。客户端保存时重新指定了铅笔预设，仓库将该预设归档，默认使用定制的场记板。
 
