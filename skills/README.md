@@ -1,6 +1,6 @@
 # 技能目录
 
-**已收录 12 个 Skill，覆盖 10 个分类。** 工程研发下可选工程推理或自主性能优化。特效与 TA 下可选设计评审或实时制作。
+**已收录 13 个 Skill，覆盖 10 个分类。** 工程研发下可选工程推理或自主性能优化。特效与 TA 下可选设计评审、手绘创作或实时制作。
 
 | 分类 | 数量 | 入口 |
 | --- | --- | --- |
@@ -9,13 +9,13 @@
 | 交互设计 | 1 | [交互设计推理](#交互设计) |
 | 美术指导 | 1 | [美术指导推理](#美术指导) |
 | 动画指导 | 1 | [动态表现与动画指导推理](#动画指导) |
-| 特效与 TA | 2 | [游戏特效设计与评审推理、Three.js AAA VFX Builder](#特效与-ta) |
+| 特效与 TA | 3 | [游戏特效设计与评审推理、游戏手绘特效、Three.js AAA VFX Builder](#特效与-ta) |
 | 通用方法 | 1 | [专业推理转化](#通用方法) |
 | 游戏音频 | 1 | [游戏音频设计与评审推理](#游戏音频) |
 | 游戏 QA | 1 | [游戏 QA 与发布评审](#游戏-qa) |
 | 故事与编剧 | 1 | [故事与剧本创作推理](#故事与编剧) |
 
-技术标识与各包的 `name` 一致。版本见 [catalog.json](../catalog.json)，使用示例和验证情况见[动画指导](../docs/validation/2026-12-17-motion-direction-1.0.0.md)和[上一轮升级](../docs/validation/2026-12-16-aaa-first-principles.md)。
+技术标识与各包的 `name` 一致。版本见 [catalog.json](../catalog.json)，使用示例和验证情况见[手绘特效](../docs/validation/2026-12-17-hand-drawn-vfx-1.0.0.md)、[动画指导](../docs/validation/2026-12-17-motion-direction-1.0.0.md)和[上一轮升级](../docs/validation/2026-12-16-aaa-first-principles.md)。
 
 ## 工程研发
 
@@ -69,9 +69,12 @@
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
 | AAA_游戏特效设计与评审推理_v1.2.0 | 1.2.0 | `experimental` | [打开 Skill](aaa-game-vfx-design-review-v1-2-0/SKILL.md) |
+| AAA_游戏手绘特效设计与评审推理_v1.0.0 | 1.0.0 | `experimental` | [打开 Skill](aaa-game-hand-drawn-vfx-design-review-v1-0-0/SKILL.md) |
 | Three.js AAA VFX Builder | 未声明，按安装快照保存 | `experimental` | [打开 Skill](threejs-aaa-vfx-builder/SKILL.md) |
 
 **游戏特效设计与评审推理**　从动态参考推导特效方案，分开验证轨迹、同帧分布与拖尾叠加，保护玩法可读性。技术标识为 `aaa-game-vfx-design-review-v1-2-0`。含 5 份参考资料和 2 个可选脚本，具体依赖见[量测说明](aaa-game-vfx-design-review-v1-2-0/references/measurement.md)。
+
+**游戏手绘特效设计与评审推理**　按画面核对手绘特效原作，分析受力、剪影、材质和逐帧节奏，指导原创设计与改稿。技术标识为 `aaa-game-hand-drawn-vfx-design-review-v1-0-0`。见[取证方法](aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/atlas.md)和[84 类进度](aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/types.md)。下载完整目录后，在浏览器中打开 `assets/atlas.html` 可并排查看原作分析。
 
 **Three.js AAA VFX Builder**　制作 Three.js 实时特效与着色器，分开处理画面采样、拖动预览、停顿恢复与一次性提示。技术标识为 `threejs-aaa-vfx-builder`。当前包含 12 个与安装源一致的非图标文件。
 
@@ -120,7 +123,9 @@
 | `validated` | 已有可核对的实际案例记录；适用边界见报告 |
 | `deprecated` | 保留供追溯，已不作为当前推荐版本 |
 
-2026-12-17 新增动画指导，既有十一项沿用原版本。
+2026-12-17 新增动画指导和游戏手绘特效，既有十一项沿用原版本。
+
+- [游戏手绘特效迁入](../docs/imports/2026-12-17-hand-drawn-vfx-1.0.0.md) / [逐文件清单](../docs/imports/2026-12-17-hand-drawn-vfx-1.0.0.manifest.json) / [试用与验证](../docs/validation/2026-12-17-hand-drawn-vfx-1.0.0.md)
 
 - [动态表现与动画指导推理迁入](../docs/imports/2026-12-17-motion-direction-1.0.0.md) / [逐文件清单](../docs/imports/2026-12-17-motion-direction-1.0.0.manifest.json) / [试用与验证](../docs/validation/2026-12-17-motion-direction-1.0.0.md)
 

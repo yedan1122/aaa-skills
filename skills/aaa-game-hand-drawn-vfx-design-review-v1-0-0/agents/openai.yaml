@@ -1,0 +1,13 @@
+interface:
+  display_name: AAA_游戏手绘特效设计与评审推理_v1.0.0
+  short_description: 逐件核对专家原作，提炼造型与逐帧节奏，支持游戏手绘特效原创设计与改稿
+  default_prompt: 使用 $aaa-game-hand-drawn-vfx-design-review-v1-0-0，从给定参考提炼造型与运动关系，设计两版适合游戏镜头的原创手绘特效，指出第一眼的误读风险，并通过绘制和对照复查改稿。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -100,6 +100,20 @@
       "icon_revision": "aaa-icons-v1"
     },
     {
+      "id": "aaa-game-hand-drawn-vfx-design-review-v1-0-0",
+      "display_name": "AAA_游戏手绘特效设计与评审推理_v1.0.0",
+      "version": "1.0.0",
+      "source_version": "1.0.0",
+      "version_origin": "declared",
+      "category": "vfx",
+      "status": "experimental",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0",
+      "summary": "按画面核对手绘特效原作，分析受力、剪影、材质和逐帧节奏，指导原创设计与改稿。",
+      "source_manifest": "docs/imports/2026-12-17-hand-drawn-vfx-1.0.0.manifest.json",
+      "icon": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/assets/icon.svg",
+      "icon_revision": "aaa-icons-v1"
+    },
+    {
       "id": "threejs-aaa-vfx-builder",
       "display_name": "Three.js AAA VFX Builder",
       "version": "0.0.0+snapshot.20261216.3dc8e599",

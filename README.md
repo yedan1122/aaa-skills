@@ -6,9 +6,9 @@
 
 ## 当前状态
 
-**12 个 Skill，10 个分类。** 2026-12-17 新增[动态表现与动画指导推理](skills/aaa-motion-design-animation-direction-v1-0-0/SKILL.md)。从角色眼神、界面待机到风吹草动、物件破碎和机械联动，按对象、镜头与玩法决定动作，附轨迹检查工具。原有十一项维持现版。
+**13 个 Skill，10 个分类。** 2026-12-17 新增[游戏手绘特效设计与评审推理](skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/SKILL.md)，可按 84 个细类查找、比对手绘特效，附造型取舍与改稿方法。同日收录的[动态表现与动画指导推理](skills/aaa-motion-design-animation-direction-v1-0-0/SKILL.md)提供动作与轨迹检查。
 
-需要判断特效该怎么设计、玩家能否看懂，先用[游戏特效设计与评审推理](skills/aaa-game-vfx-design-review-v1-2-0/SKILL.md)。要在 Three.js 里制作实时效果，用 [Three.js AAA VFX Builder](skills/threejs-aaa-vfx-builder/SKILL.md)。
+需要判断特效该怎么设计、玩家能否看懂，先用[游戏特效设计与评审推理](skills/aaa-game-vfx-design-review-v1-2-0/SKILL.md)。要分析二维原作、设计剪影和关键帧，使用[游戏手绘特效](skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/SKILL.md)。要在 Three.js 里制作实时效果，用 [Three.js AAA VFX Builder](skills/threejs-aaa-vfx-builder/SKILL.md)。
 
 | 图标 | 分类 | Skill | 来源版本 |
 | --- | --- | --- | --- |
@@ -19,13 +19,14 @@
 | <img src="skills/aaa-art-direction-reasoning-v1-5-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_美术指导推理_v1.5.0"> | 美术指导 | [AAA_美术指导推理](skills/aaa-art-direction-reasoning-v1-5-0/SKILL.md) | 1.5.0 |
 | <img src="skills/aaa-motion-design-animation-direction-v1-0-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="关键帧与运动弧线"> | 动画指导 | [AAA_动态表现与动画指导推理](skills/aaa-motion-design-animation-direction-v1-0-0/SKILL.md) | 1.0.0 |
 | <img src="skills/aaa-game-vfx-design-review-v1-2-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_游戏特效设计与评审推理_v1.2.0"> | 特效与 TA | [AAA_游戏特效设计与评审推理](skills/aaa-game-vfx-design-review-v1-2-0/SKILL.md) | 1.2.0 |
+| <img src="skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="火焰笔锋"> | 特效与 TA | [AAA_游戏手绘特效设计与评审推理](skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/SKILL.md) | 1.0.0 |
 | <img src="skills/threejs-aaa-vfx-builder/assets/icon-aaa-v1-128.png" width="28" height="28" alt="Three.js AAA VFX Builder"> | 特效与 TA | [Three.js AAA VFX Builder](skills/threejs-aaa-vfx-builder/SKILL.md) | 源版本未声明，按安装快照保存 |
 | <img src="skills/aaa-professional-reasoning-translation-v1-4-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_专业推理转化_v1.4.0"> | 通用方法 | [AAA_专业推理转化](skills/aaa-professional-reasoning-translation-v1-4-0/SKILL.md) | 1.4.0 |
 | <img src="skills/aaa-game-audio-design-review-v1-4-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_游戏音频设计与评审推理_v1.4.0"> | 游戏音频 | [AAA_游戏音频设计与评审推理](skills/aaa-game-audio-design-review-v1-4-0/SKILL.md) | 1.4.0 |
 | <img src="skills/aaa-game-qa-release-review-v1-2-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="游戏 QA"> | 游戏 QA | [AAA_游戏QA与发布评审推理](skills/aaa-game-qa-release-review-v1-2-0/SKILL.md) | 1.2.0 |
 | <img src="skills/aaa-story-screenwriting-reasoning-v1-1-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="场记板"> | 故事与编剧 | [AAA_故事与剧本创作推理](skills/aaa-story-screenwriting-reasoning-v1-1-0/SKILL.md) | 1.1.0 |
 
-十二项均为 `experimental`。查看[动画制作示例与验证边界](docs/validation/2026-12-17-motion-direction-1.0.0.md)、[本次迁入记录](docs/imports/2026-12-17-motion-direction-1.0.0.md)、[十二款图标清单](docs/icons/aaa-icons-v1-2026-12-17.manifest.json)及[上一轮八项升级](docs/imports/2026-12-16-aaa-first-principles.md)。
+十三项均为 `experimental`。手绘图册现收录 115 件署名基准，覆盖 46 类。查看[逐类缺口](skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/types.md)、[迁入记录](docs/imports/2026-12-17-hand-drawn-vfx-1.0.0.md)、[验证范围](docs/validation/2026-12-17-hand-drawn-vfx-1.0.0.md)与[十三款图标清单](docs/icons/aaa-icons-v1-2026-12-17-hand-drawn-vfx.manifest.json)。
 
 ## 快速入口
 

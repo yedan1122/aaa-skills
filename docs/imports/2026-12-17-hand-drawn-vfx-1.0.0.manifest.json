@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-17",
+  "id": "aaa-game-hand-drawn-vfx-design-review-v1-0-0",
+  "version": "1.0.0",
+  "source": "Active installed package",
+  "hash": "SHA-256",
+  "files_count": 25,
+  "source_files_count": 23,
+  "non_icon_files": 22,
+  "notes": "Repository text uses LF. The source SVG is retained as icon-legacy-before-aaa-v1.svg. Two display files have no source_path.",
+  "files": [
+    {
+      "source_path": "agents/openai.yaml",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/agents/openai.yaml",
+      "bytes": 601,
+      "sha256": "6ff25d794477fa11e70bff879dc8ec1d943b65ad0e9fb47615a2c69486182420",
+      "source_bytes": 614,
+      "source_sha256": "34d4260e651194f17e93169d81b73a015d2eb351eb4e200dc617446ecd18dcd5"
+    },
+    {
+      "source_path": "assets/atlas.html",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/assets/atlas.html",
+      "bytes": 312449,
+      "sha256": "d11200dc622e71ea9eb49d254692b4845074e1919f01f459765a5748051f4748",
+      "source_bytes": 312501,
+      "source_sha256": "1e110918b6b9e91cd8b517fc56187c1909ca42b62d44b41705eb10f47bb76e83"
+    },
+    {
+      "source_path": "assets/atlas.json",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/assets/atlas.json",
+      "bytes": 1365667,
+      "sha256": "eaa60771a9bf612f4da20795dcabe51ae7604f0160082385cade966614c984d9",
+      "source_bytes": 1365667,
+      "source_sha256": "eaa60771a9bf612f4da20795dcabe51ae7604f0160082385cade966614c984d9"
+    },
+    {
+      "source_path": null,
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/assets/icon-aaa-v1-128.png",
+      "bytes": 8531,
+      "sha256": "11f82e2f24bb9e3eaa1a40a541bb0c2abb2361470328d9b93b967742603cf4e0"
+    },
+    {
+      "source_path": "assets/icon.svg",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/assets/icon-legacy-before-aaa-v1.svg",
+      "bytes": 563,
+      "sha256": "88c0216905248ee0b84021b0013a988f0c73e6e122442abd78c4609864d26d5d",
+      "source_bytes": 563,
+      "source_sha256": "88c0216905248ee0b84021b0013a988f0c73e6e122442abd78c4609864d26d5d"
+    },
+    {
+      "source_path": null,
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/assets/icon.svg",
+      "bytes": 483,
+      "sha256": "7df1d4462f1cb524dfb2e76166e1cdba12e2a891cce41a971a92aae5d09b7c41"
+    },
+    {
+      "source_path": "assets/legacy-atlas.html",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/assets/legacy-atlas.html",
+      "bytes": 1378411,
+      "sha256": "3d69bcc513c252b4c6053a8fb698c3ba3705b3379362e305f714a617e2893751",
+      "source_bytes": 1378453,
+      "source_sha256": "91f5d73ef4faed7b9c2d9db3e5f4daf156fb41432fc912205a26c6616686f63b"
+    },
+    {
+      "source_path": "assets/verified.json",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/assets/verified.json",
+      "bytes": 348136,
+      "sha256": "63492f3de8e955990340ecddbae235508b4814a88a86a5a947fd148c6eb04ab0",
+      "source_bytes": 357880,
+      "source_sha256": "14420cfb02202fa83b8492d598e0ceafe5ffffe9c11b0353b2db2bc652f4988a"
+    },
+    {
+      "source_path": "references/atlas.md",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/atlas.md",
+      "bytes": 5128,
+      "sha256": "724deb735208576c14c2c9c9d8c2f35838bfe08fcdfe2e320b92c209268de6d4",
+      "source_bytes": 5172,
+      "source_sha256": "5c5bdb09b49116b1f7fe68e3969c517836f8cd7cf6e57ba8084c91e2a895a3d4"
+    },
+    {
+      "source_path": "references/contrast.md",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/contrast.md",
+      "bytes": 5999,
+      "sha256": "342b47120ece855c1fc8890f0cd9230546a4b52e1ded5276f92a93d52f9707ac",
+      "source_bytes": 5999,
+      "source_sha256": "342b47120ece855c1fc8890f0cd9230546a4b52e1ded5276f92a93d52f9707ac"
+    },
+    {
+      "source_path": "references/drawing.md",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/drawing.md",
+      "bytes": 5910,
+      "sha256": "dcc6be2a993a64e15b417005ed5e3cebcf77f6e4f44fd08425e8d3e08eebaf35",
+      "source_bytes": 5961,
+      "source_sha256": "a1ce2e5c64af1dc9bcabed8835af077826e322fccb6b3716cc45c864b2a51547"
+    },
+    {
+      "source_path": "references/evidence.md",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/evidence.md",
+      "bytes": 3987,
+      "sha256": "b8eaa5120082db326bd71aed22aa2dbd961aa974a2baa401114302759d229be3",
+      "source_bytes": 3987,
+      "source_sha256": "b8eaa5120082db326bd71aed22aa2dbd961aa974a2baa401114302759d229be3"
+    },
+    {
+      "source_path": "references/field-test.md",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/field-test.md",
+      "bytes": 2982,
+      "sha256": "c82b0d00bf579b6289660a414f246d7ccfa808918276d47eace9efdfdff918f5",
+      "source_bytes": 2982,
+      "source_sha256": "c82b0d00bf579b6289660a414f246d7ccfa808918276d47eace9efdfdff918f5"
+    },
+    {
+      "source_path": "references/invention.md",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/invention.md",
+      "bytes": 7117,
+      "sha256": "9580302babba926afa6b4f64f8c8eeaf030110732ebecbebc6ac6872b21a0d14",
+      "source_bytes": 7178,
+      "source_sha256": "e0288ba72a107a9f2cffdb105a2d8f853f8aa9e6b0d292b5bbb0480cc4fb4577"
+    },
+    {
+      "source_path": "references/legacy-atlas.md",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/legacy-atlas.md",
+      "bytes": 6654,
+      "sha256": "daf4393197a2516a60886ca54d81c5c2fbf703ccd332850ccc36f071c281e575",
+      "source_bytes": 6689,
+      "source_sha256": "c2ad32d0c8d78a1a578ad2d9f2eeacaca1c0fee4831f86939a9d6c7a81cd1337"
+    },
+    {
+      "source_path": "references/legacy-types.md",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/legacy-types.md",
+      "bytes": 15815,
+      "sha256": "00d600a095f2ac08befc0e4329a4503094c1fb041add0c3cc49934db5af15681",
+      "source_bytes": 15960,
+      "source_sha256": "1e7bcc869a80633e0dd17f308f21da1315194c4d4d309fdbfb6f215bf27d0f91"
+    },
+    {
+      "source_path": "references/observations.md",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/observations.md",
+      "bytes": 56332,
+      "sha256": "dda87ef49506b37001ae3f8f404733d41d69d3cff662312ff9574f334c065c6f",
+      "source_bytes": 56636,
+      "source_sha256": "b250377bb99b3f6b9d71c8da9c2a7a69ae0ed6e6f57fc863ff7406f8c0e6b6d6"
+    },
+    {
+      "source_path": "references/revision.md",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/revision.md",
+      "bytes": 4351,
+      "sha256": "b56af433606aea70e9d972d5f7cb6a342c34d8c6f36fd36cec723af299d2745f",
+      "source_bytes": 4351,
+      "source_sha256": "b56af433606aea70e9d972d5f7cb6a342c34d8c6f36fd36cec723af299d2745f"
+    },
+    {
+      "source_path": "references/studio.md",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/studio.md",
+      "bytes": 8848,
+      "sha256": "bc870a0a15544b4561e21a192ebf35a1bbf18254e82fc91bee98074c79b51231",
+      "source_bytes": 8993,
+      "source_sha256": "85631320382f511645a8ceeb970dea63649cb463a8187aa170103588e450d24c"
+    },
+    {
+      "source_path": "references/timing.md",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/timing.md",
+      "bytes": 5783,
+      "sha256": "528ad6cef7aad2899b197093c00d41b6b5d2fe5cb9a81879637c3d09a2f978c6",
+      "source_bytes": 5842,
+      "source_sha256": "c9427f70422d66f9495118c31f68e41b165206017eb63ea13970779a340cc773"
+    },
+    {
+      "source_path": "references/types.md",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/types.md",
+      "bytes": 13995,
+      "sha256": "27fe1d203cc8397742080d41e3dd1100e8c288a490f0d6cfb0526027aab7f91d",
+      "source_bytes": 14176,
+      "source_sha256": "083578c004a790346cf2fd778dc4ca6ada453d6da7a9889f67a55978936d20d6"
+    },
+    {
+      "source_path": "scripts/find_fx.py",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/scripts/find_fx.py",
+      "bytes": 5336,
+      "sha256": "66caefae5ce67254704ec4a7274d154601f99cd9b72c438902b3caf89f17ff13",
+      "source_bytes": 5443,
+      "source_sha256": "bf7d73c49b9a7d7f3a1ece6113bfb194f76a3b59d1ee8d5a992622c0c4e81daf"
+    },
+    {
+      "source_path": "scripts/legacy_fx.py",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/scripts/legacy_fx.py",
+      "bytes": 2977,
+      "sha256": "ece2a93dc3fbbe7d26d4540a9aa990bd064860cccc08c1f967b2d286c9f5f492",
+      "source_bytes": 2977,
+      "source_sha256": "ece2a93dc3fbbe7d26d4540a9aa990bd064860cccc08c1f967b2d286c9f5f492"
+    },
+    {
+      "source_path": "scripts/refresh_fx.py",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/scripts/refresh_fx.py",
+      "bytes": 3382,
+      "sha256": "0beae1efbb56e5f6f2690f0ae874274ee9504836be3ab2a51ea578a9d7e7a058",
+      "source_bytes": 3419,
+      "source_sha256": "bbd2aad908e8def5e8915d60ea07379630e1619ed64b7667d7dcd04eb4c38ee3"
+    },
+    {
+      "source_path": "SKILL.md",
+      "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/SKILL.md",
+      "bytes": 8841,
+      "sha256": "683279d4f64232f3ece6606a3ab847311b2b43ae5991ca89a55d0ee892609eaa",
+      "source_bytes": 8910,
+      "source_sha256": "062dfbb0c9af7b668095b96246ff64299ed4e9b26555d30b6fba7116d03dde92"
+    }
+  ]
+}

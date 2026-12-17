@@ -1,8 +1,10 @@
 # AAA Icons v1
 
-当前系列共有 **12 款图标**。新增动态表现与动画指导，已有十一款沿用原图。见[现行清单](aaa-icons-v1-2026-12-17.manifest.json)和[上次清单](aaa-icons-v1-2026-12-16.manifest.json)。
+当前系列共有 **13 款图标**。新增手绘特效的火焰笔锋，已有十二款沿用原图。见[现行清单](aaa-icons-v1-2026-12-17-hand-drawn-vfx.manifest.json)和[上次清单](aaa-icons-v1-2026-12-17.manifest.json)。
 
 图标以仓库为维护来源。同步已安装 Skill 时，迁入新版内容并保留仓库图标资产。
+
+<img src="../../skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/assets/icon-aaa-v1-128.png" alt="游戏手绘特效的火焰笔锋" width="48" height="48">　游戏手绘特效。下图为此前十二款图标。
 
 ![十二款图标按首页顺序并排，含 48、32、24、16 像素与单色对照。第六列为动画指导。](aaa-icons-v1-twelve-check.png)
 
@@ -23,6 +25,7 @@
 | 美术指导推理 | 视觉之眼 | 横向眼形和菱形瞳心，表达视觉判断、风格与定调。 | [SVG](../../skills/aaa-art-direction-reasoning-v1-5-0/assets/icon.svg) · [PNG](../../skills/aaa-art-direction-reasoning-v1-5-0/assets/icon-aaa-v1-128.png) |
 | 动态表现与动画指导推理 | 关键帧与运动弧线 | 菱形标记转折，弧线带向圆形落点。 | [SVG](../../skills/aaa-motion-design-animation-direction-v1-0-0/assets/icon.svg) · [PNG](../../skills/aaa-motion-design-animation-direction-v1-0-0/assets/icon-aaa-v1-128.png) |
 | 游戏特效设计与评审 | 星芒与拖尾 | 星芒标记视觉峰值，弧形拖尾表达运动方向。 | [SVG](../../skills/aaa-game-vfx-design-review-v1-2-0/assets/icon.svg) · [PNG](../../skills/aaa-game-vfx-design-review-v1-2-0/assets/icon-aaa-v1-128.png) |
+| 游戏手绘特效设计与评审 | 火焰笔锋 | 弯曲的长锋与反向切口表现笔触的提按和火焰的走势。 | [SVG](../../skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/assets/icon.svg) · [PNG](../../skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/assets/icon-aaa-v1-128.png) |
 | Three.js AAA VFX | 闪电 | 单个折线实体，表达能量、冲击和瞬时变化。 | [SVG](../../skills/threejs-aaa-vfx-builder/assets/icon.svg) · [PNG](../../skills/threejs-aaa-vfx-builder/assets/icon-aaa-v1-128.png) |
 | 专业推理转化 | 汇流箭头 | 三路输入汇为向右输出，表达意图与材料转成专业执行指令。 | [SVG](../../skills/aaa-professional-reasoning-translation-v1-4-0/assets/icon.svg) · [PNG](../../skills/aaa-professional-reasoning-translation-v1-4-0/assets/icon-aaa-v1-128.png) |
 | 游戏音频设计与评审 | 耳机与声波 | 耳机表达听评，三段声波表达音效、音乐与声音组织。 | [SVG](../../skills/aaa-game-audio-design-review-v1-4-0/assets/icon.svg) · [PNG](../../skills/aaa-game-audio-design-review-v1-4-0/assets/icon-aaa-v1-128.png) |

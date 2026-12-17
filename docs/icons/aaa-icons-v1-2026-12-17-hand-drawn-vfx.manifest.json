@@ -1,0 +1,317 @@
+{
+  "revision": "aaa-icons-v1",
+  "date": "2026-12-17",
+  "previous_repository_commit": "c384e5b665ecdf84f676f2228cfccbea01b231b0",
+  "scope": "Preserved twelve sets. Added hand-drawn VFX brush flame SVG, PNG and installed preset.",
+  "existing_icon_sets_preserved": 12,
+  "skills": [
+    {
+      "id": "aaa-game-qa-release-review-v1-2-0",
+      "source_version": "1.2.0",
+      "files": [
+        {
+          "path": "skills/aaa-game-qa-release-review-v1-2-0/assets/icon-aaa-v1-128.png",
+          "bytes": 4155,
+          "sha256": "944edd2d376ff2da6ddc1a0ee69c107bbdcad57623121a5c8309889906290e33",
+          "preserved_from": "skills/aaa-game-qa-release-review-v1-2-0/assets/icon-aaa-v1-128.png"
+        },
+        {
+          "path": "skills/aaa-game-qa-release-review-v1-2-0/assets/icon.svg",
+          "bytes": 634,
+          "sha256": "58511e21beda1880b7665461b759ec88845c6a5be89d569950274eb933cd49e6",
+          "preserved_from": "skills/aaa-game-qa-release-review-v1-2-0/assets/icon.svg"
+        }
+      ]
+    },
+    {
+      "id": "aaa-engineering-reasoning-v1-2-0",
+      "source_version": "1.2.0",
+      "files": [
+        {
+          "path": "skills/aaa-engineering-reasoning-v1-2-0/assets/icon-aaa-v1-128.png",
+          "bytes": 2354,
+          "sha256": "3c3842e9e6e3daaeedb9ac82c81f5a602ee56d1af0ff6dd0c19679bf15bc0c0d",
+          "preserved_from": "skills/aaa-engineering-reasoning-v1-2-0/assets/icon-aaa-v1-128.png"
+        },
+        {
+          "path": "skills/aaa-engineering-reasoning-v1-2-0/assets/icon-legacy-before-aaa-v1.svg",
+          "bytes": 420,
+          "sha256": "e9301497fa98ef56aaca7ede0857b9a18dc06c34040f0679c609a6bf49b1d38b",
+          "preserved_from": "skills/aaa-engineering-reasoning-v1-2-0/assets/icon-legacy-before-aaa-v1.svg"
+        },
+        {
+          "path": "skills/aaa-engineering-reasoning-v1-2-0/assets/icon.svg",
+          "bytes": 582,
+          "sha256": "fb59e05e169a33ca3cfa9fdb4cc9bec4f042368839f1d891171a26420d04b5a1",
+          "preserved_from": "skills/aaa-engineering-reasoning-v1-2-0/assets/icon.svg"
+        }
+      ]
+    },
+    {
+      "id": "aaa-autonomous-performance-optimization-v1-0-0",
+      "source_version": "1.0.0",
+      "files": [
+        {
+          "path": "skills/aaa-autonomous-performance-optimization-v1-0-0/assets/icon-aaa-v1-128.png",
+          "bytes": 5136,
+          "sha256": "84e6682d14a63f118bdc4ccaaa6e0244c608e910d7036eabab6dc0353ec762c3",
+          "preserved_from": "skills/aaa-autonomous-performance-optimization-v1-0-0/assets/icon-aaa-v1-128.png"
+        },
+        {
+          "path": "skills/aaa-autonomous-performance-optimization-v1-0-0/assets/icon-legacy-before-aaa-v1.svg",
+          "bytes": 786,
+          "sha256": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+          "preserved_from": "skills/aaa-autonomous-performance-optimization-v1-0-0/assets/icon-legacy-before-aaa-v1.svg"
+        },
+        {
+          "path": "skills/aaa-autonomous-performance-optimization-v1-0-0/assets/icon.svg",
+          "bytes": 617,
+          "sha256": "2576aa9e0f92f2fa3624cdb6c1a9cd14d19b43cabbb7fbf63e955341a2ee8286",
+          "preserved_from": "skills/aaa-autonomous-performance-optimization-v1-0-0/assets/icon.svg"
+        }
+      ]
+    },
+    {
+      "id": "aaa-game-workflow-v2-4-0",
+      "source_version": "2.4.0",
+      "files": [
+        {
+          "path": "skills/aaa-game-workflow-v2-4-0/assets/icon-aaa-v1-128.png",
+          "bytes": 3947,
+          "sha256": "df9e16d43539918d3f062a909900764e473af4574349432d69d863d3c8514d54",
+          "preserved_from": "skills/aaa-game-workflow-v2-4-0/assets/icon-aaa-v1-128.png"
+        },
+        {
+          "path": "skills/aaa-game-workflow-v2-4-0/assets/icon-legacy-before-aaa-v1.svg",
+          "bytes": 1210,
+          "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+          "preserved_from": "skills/aaa-game-workflow-v2-4-0/assets/icon-legacy-before-aaa-v1.svg"
+        },
+        {
+          "path": "skills/aaa-game-workflow-v2-4-0/assets/icon.svg",
+          "bytes": 606,
+          "sha256": "55f9fecdb3bc6ff3dee07fff063d7bc4815632d0e15cd13ccfec3009cb922115",
+          "preserved_from": "skills/aaa-game-workflow-v2-4-0/assets/icon.svg"
+        }
+      ]
+    },
+    {
+      "id": "aaa-interaction-design-reasoning-v1-4-0",
+      "source_version": "1.4.0",
+      "files": [
+        {
+          "path": "skills/aaa-interaction-design-reasoning-v1-4-0/assets/icon-aaa-v1-128.png",
+          "bytes": 3095,
+          "sha256": "fe4e85bcc3cac36b41c0224069aff9863d80216287df480cb9628c4e392667b4",
+          "preserved_from": "skills/aaa-interaction-design-reasoning-v1-4-0/assets/icon-aaa-v1-128.png"
+        },
+        {
+          "path": "skills/aaa-interaction-design-reasoning-v1-4-0/assets/icon-legacy-before-aaa-v1.svg",
+          "bytes": 2922,
+          "sha256": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+          "preserved_from": "skills/aaa-interaction-design-reasoning-v1-4-0/assets/icon-legacy-before-aaa-v1.svg"
+        },
+        {
+          "path": "skills/aaa-interaction-design-reasoning-v1-4-0/assets/icon.svg",
+          "bytes": 334,
+          "sha256": "661b43e87903e0f93b92531715c46c3d5d10712d1ba043ac0457f7d06bc64cce",
+          "preserved_from": "skills/aaa-interaction-design-reasoning-v1-4-0/assets/icon.svg"
+        }
+      ]
+    },
+    {
+      "id": "aaa-art-direction-reasoning-v1-5-0",
+      "source_version": "1.5.0",
+      "files": [
+        {
+          "path": "skills/aaa-art-direction-reasoning-v1-5-0/assets/icon-aaa-v1-128.png",
+          "bytes": 4819,
+          "sha256": "a9fb46cafbdf33cbbcd393e21c4f63dbeab874cbd66f11ae9b27a843939f05bc",
+          "preserved_from": "skills/aaa-art-direction-reasoning-v1-5-0/assets/icon-aaa-v1-128.png"
+        },
+        {
+          "path": "skills/aaa-art-direction-reasoning-v1-5-0/assets/icon-legacy-before-aaa-v1.svg",
+          "bytes": 1210,
+          "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+          "preserved_from": "skills/aaa-art-direction-reasoning-v1-5-0/assets/icon-legacy-before-aaa-v1.svg"
+        },
+        {
+          "path": "skills/aaa-art-direction-reasoning-v1-5-0/assets/icon.svg",
+          "bytes": 468,
+          "sha256": "eb7042a152cabb1e73e6b6ad56274ca388fb855471f9593930e1ec4565b17bcf",
+          "preserved_from": "skills/aaa-art-direction-reasoning-v1-5-0/assets/icon.svg"
+        }
+      ]
+    },
+    {
+      "id": "aaa-game-vfx-design-review-v1-2-0",
+      "source_version": "1.2.0",
+      "files": [
+        {
+          "path": "skills/aaa-game-vfx-design-review-v1-2-0/assets/icon-aaa-v1-128.png",
+          "bytes": 4433,
+          "sha256": "954253215f5c067875b94984935d39775f7519484535a04073edb008f5da57fb",
+          "preserved_from": "skills/aaa-game-vfx-design-review-v1-2-0/assets/icon-aaa-v1-128.png"
+        },
+        {
+          "path": "skills/aaa-game-vfx-design-review-v1-2-0/assets/icon-legacy-before-aaa-v1.svg",
+          "bytes": 1210,
+          "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+          "preserved_from": "skills/aaa-game-vfx-design-review-v1-2-0/assets/icon-legacy-before-aaa-v1.svg"
+        },
+        {
+          "path": "skills/aaa-game-vfx-design-review-v1-2-0/assets/icon.svg",
+          "bytes": 787,
+          "sha256": "1c0642c517e436ddf2bf6d17be2f95b665374c43ea8833dd0ec4004ddc10b254",
+          "preserved_from": "skills/aaa-game-vfx-design-review-v1-2-0/assets/icon.svg"
+        }
+      ]
+    },
+    {
+      "id": "threejs-aaa-vfx-builder",
+      "source_version": null,
+      "files": [
+        {
+          "path": "skills/threejs-aaa-vfx-builder/assets/icon-aaa-v1-128.png",
+          "bytes": 3454,
+          "sha256": "d06fad1fb832f6a0470d8d78318a930bf41b4e042b7008e1657485629af07f05",
+          "preserved_from": "skills/threejs-aaa-vfx-builder/assets/icon-aaa-v1-128.png"
+        },
+        {
+          "path": "skills/threejs-aaa-vfx-builder/assets/icon-legacy-before-aaa-v1.svg",
+          "bytes": 786,
+          "sha256": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d",
+          "preserved_from": "skills/threejs-aaa-vfx-builder/assets/icon-legacy-before-aaa-v1.svg"
+        },
+        {
+          "path": "skills/threejs-aaa-vfx-builder/assets/icon.svg",
+          "bytes": 333,
+          "sha256": "97be19ba6b5d9f780ebc07053979b3882ede48862c889881db36e606d90907bf",
+          "preserved_from": "skills/threejs-aaa-vfx-builder/assets/icon.svg"
+        }
+      ]
+    },
+    {
+      "id": "aaa-professional-reasoning-translation-v1-4-0",
+      "source_version": "1.4.0",
+      "files": [
+        {
+          "path": "skills/aaa-professional-reasoning-translation-v1-4-0/assets/icon-aaa-v1-128.png",
+          "bytes": 3442,
+          "sha256": "645583f9a820421e8a7fbe3315f462562bd263840ff90d7a874bf98b0a501f84",
+          "preserved_from": "skills/aaa-professional-reasoning-translation-v1-4-0/assets/icon-aaa-v1-128.png"
+        },
+        {
+          "path": "skills/aaa-professional-reasoning-translation-v1-4-0/assets/icon-legacy-before-aaa-v1.svg",
+          "bytes": 1210,
+          "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+          "preserved_from": "skills/aaa-professional-reasoning-translation-v1-4-0/assets/icon-legacy-before-aaa-v1.svg"
+        },
+        {
+          "path": "skills/aaa-professional-reasoning-translation-v1-4-0/assets/icon.svg",
+          "bytes": 498,
+          "sha256": "1a9128289eee8757d1e0c56e0e937ada32e85da9d1a9db2141fdfb1ec8ec6944",
+          "preserved_from": "skills/aaa-professional-reasoning-translation-v1-4-0/assets/icon.svg"
+        }
+      ]
+    },
+    {
+      "id": "aaa-game-audio-design-review-v1-4-0",
+      "source_version": "1.4.0",
+      "files": [
+        {
+          "path": "skills/aaa-game-audio-design-review-v1-4-0/assets/icon-aaa-v1-128.png",
+          "bytes": 4161,
+          "sha256": "9c67f0912bf18169ef49910e2b2cbb8265616dd2fd098eb9ca5380eb52030203",
+          "preserved_from": "skills/aaa-game-audio-design-review-v1-4-0/assets/icon-aaa-v1-128.png"
+        },
+        {
+          "path": "skills/aaa-game-audio-design-review-v1-4-0/assets/icon-legacy-before-aaa-v1.svg",
+          "bytes": 1210,
+          "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+          "preserved_from": "skills/aaa-game-audio-design-review-v1-4-0/assets/icon-legacy-before-aaa-v1.svg"
+        },
+        {
+          "path": "skills/aaa-game-audio-design-review-v1-4-0/assets/icon.svg",
+          "bytes": 736,
+          "sha256": "5fcfbb39b41395ee98c3a71a5c7a7b074dde5dfed5417be992d9aa10670746e1",
+          "preserved_from": "skills/aaa-game-audio-design-review-v1-4-0/assets/icon.svg"
+        }
+      ]
+    },
+    {
+      "id": "aaa-story-screenwriting-reasoning-v1-1-0",
+      "source_version": "1.1.0",
+      "files": [
+        {
+          "path": "skills/aaa-story-screenwriting-reasoning-v1-1-0/assets/icon-aaa-v1-128.png",
+          "bytes": 4212,
+          "sha256": "8f0db5f3092d53dd0e17af9d49a3b85d2ac44659097cc5b77c04ee3a4fc099de",
+          "preserved_from": "skills/aaa-story-screenwriting-reasoning-v1-1-0/assets/icon-aaa-v1-128.png"
+        },
+        {
+          "path": "skills/aaa-story-screenwriting-reasoning-v1-1-0/assets/icon-legacy-before-aaa-v1.svg",
+          "bytes": 1210,
+          "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+          "preserved_from": "skills/aaa-story-screenwriting-reasoning-v1-1-0/assets/icon-legacy-before-aaa-v1.svg"
+        },
+        {
+          "path": "skills/aaa-story-screenwriting-reasoning-v1-1-0/assets/icon.svg",
+          "bytes": 720,
+          "sha256": "e902253dad407e60ad368c290ddeac00757e6340dd3af8f59fd672832369ddfb",
+          "preserved_from": "skills/aaa-story-screenwriting-reasoning-v1-1-0/assets/icon.svg"
+        }
+      ]
+    },
+    {
+      "id": "aaa-motion-design-animation-direction-v1-0-0",
+      "source_version": "1.0.0",
+      "files": [
+        {
+          "path": "skills/aaa-motion-design-animation-direction-v1-0-0/assets/icon-aaa-v1-128.png",
+          "bytes": 3897,
+          "sha256": "ffdb34a465fe53932a5ce0504b218cdd1e553eb30a64eef704750fb6021bb7ec",
+          "source_path": "assets/icon-aaa-v1-128.png"
+        },
+        {
+          "path": "skills/aaa-motion-design-animation-direction-v1-0-0/assets/icon-legacy-before-aaa-v1.svg",
+          "bytes": 1210,
+          "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+          "source_path": "assets/icon.svg"
+        },
+        {
+          "path": "skills/aaa-motion-design-animation-direction-v1-0-0/assets/icon.svg",
+          "bytes": 561,
+          "sha256": "0a5c76d0c99b0145923f3964c5586f8cc4d18d9c6b33abdfcc6bc9400bf912fe",
+          "source_path": "assets/icon-aaa-v1.svg"
+        }
+      ]
+    },
+    {
+      "id": "aaa-game-hand-drawn-vfx-design-review-v1-0-0",
+      "source_version": "1.0.0",
+      "files": [
+        {
+          "source_path": null,
+          "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/assets/icon-aaa-v1-128.png",
+          "bytes": 8531,
+          "sha256": "11f82e2f24bb9e3eaa1a40a541bb0c2abb2361470328d9b93b967742603cf4e0"
+        },
+        {
+          "source_path": "assets/icon.svg",
+          "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/assets/icon-legacy-before-aaa-v1.svg",
+          "bytes": 563,
+          "sha256": "88c0216905248ee0b84021b0013a988f0c73e6e122442abd78c4609864d26d5d",
+          "source_bytes": 563,
+          "source_sha256": "88c0216905248ee0b84021b0013a988f0c73e6e122442abd78c4609864d26d5d"
+        },
+        {
+          "source_path": null,
+          "path": "skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/assets/icon.svg",
+          "bytes": 483,
+          "sha256": "7df1d4462f1cb524dfb2e76166e1cdba12e2a891cce41a971a92aae5d09b7c41"
+        }
+      ]
+    }
+  ]
+}

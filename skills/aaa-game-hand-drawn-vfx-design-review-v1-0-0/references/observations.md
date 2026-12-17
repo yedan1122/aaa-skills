@@ -1,0 +1,305 @@
+# 署名示范与预览观察
+
+E 来自 VFX Apprentice 公开页面的多次动态预览采样，按 FX Artist 栏署名。M 来自魔法盒手绘区封面，按发布账号记录。S 只看公开预览帧，使用 SakugaBooru 社区作画标签。后两类无法证明动作先后或具体分工。每条末尾的作画建议属于本技能推演。
+
+## 署名示范
+
+- E6 · 光爆 · Alex Redfish · [Light Bursts](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Light%20Bursts)　蓝色尖角、横向长亮边和带圆缺口的黄绿色闪形都出现过，最尖处偏离中心。 试画时，缩图先读最长光刺，再用一处圆口打破放射均分。做持续提示时减弱尖端，避免每次循环像命中。
+- E7 · 火弧 · Alex Redfish · [Fire Swoosh](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Fire%20Swoosh)　黄白内块在橙色外弧的宽腹处扩张，尾段让背景切进来，断片保留原弧方向。 试画时，先留一段完整长边，再从内侧挖大缺口。若看成刀光，打断一处亮芯，别把火舌等距铺满。
+- E8 · 烟团 · Alex Redfish · [Nether Poof](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Nether%20Poof)　紫红团块下侧有大小不同的黑洞，一侧保留厚唇，孤立残片仍有弧度。 试画时，主团先画重叠，再让两个孔在不同位置通向外缘。想保重量就推迟大孔贯穿。
+- E9 · 黏液 · Alex Redfish · [Poison Splat](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Poison%20Splat)　黄绿色液片跨着多个暗孔，桥接部细长，末端是沉甸甸的圆头。 试画时，让最重的头拉薄颈部。若像火焰就减少尖尾，加一条下垂的连桥。
+- E10 · 雷击 · Alex Redfish · [Dark Zap](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Dark%20Zap)　黑底上红色折线局部成封闭尖面，长段与短折的反差明显。 试画时，确定最长行进段，只在一次变向处加厚，分叉到一半就停。深背景上先检查细线消失的风险。
+- E11 · 泡泡 · Alex Redfish · [Bubbly Charm](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Bubbly%20Charm)　亮紫大泡旁有偏心小环，绿线、金色弧和点状残留只占少量位置。 试画时，用缺边和不同完整度表达破泡。若看成法阵，错开各圈的圆心与消失时刻。
+- E12 · 切线 · Alex Redfish · [Cyber Tech Slash](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Cyber%20Tech%20Slash)　青色竖带内是断续矩形，洋红色横切很薄，交叉处构成唯一高反差。 试画时，保住一条纵贯主线，第二轴只出现一瞬。若像文字界面，压掉重复刻度。
+- E13 · 线势 · Jason Keyser · [Line Wiggle](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Line%20Wiggle)　极细的绿线能围出宽弧，也能压成窄回折，紫色短线和主线分居两端。 试画时，先用单线走出扩张与收紧，在转向处才决定宽度。远景若线消失，改成窄面。
+- E14 · 负形 · Jason Keyser · [Blip](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Blip)　粉紫圆片在不同状态有细点、大小孔和只剩边的缺口，外圆仍可辨。 试画时，分别标记内孔半径和孔心移动。先破一边再破另一边，避免整体等比缩小。
+- E15 · 星闪 · Jason Keyser · [Sparkle](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Sparkle)　淡金星的长刺明显偏向一侧，旁边次星更小，部分状态近乎一条线。 试画时，先定一条最长轴，压短另外几刺。循环时错开次星，不让所有点同时满亮。
+- E16 · 速度 · Jason Keyser · [Abstract Zips](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Abstract%20Zips)　深底上青色短折与长掠线分开，外侧线段进入画框，中央留空。 试画时，用两处短折交代路径转向，给主体留白。若看成雷，减少分叉并统一掠过方向。
+- E17 · 火球 · Jason Keyser · [Fireball](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Fireball)　亮黄核偏在玫红头部，两段细尾在折返点连成窄角，有些状态只余碎尖。 试画时，用不同大小的头部交代路径，尾部只保留一处接近断开的颈。弧线相交时错开明度。
+- E18 · 黏球 · Matthieu Petit · [Goo Orb](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Goo%20Orb)　绿色近圆体中亮白高光靠一边，带孔的浅绿卷边斜绕球面，少量液珠离开轮廓。 试画时，先锁球体，再让波边绕过明暗面。飞点不应平均包围整球，否则丢掉重力。
+- E19 · 毒雾 · Matthieu Petit · [Toxic Avatar](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Toxic%20Avatar)　人形底部的青绿色团大而密，越过肩部后变成小点，中轴黑影可读。 试画时，负空间先留给脸和手，脚边才允许团块相连。若像治疗，改成下坠和滞留。
+- E20 · 旋烟 · Matthieu Petit · [Spiral Smoke Poof](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Spiral%20Smoke%20Poof)　赭色小旋心与宽大破环两种状态反差很大，环上的卷团大小不一，中央仍暗。 试画时，先定旋心和三个团的朝向，最后切断圆周。若像花纹，增加一段未完成的卷曲。
+- E21 · 风场 · Matthieu Petit · [Wind Avatar](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Wind%20Avatar)　浅褐大面几乎包满画框，深浅交界形成弯钩，另一状态只在人物两侧留下细痕。 试画时，在遮蔽最强时保住一个定位点。游戏远景把满屏遮挡压到两侧，别延误读人。
+- E22 · 圣光 · Matthieu Petit · [Holy Avatar](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Holy%20Avatar)　黑色人影、白色粗弧与极细直线同场，粗楔的尖端朝向身体附近。 试画时，集中与释放靠线宽和方向区分。若像范围预警，缩短地面弧并将汇聚移至上身。
+- E23 · 定向火 · Matthieu Petit · [Directional Fire](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Directional%20Fire)　橙黄火块沿斜线上挑，白芯局部连贯，黑色大孔切开腹部，尾部仅留细边。 试画时，锁定发射端到前端的最长弧。先断供再蚀开中腹，不把整条火带同时变淡。
+- E24 · 火场 · Matthieu Petit · [Flame Avatar](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Flame%20Avatar)　黑色身影下有抱脚火圈，头顶另有小火，强势画面中黄橙大形占满画框。 试画时，把点燃、裹身和爆开分配给不同尺度。若必须读姿态，保留一条纵向暗缝。
+- E25 · 甩水 · Chris Graf · [Water Fling](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Water%20Fling)　淡蓝扇面内的暗孔被细颈隔开，断开的部分成弯片、圆珠和细丝，宽面只有一侧。 试画时，先画连续水膜，再让最窄处断开。若像烟，缩短卷边并把游离物改成圆头珠。
+- E26 · 爆炸烟 · Daniel Elder · [Explosion](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Explosion)　蓝色重叠大团包着青绿斑块，低处有更小的团，两侧伸出细长抛线。另有暗蓝占主导的状态。 试画时，把亮核和烟体当两条独立变化。冒烟仍在扩大时先缩亮斑，防止整团像持续燃烧的球。
+- E27 · 心泡 · Matthieu Petit · [Heart Bubbles](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Heart%20Bubbles)　同一画面可见实心、空心和被不同圆孔咬穿的心形，尺寸相差很大。 试画时，先保住识别用的双瓣和底尖，选择一侧破开。放到小屏时减少内部孔数。
+- E28 · 标志爆闪 · Julien Pingault · [FX Logo Animation](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=FX%20Logo%20Animation)　红底黑交叉的粗边带有笔触，蓝底局部黄线只强调一个斜向，另有大白面。 试画时，保留图形的主交点，用色块切换强调节拍。界面频繁触发时用窄边代替整屏白。
+- E29 · 电球 · Guillaume Degroote · [Electric Burst](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Electric%20Burst)　青色球体一侧有粗带相接，细折线穿过球内，外缘有几片互不相连的亮弧。 试画时，把输入通道与球壳分层。若像水泡，减少圆高光，把折线引到明确端点。
+- E30 · 附身电 · Matthieu Petit · [Electric Avatar](https://www.vfxapprentice.com/masters-of-motion-course-overview#:~:text=Electric%20Avatar)　黑色人物的手脚附近出现青色细线，外围有不同粗细的长折，一些状态中央轮廓完整。 试画时，把起点系在动作端点上，外弧允许跨帧换路。低强度状态只保留脚边短接触。
+
+## 手绘区预览
+
+- M29208 · 环流 · 多肉 · [拖了很久很久很久的练习](https://www.magesbox.com/works/detail/id/29208)　同一旋转轴包住人，四种色调下都靠贴近身体的窄腰认出回旋。
+- M28905 · 能量 · luu · [一些特效设计稿的练习](https://www.magesbox.com/works/detail/id/28905)　对称双耳围亮芯，斜向下缘把圆面从背景中挑出。
+- M28804 · 爆燃 · yuumi · [地狱之门](https://www.magesbox.com/works/detail/id/28804)　竖直红柱直抵白热地面，黑色裂片指回最低点。
+- M28415 · 爆点 · C级人员 · [特效设计：子弹＆爆炸](https://www.magesbox.com/works/detail/id/28415)　细小来向和宽底爆点并排，可用来核对抵达方向。
+- M25379 · 逆光 · ct · [航海王-艾尼路特效设计](https://www.magesbox.com/works/detail/id/25379)　面部主动压暗，轮廓由背后的断续白光托出。
+- M23271 · 法阵 · 风风虾 · [特效设计稿练习_英雄联盟](https://www.magesbox.com/works/detail/id/23271)　低角度椭圆与漂浮发光体分层，符号没有压满内圈。
+- M23180 · 水罩 · 之免 · [青色系设计稿](https://www.magesbox.com/works/detail/id/23180)　右侧小亮点压出局部凹陷，横向浪裙比球顶更宽。
+- M20501 · 光束 · 喜欢399 · [随便画画](https://www.magesbox.com/works/detail/id/20501)　水平红线靠近起点处极细，亮度与宽度集中在另一端。
+- M16840 · 涡流 · 云川or杰杰 · [决战平安京特效设计](https://www.magesbox.com/works/detail/id/16840)　场景地面仍透出，中心高光偏在暗弧的一侧。
+- M16488 · 法阵 · 云川or杰杰 · [《决战平安京》特效设计](https://www.magesbox.com/works/detail/id/16488)　悬空符号与其下椭圆同轴，斜线把两层空间相连。
+- M16131 · 火浪 · jadesea · [近期的小练习](https://www.magesbox.com/works/detail/id/16131)　暖亮横向大面留少量深色碎块，尺度靠前景遮挡建立。
+- M13940 · 水流 · 小白_陈华 · [《游戏技能设计稿》课程彩蛋及思路](https://www.magesbox.com/works/detail/id/13940)　低视角蓝色卷弧近端加宽，白线与灰稿可比路径。
+- M13696 · 波浪 · 小白_陈华 · [《游戏技能设计稿》案例高清无码大图](https://www.magesbox.com/works/detail/id/13696)　长坡背后挤出短卷边，下方用尖形切碎接触面。
+- M8551 · 水泡 · jadesea · [下大雨](https://www.magesbox.com/works/detail/id/8551)　白高光只占上侧，底部浅弧隔出透光薄层。
+- M7873 · 旋水 · xy123123 · [游戏特效](https://www.magesbox.com/works/detail/id/7873)　水的暗孔保留整圈旋向，旁边火形用尖角收尾。
+- M7751 · 混合 · 小白_陈华 · [特效元素练习](https://www.magesbox.com/works/detail/id/7751)　同底色并列尖火、软烟、贴地波，适合做去色情境对读。
+- M7491 · 烟线 · 小鱼儿 · [特效元素速写课程第一班第五章优秀作业](https://www.magesbox.com/works/detail/id/7491)　窄烟根接到偏斜大团，对照上方尖长火舌。
+- M7489 · 分层 · fatecet · [特效元素速写课程第一班第八章优秀作业](https://www.magesbox.com/works/detail/id/7489)　硬直放射和弧状切口分列，下面用分色对照内形。
+- M7434 · 速度 · 徐发财 · [【永远的7日之都特效设计图】-角色特效篇](https://www.magesbox.com/works/detail/id/7434)　背后大斜叉与前景深碎片拉开纵深。
+- M6172 · 涌浪 · 小白_陈华 · [特效元素速写课程    实例大图](https://www.magesbox.com/works/detail/id/6172)　近侧压低，后端大波峰高过前方细碎浪花。
+- M6011 · 水火 · 小小罗 · [尝试另一种风格。](https://www.magesbox.com/works/detail/id/6011)　高处暖色小团与低位冷色大体块靠空隙隔开。
+- M5028 · 护盾 · 酒木 · [结轮](https://www.magesbox.com/works/detail/id/5028)　球壳亮边在下沿最强，角色上方另有一条回绕长弧。
+- M4670 · 打击 · 小白_陈华 · [打斗设计](https://www.magesbox.com/works/detail/id/4670)　墨黑尖缝向白球集中，外圈长线朝一处收束。
+- M4598 · 漫画 · LeonLee · [一些AFK的IP合作英雄特效](https://www.magesbox.com/works/detail/id/4598)　斜向红带穿过黑白切口，视线落到唯一可读的眼部。
+- M31966 · 水花 · 智游VFX · [水花儿](https://www.magesbox.com/works/detail/id/31966)　低位水环托起不等高水指，最外侧飞珠已经分离。
+- M31944 · 爆点 · XYI · [加入光荣的进化吧](https://www.magesbox.com/works/detail/id/31944)　球冠由不等大亮块拼成，外围长刺延续抬升方向。
+- M31929 · 冲刺 · Linin · [特效设计-风格概念尝试~](https://www.magesbox.com/works/detail/id/31929)　青色头部与大块紫黑长楔反差清楚，负形也指向同一轴。
+- M31366 · 命中 · 咖啡加浓茶 · [从天而降的爆炸](https://www.magesbox.com/works/detail/id/31366)　竖光穿过横向金色折角，白亮只集中在交点。
+- M31317 · 火旋 · 卡密拉伯爵 · [终于学会画各种各样的火焰了](https://www.magesbox.com/works/detail/id/31317)　橙色主带上宽下窄，地面弧和外围小尖同向。
+- M31183 · 火球 · 卡密拉伯爵 · [新的火焰烟雾练习](https://www.magesbox.com/works/detail/id/31183)　大圆头内有偏心亮面，暗色前缘与细尾分工。
+- M30949 · 水冠 · 智游VFX · [原创水花特效，废了老鼻子劲儿了](https://www.magesbox.com/works/detail/id/30949)　最高水柱偏离中央，横向水环将高低水指拴回同一平面。
+- M30899 · 速度 · yuumi · [科幻风](https://www.magesbox.com/works/detail/id/30899)　透视缩短的长方通道从近端展开，尾部拆成不同长度细带。
+- M30651 · 旋火 · 北南 · [火旋风](https://www.magesbox.com/works/detail/id/30651)　横向宽旋盖压着一条窄亮腰，亮粒只沿一侧散开。
+- M30587 · 风柱 · musu · [龙卷风，战场遗迹](https://www.magesbox.com/works/detail/id/30587)　最亮的中段几乎不透明，下方一圈灰弧交代接地。
+- M30146 · 尖爆 · Linin · [风格探索](https://www.magesbox.com/works/detail/id/30146)　绿色扁块被高挑红斜线分开，黑色粗切口保住方向。
+- M29983 · 弧光 · sakana · [刀光](https://www.magesbox.com/works/detail/id/29983)　同色的圆回转和锐转折并排，外缘比内缘清楚。
+- M29953 · 火焰 · Tian添 · [【特效设计稿】优化一下之前的火焰鸡](https://www.magesbox.com/works/detail/id/29953)　同一暖色在地面环、直线和抛弧中保持细碎尾端。
+- M29725 · 爆点 · 阿衰SS · [一套风格化的特效设计稿](https://www.magesbox.com/works/detail/id/29725)　长水平菱形夹一条短竖刺，外侧紫暗面留出火口。
+- M29718 · 预警 · 神秘人12138 · [电玩主题特效设计稿](https://www.magesbox.com/works/detail/id/29718)　长方形地面框内铺路线，边框亮度高于中段。
+- M29699 · 场域 · 神秘人12138 · [中国风特效设计](https://www.magesbox.com/works/detail/id/29699)　低饱和地面圈中央只留一根明亮竖标。
+- M29557 · 烟层 · TooJooJ · [霓虹斩击](https://www.magesbox.com/works/detail/id/29557)　米白远层和粉红近层用两套剪影错开，人物立在层间。
+- M29351 · 重烟 · xy123123 · [爆炸练习](https://www.magesbox.com/works/detail/id/29351)　大暗团压住橙色底光，浅色地面楔指出横向去势。
+- M29065 · 蓄力 · 鸭end · [为博人画了个螺旋丸](https://www.magesbox.com/works/detail/id/29065)　大亮球下留窄接触带，少量黑碎片越过亮面。
+- M29033 · 刀光·借风弧 · 胡大果 · [刀光设计参考01](https://www.magesbox.com/works/detail/id/29033)　暗绿宽弧包住人物，一根亮月牙挑出弧顶。
+- M28821 · 光轨 · 之免 · [玫瑰&冰](https://www.magesbox.com/works/detail/id/28821)　洋红长轨多次交叉，交叠处亮成白色短段。
+- M28809 · 火型 · 从零开始的三叶桑 · [之前的小想法3——国风凤凰特效](https://www.magesbox.com/works/detail/id/28809)　窄竖火和水平火团并置，圆头与烟尾分开。
+- M28776 · 水墨 · 从零开始的三叶桑 · [之前的小想法2——水墨](https://www.magesbox.com/works/detail/id/28776)　弯折黑带保留断续干边，封闭圈只占一部分。
+- M28716 · 冰雪弧 · 从零开始的三叶桑 · [冰雪属性剑气斩特效过程](https://www.magesbox.com/works/detail/id/28716)　同组白色纹理依附竖直、旋转和横向三条不同骨架。
+- M28702 · 爆点 · 冰月VFX · [普罗米亚电磁爆炸](https://www.magesbox.com/works/detail/id/28702)　圆芯被方折电线围住，底部暗片稳住高亮焦点。
+- M28701 · 光束 · 冰月VFX · [激光案例](https://www.magesbox.com/works/detail/id/28701)　蓝色通道一端收窄，一端对地面展开为三角反光。
+- M28672 · 雷电 · 从零开始的三叶桑 · [闪电聚集发射练习](https://www.magesbox.com/works/detail/id/28672)　红白长折线横穿黑色竖缝，侧枝短而断续。
+- M28347 · 法阵 · 洗头没有沫 · [刀光 爆点 法阵手绘](https://www.magesbox.com/works/detail/id/28347)　同为圆形，能靠中心空实、辐条和环带密度分开。
+- M28345 · 火团 · Tany · [一个平平无奇的写实爆炸练习](https://www.magesbox.com/works/detail/id/28345)　大片暖雾包着更小的白热不规则核心。
+- M28334 · 霜痕·借风向 · 鸭end · [霜呼以及和他人共同创作的水墨风风格作品](https://www.magesbox.com/works/detail/id/28334)　多条平行长弧被短块切断，近端收进同一个卷钩。
+- M28327 · 能量球 · 鸭end · [爆改自己黑历史](https://www.magesbox.com/works/detail/id/28327)　球面前后各有一段细斜弧，右侧短块打散整圆。
+- M27839 · 火星 · Tian添 · [《宝可梦火焰鸡》特效设计稿](https://www.magesbox.com/works/detail/id/27839)　细长射出和扇面爆开共用尖亮头、暗尾的层次。
+- M27833 · 护罩 · 困sir · [虚空护盾，虚空龙卷风](https://www.magesbox.com/works/detail/id/27833)　多边形格沿球体转折，少量亮线越过轮廓。
+- M27591 · 冲击波 · 文书 · [爆炸特效设计练习](https://www.magesbox.com/works/detail/id/27591)　橙色半圆后罩与黑红锯齿前沿反向叠压。
+- M27424 · 水球·借亮斑 · 文书 · [水球](https://www.magesbox.com/works/detail/id/27424)　中心白斑偏心，细轨向框外延伸。
+- M27423 · 切线 · 文书 · [蝶刃刀光练习](https://www.magesbox.com/works/detail/id/27423)　单条粉白长斜线旁只有少量蝶翼碎形。
+- M27398 · 爆点 · 文书 · [风格化爆炸特效练习](https://www.magesbox.com/works/detail/id/27398)　主尖上挑，青粉三角交错，最低点压成短横线。
+- M27397 · 水花 · 文书 · [水-特效练习](https://www.magesbox.com/works/detail/id/27397)　V形轮廓中间留空，一段深蓝凹面夹在两条浪边之间。
+- M27337 · 火轨 · ZONE1 · [爆炸设计](https://www.magesbox.com/works/detail/id/27337)　角色旁并列弧形行进和低宽落地的两种尺度。
+- M27335 · 闪光 · ZONE1 · [“电击小子”系列002](https://www.magesbox.com/works/detail/id/27335)　四尖白核与外围断折紫线之间留暗缝。
+- M27334 · 电球 · ZONE1 · [“电击小子”系列001](https://www.magesbox.com/works/detail/id/27334)　青色细曲线绕球出走，出入点没有平均分布。
+- M26717 · 浪头 · wd5846 · [画个水](https://www.magesbox.com/works/detail/id/26717)　浅色浪裙与深色开口反向，牙状小形只集中在波峰。
+- M26711 · 弧光 · 绝版K · [京乐春水技能设计尝试](https://www.magesbox.com/works/detail/id/26711)　亮弧贴着动作方向擦过人物，暗面沿内侧缩短。
+- M26510 · 法阵 · 北冥鱿鱼丝 · [一组MOBA风景泰蓝设计稿练习](https://www.magesbox.com/works/detail/id/26510)　细环铺底，中心长轴的明度远高于刻度。
+- M26499 · 雷击 · 阿明 · [一个国风二次元风格设计稿](https://www.magesbox.com/works/detail/id/26499)　自上而下的白红折面在地表裂开成多支。
+- M26491 · 爆点 · windcoe · [咬咬打火机](https://www.magesbox.com/works/detail/id/26491)　偏蓝锯齿冠前低后高，暖色长刺从后方伸出。
+- M26372 · 硬击 · yuumi · [哥特风](https://www.magesbox.com/works/detail/id/26372)　水平星核两侧留对称暗钩，外面是更细的折线。
+- M26183 · 流环 · pinenut松子 · [《龙凝水华》 水元素概念手绘稿](https://www.magesbox.com/works/detail/id/26183)　两条蓝流从对角进入，中心保留球形空隙。
+- M26079 · 光束 · 卷阿卷 · [特效概念水笔02对城宝具](https://www.magesbox.com/works/detail/id/26079)　亮通道压向地面小蓝团，暖边只沿一侧走。
+- M26041 · 法阵 · 小白_陈华 · [特效跨界-特效和时光](https://www.magesbox.com/works/detail/id/26041)　钟面倾斜，数字外环和放射指针承担不同层级。
+- M25709 · 火旋 · 喜欢399 · [火特效](https://www.magesbox.com/works/detail/id/25709)　亮黄折带被红色缺口分段，下部有实色岩片。
+- M25509 · 冲击 · windcoe · [咬打火机咯](https://www.magesbox.com/works/detail/id/25509)　白球旁的热亮楔朝外散射，最强交界偏离中心。
+- M25470 · 结界 · bbbb · [一个水晶玫瑰特效设计](https://www.magesbox.com/works/detail/id/25470)　金色中心周围留暗圈，外框对称，飞行态改为长尾。
+- M25319 · 星轨 · windcoe · [多普勒蓝宝石](https://www.magesbox.com/works/detail/id/25319)　三枚星头拖着共向的细弯尾，另一端以竖直光刺收束。
+- M24803 · 胶体 · 喜欢399 · [一个很水的测试，没过..](https://www.magesbox.com/works/detail/id/24803)　底宽顶圆，左肩大高光与小点成组。
+- M24718 · 爪痕·借弧片 · musu · [二次元刀光，爪爪特效](https://www.magesbox.com/works/detail/id/24718)　三道弧片平行错位，起点收在地面小区域。
+- M24665 · 火焰 · EricYuen · [01 哪吒-火莲](https://www.magesbox.com/works/detail/id/24665)　长火面内部的红线回卷，横向明度带宽窄变化大。
+- M24639 · 火爆 · 绝版K · [卡通火爆炸效果](https://www.magesbox.com/works/detail/id/24639)　亮芯向四角伸展，四片红焰有明显长短差。
+- M24513 · 治愈 · 七月啊 · [轻美漫风尝试](https://www.magesbox.com/works/detail/id/24513)　青绿弧带内嵌重复图形，低处亮点集中。
+- M24494 · 速度 · musu · [二次元科技刀光](https://www.magesbox.com/works/detail/id/24494)　一边是宽厚直角折带，一边压成细亮交叉。
+- M24456 · 逆光 · 喜欢399 · [火焰喷射特效](https://www.magesbox.com/works/detail/id/24456)　人形一版保留暗剪影，一版与火形共享亮色。
+- M24409 · 水带 · FanXS · [水火木元素手绘](https://www.magesbox.com/works/detail/id/24409)　细丝在中段打结，两端圆滴大小不同。
+- M24108 · 冲击 · 之免 · [火焰设计稿](https://www.magesbox.com/works/detail/id/24108)　中央长柱把两侧短火星压向地面。
+- M24077 · 月弧 · 卡面来打555 · [练习-冰属性](https://www.magesbox.com/works/detail/id/24077)　相同冷色同时画成长弧、落点和短残线。
+- M23369 · 火面 · 喜欢399 · [鬼火](https://www.magesbox.com/works/detail/id/23369)　暗红切口把亮黄大面挖成有表情的火形。
+- M23353 · 魔法球 · 喜欢399 · [爆炸](https://www.magesbox.com/works/detail/id/23353)　中心锯齿白纹由低对比圆壳围住。
+- M23121 · 小火 · 喜欢399 · [火](https://www.magesbox.com/works/detail/id/23121)　极少数折角撑起窄火苗，一块离体余焰强化上行。
+- M23097 · 烟环 · 喜欢399 · [烟雾](https://www.magesbox.com/works/detail/id/23097)　白色连团没有闭合，弧内侧露出深底和小钩。
+- M22817 · 破盾 · musu · [法球爆炸](https://www.magesbox.com/works/detail/id/22817)　圆壳内交叉裂口最亮，碎片沿对角分离。
+- M22524 · 火团 · 喜欢399 · [火练习](https://www.magesbox.com/works/detail/id/22524)　低位厚圆腹上方只有少数单独火尖。
+- M22392 · 水环·借尖折 · 喜欢399 · [水](https://www.magesbox.com/works/detail/id/22392)　蓝色低环内短折密集，一根高尖打破等高。
+- M22334 · 闪击 · Codi · [静态闪电手绘](https://www.magesbox.com/works/detail/id/22334)　贴地短白芯上方有两层向外退开的蓝弧。
+- M22297 · 炎核 · 别跟我提画画 · [尝试下《姜子牙》的风格](https://www.magesbox.com/works/detail/id/22297)　细长红弧从两侧接入，中心橙色团明显更亮。
+- M22251 · 水柱 · 七月啊 · [【个人作品】水](https://www.magesbox.com/works/detail/id/22251)　同一蓝白浪边分别绕竖柱、球和贴地长形。
+- M21925 · 落雷 · musu · [一个闪电砸地技能特效](https://www.magesbox.com/works/detail/id/21925)　亮紫折线从地表焦点分支，远离焦点迅速变细。
+- M21901 · 斩波 · musu · [一个简单的砸地爆炸刀光特效设计](https://www.magesbox.com/works/detail/id/21901)　圆弧后跟着低矮锯齿地痕，二者高度不同。
+- M21862 · 墨气 · 七月啊 · [【个人作品】水墨风](https://www.magesbox.com/works/detail/id/21862)　黑色枯边绕青色球，留有破口和被拉长的细尾。
+- M21861 · 火球 · windcoe · [火鸟特效设计稿](https://www.magesbox.com/works/detail/id/21861)　同组长毛状火团与简化圆头用两种不同尾宽。
+- M21756 · 光线 · KANORK · [2D特效风格](https://www.magesbox.com/works/detail/id/21756)　直线宽束与渐细弧光并列，起点都是尖裂形。
+- M21389 · 光丝·借薄边 · Codi · [2024D2_光丝摇曳_手绘](https://www.magesbox.com/works/detail/id/21389)　褐色半透暗面中只一侧有细亮卷边。
+- M20684 · 水刃 · KANORK · [水波三连击（日常练习）](https://www.magesbox.com/works/detail/id/20684)　两个相反方向的蓝片在最低点交会。
+- M19482 · 星芒 · 丹歌星河 · [刀光练习](https://www.magesbox.com/works/detail/id/19482)　白色长星只在转向处出现，紫色弧尾逐渐融入底色。
+- M19345 · 闪电 · 雄大大大 · [电鞭](https://www.magesbox.com/works/detail/id/19345)　多条粉色折丝从不同位置接回人物附近。
+- M19195 · 龙卷 · 大老虎 · [风](https://www.magesbox.com/works/detail/id/19195)　灰青风柱顶部开口大，底部短亮片固定摩擦点。
+- M18848 · 水环 · 冰冰汪 · [水](https://www.magesbox.com/works/detail/id/18848)　近圆水壁中间全空，底部向左铺出薄片。
+- M18677 · 泡罩 · 京沅 · [水灵决](https://www.magesbox.com/works/detail/id/18677)　同一组从局部高光到整体包裹都留透明大面。
+- M18396 · 命中 · 鬼迷日眼 · [火影忍者三船技能重制版](https://www.magesbox.com/works/detail/id/18396)　地面亮芯一侧有长蓝刺，另一侧只有短飞点。
+- M17062 · 光线 · ZateL · [日常练习 x 复刻次元斩 This Is Powe](https://www.magesbox.com/works/detail/id/17062)　粗彩带和细白线交叉，最亮交点集中在下方。
+- M16820 · 护罩 · ZateL · [日常练习 x 水水盾](https://www.magesbox.com/works/detail/id/16820)　半球压在地平线上，表面高光沿横向展开。
+- M16513 · 轨迹 · 云川or杰杰 · [泷夜叉姬鱼形状刀光](https://www.magesbox.com/works/detail/id/16513)　暖色弧头粗亮，内尾留下深色窄缝。
+- M16490 · 圆弧 · Kyoka · [风格化刀光练习](https://www.magesbox.com/works/detail/id/16490)　一条几乎闭合的细带在转角处突然提亮。
+- M15828 · 风柱 · 魔术师 · [另一个色调的风](https://www.magesbox.com/works/detail/id/15828)　浅亮内柱外有倾斜宽紫带，下段被暗块挡住。
+- M15776 · 沙风 · 魔术师 · [龙卷风技能](https://www.magesbox.com/works/detail/id/15776)　黄褐薄雾中只有卷顶清楚，底部岩块最暗。
+- M15577 · 法阵 · yogir · [法阵练习](https://www.magesbox.com/works/detail/id/15577)　同样细线比较圆形与方形边框、中心星和等分刻度。
+- M15429 · 地标 · 阿飞童鞋i · [原神雷神技能](https://www.magesbox.com/works/detail/id/15429)　星状内孔与左右眼形外框构成水平落点。
+- M14661 · 冰晶 · Johnson · [咸鱼煤 2D _04 自设 角色_冰城亡将](https://www.magesbox.com/works/detail/id/14661)　高低冰刺围住角色，外沿是不规则短晶。
+- M13535 · 土爆 · 明酱 · [临摹_水墨](https://www.magesbox.com/works/detail/id/13535)　褐色大块压在浅色放射面前，中心留人影。
+- M13517 · 护盾 · 是麦兜 · [雷盾](https://www.magesbox.com/works/detail/id/13517)　球壳网格顺透视压扁，顶点局部亮出垂直接触。
+- M13468 · 水花 · peter · [【手绘特效生存手册】——水篇3](https://www.magesbox.com/works/detail/id/13468)　扁水片绕空孔断裂，圆头飞珠从两侧散开。
+- M12369 · 撞击细痕·借断边 · csc · [球砸石头](https://www.magesbox.com/works/detail/id/12369)　两缕灰白细形在深灰格背景上分别弯折。
+- M12192 · 水花 · peter · [【手绘特效生存手册】——水篇2](https://www.magesbox.com/works/detail/id/12192)　溅起线稿内有离体圆点，底下水圈独立。
+- M12008 · 雷电 · Magneto万磁王 · [个人练习-大闪电](https://www.magesbox.com/works/detail/id/12008)　断开的白紫折角朝同一斜轴排列，块宽变化大。
+- M11974 · 鬼火 · Magneto万磁王 · [个人练习-循环火焰手绘练习](https://www.magesbox.com/works/detail/id/11974)　三瓣回钩围着偏心芯，色相变化仍认出同一形。
+- M11736 · 地爆 · 超人小光 · [小光游戏特效2021](https://www.magesbox.com/works/detail/id/11736)　绿色锥簇围住扁椭圆，前沿缺口让地面露出。
+- M11727 · 水花 · peter · [【手绘特效生存手册】——水篇1](https://www.magesbox.com/works/detail/id/11727)　细线浪头沿右后方卷起，低处碎点靠近水面。
+- M11698 · 爆烟 · Magneto万磁王 · [个人练习-大爆炸](https://www.magesbox.com/works/detail/id/11698)　橙黄缝隙隔出大小不同的红色团块。
+- M11662 · 水束·借分支 · EricYuen · [水元素造型练习](https://www.magesbox.com/works/detail/id/11662)　横向细束在接收侧放大为分支状大片。
+- M11608 · 闪电 · Magneto万磁王 · [个人练习-闪电](https://www.magesbox.com/works/detail/id/11608)　弯弧和锐折交替，亮白主干有两次明显变宽。
+- M11428 · 爆炸烟·借土柱剪影 · 随影zh · [爆炸烟雾](https://www.magesbox.com/works/detail/id/11428)　深色下部向上撕成偏斜尖束，侧翼颗粒较小。
+- M11425 · 小火 · Magneto万磁王 · [个人练习-循环火焰](https://www.magesbox.com/works/detail/id/11425)　换色保留同一个断续上升的圆根轮廓。
+- M11420 · 风浪 · tuzi · [临摹水元素](https://www.magesbox.com/works/detail/id/11420)　同色薄片斜向层叠，只有迎光一面近白。
+- M11409 · 轻烟 · Magneto万磁王 · [个人练习-小烟雾](https://www.magesbox.com/works/detail/id/11409)　贴地细尾连着小团，线稿与填色可直接对照。
+- M11352 · 龙卷·借螺旋 · 纯属娱乐 · [一个小龙卷风](https://www.magesbox.com/works/detail/id/11352)　上宽下紧的亮色螺线之间留出暗红横缝。
+- M11326 · 实烟 · Magneto万磁王 · [个人练习-烟雾](https://www.magesbox.com/works/detail/id/11326)　底边细长，卷起处成厚团，团块内部保留暗缺口。
+- M11298 · 火舌 · Magneto万磁王 · [个人练习-还是火2](https://www.magesbox.com/works/detail/id/11298)　焰体暗孔偏下，上方另有弯尖。
+- M11292 · 弧光 · 是麦兜 · [刀光](https://www.magesbox.com/works/detail/id/11292)　一端宽而锐，另一端拉成极细弧尾。
+- M11282 · 火焰 · Magneto万磁王 · [个人练习-还是火](https://www.magesbox.com/works/detail/id/11282)　上端回钩，中段明显收窄，根部保留亮心。
+- M11211 · 闪点 · Magneto万磁王 · [个人练习-小爆炸烟雾](https://www.magesbox.com/works/detail/id/11211)　圆芯旁只露出几枚短尖，缩小仍能保住质心。
+- M11184 · 飞珠 · Magneto万磁王 · [个人练习-水](https://www.magesbox.com/works/detail/id/11184)　几颗圆点连成斜向长短两组。
+- M11150 · 速度 · 是麦兜 · [火](https://www.magesbox.com/works/detail/id/11150)　长细线束向低位尖端收束，另有黑红短楔对照。
+- M11099 · 火苗 · Magneto万磁王 · [个人练习-还是小火焰](https://www.magesbox.com/works/detail/id/11099)　横卷、立起、铺地三种姿态按行并列，可排除颜色影响。
+- M11070 · 火团 · Magneto万磁王 · [个人练习-多色小火焰](https://www.magesbox.com/works/detail/id/11070)　整团重心低，顶上断出一枚更小的亮片。
+- M11032 · 火刃 · Magneto万磁王 · [个人练习-手绘击打爆发](https://www.magesbox.com/works/detail/id/11032)　外焰向一边立起，内部大面积留黑。
+- M10972 · 水爆 · tuzi · [真正的水花](https://www.magesbox.com/works/detail/id/10972)　细桥连接弧片与碎珠，里侧大量透底。
+- M10943 · 焰滴 · Magneto万磁王 · [个人练习-喷火](https://www.magesbox.com/works/detail/id/10943)　火尖向内弯，下端坠成独立圆头。
+- M10928 · 爆烟 · Magneto万磁王 · [个人练习-爆炸烟雾](https://www.magesbox.com/works/detail/id/10928)　线稿中外圈大瓣与内侧小瓣沿不同半径错开。
+- M10926 · 墨环 · 我叫小皮 · [修刀光啊修刀光~](https://www.magesbox.com/works/detail/id/10926)　三条不封口的干笔圆弧，飞白只在一侧聚集。
+- M10896 · 水泡·借黏连 · Magneto万磁王 · [个人练习-元素水泡](https://www.magesbox.com/works/detail/id/10896)　圆头小团中的暗孔呈下垂形，轮廓几乎没有尖端。
+- M10841 · 水冠 · Magneto万磁王 · [手绘练习-小流水](https://www.magesbox.com/works/detail/id/10841)　低位蓝片上挖了暗口，最高一束远离对称中心。
+- M10792 · 火纹 · Magneto万磁王 · [个人练习-手绘火焰](https://www.magesbox.com/works/detail/id/10792)　反复斜向的橙色梭形由黑色长切口分开。
+- M10772 · 火球 · Magneto万磁王 · [个人练习-手绘火焰](https://www.magesbox.com/works/detail/id/10772)　水平窄尾连着分成数瓣的亮头。
+- M10771 · 火苗 · Magneto万磁王 · [手绘火焰练习](https://www.magesbox.com/works/detail/id/10771)　圆底配弧形高颈，最上端翻回一小钩。
+- M9741 · 飞火 · 花轮 · [手绘练习-火](https://www.magesbox.com/works/detail/id/9741)　小亮头与下方暗橙投光分离，能读悬空。
+- M9006 · 海浪·借暗根 · 随影zh · [海浪](https://www.magesbox.com/works/detail/id/9006)　黑白翻滚由细碎明边和一整片暗根构成。
+- M8924 · 斩弧 · 海淀吴彦祖 · [鬼子的超级居合斩](https://www.magesbox.com/works/detail/id/8924)　低处洋红弧沿地面穿过，角色剪影没有被盖住。
+- M8899 · 土浪 · 随影zh · [地爆](https://www.magesbox.com/works/detail/id/8899)　斜面上亮下暗，少量大块剪影切开亮峰。
+- M8791 · 碎石 · 随影zh · [冲天爆](https://www.magesbox.com/works/detail/id/8791)　近端大片、远端小屑分散在透视长线上。
+- M8790 · 树根 · 随影zh · [单体光影-2](https://www.magesbox.com/works/detail/id/8790)　多根有粗细的硬枝扭转相贴，分叉处留下窄暗缝。
+- M8785 · 生长 · 随影zh · [单体光影](https://www.magesbox.com/works/detail/id/8785)　圆根上托两组不等高分枝，地表留碎边。
+- M8421 · 爆烟 · 京沅 · [写实爆炸绘画步骤](https://www.magesbox.com/works/detail/id/8421)　六格并列黑剪影、体积和红黄热斑，可比较发光前后团块是否仍清楚。
+- M8322 · 水形·借团瓣 · 白轻尘 · [水就一个字~](https://www.magesbox.com/works/detail/id/8322)　只有外轮廓的白线也能读出一大一小的云瓣。
+- M7478 · 浪花 · 远山 · [水](https://www.magesbox.com/works/detail/id/7478)　一版横向翻卷，另一版用细长立柱向外分水。
+- M7075 · 水浪 · 阿强 · [水元素形态练习_02](https://www.magesbox.com/works/detail/id/7075)　一侧短促竖溅，另一侧低宽长浪，共用浅色泡边。
+- M6711 · 卷浪 · peter · [手绘水龙2](https://www.magesbox.com/works/detail/id/6711)　蓝色卷筒内孔保持深色，亮点随弧减小。
+- M6387 · 烟流 · 随影zh · [特效设计稿-烟雾](https://www.magesbox.com/works/detail/id/6387)　贴地长尾接到障碍物前堆起的大团，线稿和彩稿同列。
+- M5932 · 水花 · 阿强 · [水元素形态练习](https://www.magesbox.com/works/detail/id/5932)　三种水片分别向侧方、上方和两边展开。
+- M5812 · 火焰 · 白天不懂夜的黑 · [卡通火焰](https://www.magesbox.com/works/detail/id/5812)　圆白核心外沿有短碎尖，多色并置可查灰度。
+- M5744 · 冰块 · jadesea · [简简单单冰连击](https://www.magesbox.com/works/detail/id/5744)　大斜面由数个切角叠起，最亮的是同一朝向的棱。
+- M5496 · 斩光 · 嗅觉 · [阶段三，简化刀光与小技能](https://www.magesbox.com/works/detail/id/5496)　紫白弯带环过动作主体，地面仍保留暗底。
+- M5226 · 花光 · 黑与白的相惜 · [刀光](https://www.magesbox.com/works/detail/id/5226)　高亮花瓣居于轨迹末端，散点倒推一条弯线。
+- M5005 · 火环 · 酒木 · [红红火火](https://www.magesbox.com/works/detail/id/5005)　橙色地环包围半球，中心亮核被暗块切开。
+- M4992 · 火墙 · 酒木 · [火龙](https://www.magesbox.com/works/detail/id/4992)　下缘连续供火，上沿分成高低不同的尖舌。
+- M4556 · 火弧 · 丨碧丨 · [特效演出分镜／腾蹴小将／蓄能焰袭／火](https://www.magesbox.com/works/detail/id/4556)　粗亮弧向内折回，红色细边只描一侧。
+- M3837 · 速度 · lijunlin · [冲击波](https://www.magesbox.com/works/detail/id/3837)　水平亮带头部聚白，边缘电线与中心直线不平行。
+- M3278 · 火圈 · 小灌猹 · [spine特效 喷火龙Y](https://www.magesbox.com/works/detail/id/3278)　环内侧暗红缺口反复打断外焰，中心空间未填白。
+- M3259 · 岩刺 · 黑猫匠 · [初尝试水晶石头造型（我晓得形不对麻烦评论多讲）](https://www.magesbox.com/works/detail/id/3259)　深色硬块之间透出冷亮竖片，前后层差明显。
+- M3116 · 法阵 · masterdog · [光与暗的法师](https://www.magesbox.com/works/detail/id/3116)　紫色椭圆完整落在脚下，亮粒只在人物附近上升。
+- M3023 · 火爆 · ftt · [爆炸（手绘图）](https://www.magesbox.com/works/detail/id/3023)　大暗团内多处小亮心，短碎屑疏密不同。
+- M2947 · 水冠 · 十二钱张天师 · [水花](https://www.magesbox.com/works/detail/id/2947)　小尺寸下只有几条向外扳开的水指和一条底边。
+- M2866 · 爆烟 · 黑猫匠 · [无水印的死神](https://www.magesbox.com/works/detail/id/2866)　一侧是厚橙卷团，一侧是竖直白热核，地面留暗。
+- M2668 · 光束 · 超人小光 · [约战项目-联动超电磁炮姐](https://www.magesbox.com/works/detail/id/2668)　窄暖束穿过一圈竖直圆环，外侧蓝折支路与束芯分离。
+- M2666 · 冰爆 · 超人小光 · [约战项目-两个冰系角色](https://www.magesbox.com/works/detail/id/2666)　长晶片向两侧平伸，细短尖顺着大轴排列。
+- M2644 · 空间 · 小灌猹 · [雷吉斯奇鲁](https://www.magesbox.com/works/detail/id/2644)　红色网格向中心缩小，黑色间隙也参与透视。
+- M2609 · 漫画 · 黑猫匠 · [雷电尝试](https://www.magesbox.com/works/detail/id/2609)　黑白密线被单条暖色纵形切开。
+- M2587 · 崩裂 · 小灌猹 · [雷吉艾斯](https://www.magesbox.com/works/detail/id/2587)　碎片上小下大，地面灰带衬出青色硬边。
+- M2444 · 眼闪 · 丨碧丨 · [特效演出分镜／宇宙小子青金石／塑星](https://www.magesbox.com/works/detail/id/2444)　黑白大块只留瞳孔附近的细青色横线。
+- M2334 · 粒子 · DdD · [练习火](https://www.magesbox.com/works/detail/id/2334)　上行圆点按大小、间距变疏，底端连成亮团。
+- M2163 · 水环 · 是歪歪啊 · [水](https://www.magesbox.com/works/detail/id/2163)　地面数道薄椭圆与中间短水柱分层。
+- M1980 · 岩刺 · 1413 · [石头](https://www.magesbox.com/works/detail/id/1980)　一根长斜石压住后方烟团，近端碎块切开地面。
+- M1570 · 落雷 · peter · [闪电动画手绘练习苹果动画DYY版](https://www.magesbox.com/works/detail/id/1570)　单条暖色短折悬在角色上方，突出竖向距离。
+- M1545 · 旋风 · peter · [龙卷风手绘特效练习](https://www.magesbox.com/works/detail/id/1545)　亮环自下而上变宽，中心空洞偏在顶部。
+- M1542 · 火焰 · 小新 · [小新喷火](https://www.magesbox.com/works/detail/id/1542)　白芯在底部鼓起，暗部开口沿长钩延伸。
+- M1539 · 水轨·借点尾 · peter · [水手绘练习](https://www.magesbox.com/works/detail/id/1539)　蓝色圆头与细碎点尾围出未闭合的圆。
+- M1533 · 鬼火 · peter · [火焰手绘练习](https://www.magesbox.com/works/detail/id/1533)　上下两条反弧拧出细腰，外侧只有极少离体碎形。
+- M1498 · 水柱 · lxb666 · [水龙卷](https://www.magesbox.com/works/detail/id/1498)　蓝色螺旋抱着细柱，底部泡点和水圈压住接地。
+- M1320 · 闪电 · firedust子夜 · [闪电](https://www.magesbox.com/works/detail/id/1320)　交叉白线从手附近分开，画框边缘只留几道短黑折。
+- M1317 · 受光 · firedust子夜 · [爆炸手绘](https://www.magesbox.com/works/detail/id/1317)　蓝折线遇到暖色圆点，下方只有局部橙红地光。
+- M1284 · 气焰 · 超人小光 · [超人小光的特效作品](https://www.magesbox.com/works/detail/id/1284)　四组不同色的上挑外缘都给人物中间留出暗缝。
+- M31984 · 流星 · 念花 · [能量](https://www.magesbox.com/works/detail/id/31984)　三枚蓝色亮头共向而不同长，最细尾在地面背景上逐渐隐没。
+- M31888 · 护盾 · 咖啡加浓茶 · [护盾](https://www.magesbox.com/works/detail/id/31888)　球罩上沿有亮接点，紫色侧面仍能看见地砖，顶部能量单独上升。
+- M31797 · 漫画爆点 · 北冥鱿鱼丝 · [特效设计稿—只因你而美](https://www.magesbox.com/works/detail/id/31797)　暖黄星与洋红色外折错位，人物大黑形留下明确接触边。
+- M30177 · 水晶 · Rrrrrrrr · [海洋公主-手绘特效设计稿](https://www.magesbox.com/works/detail/id/30177)　上方菱形亮芯与下方浅蓝水面之间留一条暗缝。
+- M30145 · 环光 · 冰月VFX · [龙珠 × 王者二创 特兰克斯超赛形态](https://www.magesbox.com/works/detail/id/30145)　冷蓝弧沿肩部翻出，斜切黑框与亮边形成两级方向。
+- M29819 · 冰柱 · Tian添 · [【特效设计稿】巨沼怪](https://www.magesbox.com/works/detail/id/29819)　地面细痕在末端抬高为一簇蓝色尖形，小团从下方托住。
+- M29734 · 法球 · Tian添 · [《虫之呼吸》特效设计稿](https://www.magesbox.com/works/detail/id/29734)　紫色长轨和圆形终点分区，飞行态和面状落地可并排比较。
+- M29503 · 毒流 · Tian添 · [【蜥蜴王】特效设计稿](https://www.magesbox.com/works/detail/id/29503)　绿色长形内部反复露出黑色窄心，边缘碎点只沿外侧散开。
+- M29368 · 逆光 · 雷公助我 · [特效设计稿手绘练习](https://www.magesbox.com/works/detail/id/29368)　金色圆面托住胸口，红色粗弧与细丝分开绕向人物背后。
+- M29164 · 水柱 · 特效丸 · [特效设计稿](https://www.magesbox.com/works/detail/id/29164)　多条水尖向外翻成弯钩，低位水面环给每条曲线同一个根。
+- M29163 · 星涡 · 特效丸 · [特效设计稿](https://www.magesbox.com/works/detail/id/29163)　蓝色旋心外叠三片金色长弧，短星点延续右上方去势。
+- M29162 · 蝶涡 · 特效丸 · [特效设计稿](https://www.magesbox.com/works/detail/id/29162)　中心蝶形亮点与外围断弧由一圈暗带分开，散蝶顺外圈走。
+- M27395 · 鬼火 · 文书 · [叶元素法术练习](https://www.magesbox.com/works/detail/id/27395)　浅绿色宽带的背面被挖出回钩，前方另有一枚细长离焰。
+- M26931 · 传送门 · 双双双mu · [特效设计稿](https://www.magesbox.com/works/detail/id/26931)　蓝白亮唇围深色内洞，外圈碎石与黑洞的椭圆共用透视。
+- M26841 · 命中 · 不要小白兔 · [第一次画特效设计稿，这样能入行吗](https://www.magesbox.com/works/detail/id/26841)　细窄行进段在另一人物身前骤然放大为蓝黄长短刺。
+- M26811 · 水火 · Tian添 · [《白蛇》特效设计稿](https://www.magesbox.com/works/detail/id/26811)　冷色曲面中插入少量暖斑，地面圈和长形飞行态共用一组亮边。
+- M26563 · 方形法阵 · mm逗 · [科技护盾设计稿](https://www.magesbox.com/works/detail/id/26563)　菱形格网、中央小球和边框层次分开，中心可在满与空之间比较。
+- M26476 · 硬击 · 北冥鱿鱼丝 · [近期特效设计稿整理](https://www.magesbox.com/works/detail/id/26476)　长红黑楔止在近白小星，最长亮线与进入方向连续。
+- M26347 · 黏液 · Tian添 · [巧乐兹——特效设计稿](https://www.magesbox.com/works/detail/id/26347)　褐色弧带内是厚圆腹，落地后大瓣分离成不等大的点。
+- M26197 · 涟漪 · 太师青 · [记录第一张特效设计稿](https://www.magesbox.com/works/detail/id/26197)　数个青色地面小圈沿斜轴排开，前方一圈明显更大，内部留反光。
+- M26053 · 符文 · Tian添 · [优化敖闰特效设计稿](https://www.magesbox.com/works/detail/id/26053)　小紫环先按不同尺度成组，复合图形仍可辨单枚圆环与中心符号。
+- M25934 · 地面法阵 · Aliz · [发条魔灵奥莉安娜春节皮肤特效设计稿](https://www.magesbox.com/works/detail/id/25934)　俯视时紫色弧轨与圆形落区并列，边缘碎点比中心光花更疏。
+- M25919 · 心形印记 · 煮饺学徒 · [情人节艾克的特效设计稿](https://www.magesbox.com/works/detail/id/25919)　心形负形嵌在两圈菱形之间，最外层的软边没有压实轮廓。
+- M23432 · 弧光 · Dohio · [特效设计稿练习](https://www.magesbox.com/works/detail/id/23432)　青紫厚弧外缘连贯，内侧切成几段短尖，角色灰稿保留尺度。
+- M23276 · 旋斩 · 海鲤鱼之贼 · [特效设计稿](https://www.magesbox.com/works/detail/id/23276)　人物落在绿色弧形空腔内，旁边小星对比出击中和绕身的尺度差。
+- M22593 · 弹道 · 吱吱还要努力变强 · [手绘特效设计稿](https://www.magesbox.com/works/detail/id/22593)　圆形入口、细长拖迹、尖瓣爆点同页对照，头尾宽度差清楚。
+- M21612 · 跳弹 · 一只花栗鼠 · [星空舞者技能特效设计稿合集](https://www.magesbox.com/works/detail/id/21612)　紫色细弧越过两个角色之间的暗地，右边示例在折点提成黄星。
+- M21611 · 护盾 · 一只花栗鼠 · [星空舞者技能特效设计稿3](https://www.magesbox.com/works/detail/id/21611)　同一角色一侧罩面闭合，另一侧外沿出现断开的放射短刺。
+- M21610 · 落光 · 一只花栗鼠 · [星空舞者技能特效设计稿2](https://www.magesbox.com/works/detail/id/21610)　斜入的数枚紫色小亮头终止于地面亮团，椭圆范围保留一条暗分界。
+- M21605 · 弧光 · 一只花栗鼠 · [舞娘技能特效设计稿合集](https://www.magesbox.com/works/detail/id/21605)　金色短弧悬在人物上方，弧底更亮，外围有少量独立点。
+- M20872 · 涡门 · 喜欢399 · [特效设计稿](https://www.magesbox.com/works/detail/id/20872)　独立圆孔和地面翻出的深色瓣共用青色唇边，内部留黑。
+- M20530 · 击地 · 刷刷Sath · [特效设计稿练习](https://www.magesbox.com/works/detail/id/20530)　空中红白小星与贴地宽弧上下并置，后者只向两侧挑起。
+- M12954 · 贴地流焰 · yx · [休息日临摹小白老师的一些特效元素](https://www.magesbox.com/works/detail/id/12954)　低位长形上沿向后翻卷，青色切面在末端突然收窄。
+- M12367 · 烟水火对比 · 由浩君 · [手绘小特效——静态元素临摹练习](https://www.magesbox.com/works/detail/id/12367)　白烟用圆瓣内卷，蓝色水形连成细颈，右边火苗以尖钩收束。
+- M8172 · 龙卷风 · 超人小光 · [龙卷轰](https://www.magesbox.com/works/detail/id/8172)　三套材质共用上宽下窄的骨架，中央灰白版的环距变化最明显。
+- M6653 · 鱼形轨迹 · 老陆 · [子弹特效设计稿](https://www.magesbox.com/works/detail/id/6653)　同一鱼形由硬折几何转为柔软双尾，可对照识别形和拖尾的分工。
+
+## 动画预览帧
+
+- S209911 · 飞火 · takashi_hashimoto · [kimi_no_na_wa](https://www.sakugabooru.com/post/show/209911)　偏白大头切入深蓝背景，细小暖尾在上下错开。
+- S209912 · 微光 · takashi_hashimoto · [kimi_no_na_wa](https://www.sakugabooru.com/post/show/209912)　人物附近分布大小不同的黄绿色亮点，脸部周围更疏。
+- S175062 · 速度 · takashi_hashimoto · [fate/grand_order, fate/grand_order_camelot_paladin_agateram](https://www.sakugabooru.com/post/show/175062)　线束指向偏右上方的亮形，近边线距更宽。
+- S271984 · 羽焰 · yoshinori_kanada · [genma_taisen](https://www.sakugabooru.com/post/show/271984)　暖红大片内部重复长羽状弧，而最亮的线只走下缘。
+- S265457 · 速度 · yoshinori_kanada · [yu_yu_hakusho_the_movie_poltergeist_report](https://www.sakugabooru.com/post/show/265457)　黄色平面被边缘黑线压向人影，中央空隙最宽。
+- S244358 · 轻烟 · yoshinori_kanada · [laputa:_castle_in_the_sky](https://www.sakugabooru.com/post/show/244358)　暗底紫雾两处分支，交叉处更亮，外边没有连续硬线。
+- S217610 · 光线 · yasushi_muraki · [eureka_seven_-_hi-evolution, eureka_seven_-_hi-evolution_2](https://www.sakugabooru.com/post/show/217610)　几条黄色细线向远处收拢，近端被前景硬形切掉。
+- S5018 · 闪帧 · yasushi_muraki · [eureka_seven_ao](https://www.sakugabooru.com/post/show/5018)　白核几乎铺满画幅，浅黄锯齿只在外围可读。
+- S110742 · 剪影 · yoh_yoshinari · [kill_la_kill](https://www.sakugabooru.com/post/show/110742)　红色连续带穿过黑底，最窄处和团状凸起相邻。
+- S111551 · 火光 · kenichi_kutsuna · [naruto, naruto_shippuuden](https://www.sakugabooru.com/post/show/111551)　近处两列橙色火光虚化，深处地面留一条直通道。
+- S170049 · 水花 · mitsuo_iso · [golden_boy](https://www.sakugabooru.com/post/show/170049)　白色浪尖靠近人物面部，低处水带与游动方向相连。
+- S156188 · 原画 · mitsuo_iso · [voogie's_angel](https://www.sakugabooru.com/post/show/156188)　粗细不同的运动线指向同一空间，硬块散落在地面附近。
+- S166614 · 逆光 · nozomu_abe · [fate/zero](https://www.sakugabooru.com/post/show/166614)　头顶暖黄近白，手臂仍保留大片低值轮廓。
+- S227487 · 光柱 · nozomu_abe · [kimetsu_no_yaiba_katanakaji_no_sato-hen](https://www.sakugabooru.com/post/show/227487)　近白中心向外依次变黄、橙、红，外层竖线长短不齐。
+- S192374 · 烟团 · nozomu_abe · [kimetsu_no_yaiba_yuukaku-hen](https://www.sakugabooru.com/post/show/192374)　暖褐小团沿弯弧串连，靠近红色内形的位置明度更低。
+- S245111 · 微光 · nozomu_abe · [takt_op._destiny](https://www.sakugabooru.com/post/show/245111)　人物头顶两簇小彩光左右分开，正中没有占满。
+- S320552 · 雷电 · nozomu_abe · [fate/stay_night_unlimited_blade_works_(2014)](https://www.sakugabooru.com/post/show/320552)　两侧粗青白折围住人物，中央相对细线保住空间深度。
+- S263683 · 实烟 · bahi_jd · [one_piece](https://www.sakugabooru.com/post/show/263683)　灰团几乎同色，交叠处的尖暗缝才显出体积。
+- S188348 · 天光 · bahi_jd · [one_piece](https://www.sakugabooru.com/post/show/188348)　水平亮带穿过地平线，中央上方只有一条短细竖光。
+- S227507 · 速度 · bahi_jd · [space_dandy](https://www.sakugabooru.com/post/show/227507)　大面积星点中双长线斜穿，近端距离更宽。
+- S196974 · 浪头 · shinya_ohira · [space_dandy](https://www.sakugabooru.com/post/show/196974)　深蓝硬面被浅蓝尖边勾出，人物前后形成大小两层。
+- S193563 · 水面 · shinya_ohira · [redline](https://www.sakugabooru.com/post/show/193563)　近端大块深色把远处断续反光框成窄带。
+- S83658 · 冲刺 · hiroyuki_imaishi · [flcl](https://www.sakugabooru.com/post/show/83658)　密黑放射线围绕偏左低位的动作中心，外围截出长锥。
+- S164551 · 水面 · norio_matsumoto · [naruto, naruto_(2002)](https://www.sakugabooru.com/post/show/164551)　浅色浪尖贴着暗色岩壁，低位水面延续出框。
+- S164558 · 气焰 · norio_matsumoto · [naruto, naruto_(2002)](https://www.sakugabooru.com/post/show/164558)　一团红橙沿身体上方弯出，脚下暗影与亮团分开。
+- S254164 · 灰尘 · vincent_chansard · [one_piece](https://www.sakugabooru.com/post/show/254164)　灰团在脚边堆起，最暗处压在接触面附近。
+- S300167 · 烟团 · naotoshi_shida · [one_piece, one_piece_film:_gold](https://www.sakugabooru.com/post/show/300167)　偏白大团被深色斜杆分成前后，少数浅灰内弧说明体积。
+- S69789 · 烟雾 · naotoshi_shida · [one_piece](https://www.sakugabooru.com/post/show/69789)　左右两堆灰烟把人物让在中央，几条窄白线越过暗面。
+- S18870 · 速度 · toshiyuki_inoue · [miss_hokusai](https://www.sakugabooru.com/post/show/18870)　大片白色横擦越过深底，分叉处露出远处人影。
+- S190424 · 薄雾 · toshiyuki_inoue · [blue_submarine_no_6](https://www.sakugabooru.com/post/show/190424)　低反差浅灰背景衬出近处深色硬轮廓，雾面不抢焦点。
