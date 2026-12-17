@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "kind": "installed-skill-update",
+  "previous_repository_commit": "d0d13f65c2f6086ea7cd17f436d60ea3ed78ae33",
+  "source": "Read back from the updated installation. Technical name and repository icons retained.",
+  "snapshot_hash_method": "SHA-256 of sorted records, each UTF-8 relative filename + NUL + lowercase SHA-256 hex + LF, including installed icons.",
+  "icon_manifest": "docs/icons/aaa-icons-v1-2026-12-17-hand-drawn-vfx.manifest.json",
+  "skills": [
+    {
+      "id": "aaa-game-vfx-design-review-v1-2-0",
+      "previous_id": "aaa-game-vfx-design-review-v1-2-0",
+      "previous_version": "1.3.0",
+      "version": "1.4.0",
+      "source_version": "1.4.0",
+      "display_name": "AAA_游戏特效设计与评审推理_v1.4.0",
+      "snapshot_sha256": "27beacff77065d5787a252903cbcceec384ae4b160d1464f1dfdb320966991fd",
+      "source_file_count": 19,
+      "source_non_icon_file_count": 16,
+      "repository_file_count": 19,
+      "files": [
+        {
+          "path": "skills/aaa-game-vfx-design-review-v1-2-0/SKILL.md",
+          "bytes": 10027,
+          "sha256": "7199345a31a11d8f882cf9a09a62448000264c3d862b669ccefa9560dceb473c"
+        },
+        {
+          "path": "skills/aaa-game-vfx-design-review-v1-2-0/agents/openai.yaml",
+          "bytes": 618,
+          "sha256": "7d716a43e65b45f569033706f3119919a4d7c26350bcac93cc11c770af41123b"
+        },
+        {
+          "path": "skills/aaa-game-vfx-design-review-v1-2-0/references/authoring.md",
+          "bytes": 8064,
+          "sha256": "c9d0404cab9c67072d1f7f638c2ac61cfb688028d4f5f12c59f16e7cdfcd7752"
+        },
+        {
+          "path": "skills/aaa-game-vfx-design-review-v1-2-0/references/delivery.md",
+          "bytes": 6796,
+          "sha256": "7b370783b567300c4b025a863768274b1520ac476b4c8422b313ea9d9ac058ae"
+        },
+        {
+          "path": "skills/aaa-game-vfx-design-review-v1-2-0/references/form-behavior.md",
+          "bytes": 6039,
+          "sha256": "349ec15378ed88cd38098fd1071d8047984b6090df4f430164747ed4e85f82f0"
+        },
+        {
+          "path": "skills/aaa-game-vfx-design-review-v1-2-0/references/measurement.md",
+          "bytes": 7525,
+          "sha256": "a04a3c8cd8112af94c146791a24c724c0ab27f6ea36d8639e2b2fdb1675af6ac"
+        },
+        {
+          "path": "skills/aaa-game-vfx-design-review-v1-2-0/references/motion.md",
+          "bytes": 7535,
+          "sha256": "2a428aa1cb1c0de503312c1f86c0ce2a00ad523147f19c97fce7da6463c07a5c"
+        },
+        {
+          "path": "skills/aaa-game-vfx-design-review-v1-2-0/references/production.md",
+          "bytes": 5441,
+          "sha256": "5d44fa44cc3cb9b87faa77918754324a921b10d6afd6f9e1af362ae53de87cb7"
+        },
+        {
+          "path": "skills/aaa-game-vfx-design-review-v1-2-0/references/reverse.md",
+          "bytes": 4895,
+          "sha256": "351d98e0838eeff65a99c8ac20409f975b728b53b4bd4976c39e84a329e39c2a"
+        },
+        {
+          "path": "skills/aaa-game-vfx-design-review-v1-2-0/references/system.md",
+          "bytes": 6264,
+          "sha256": "5e06a97609f28ac8c3ce9c3930669fe0b050fd8e94c0a762343f172c5b43857b"
+        },
+        {
+          "path": "skills/aaa-game-vfx-design-review-v1-2-0/references/transformation.md",
+          "bytes": 5307,
+          "sha256": "6382110309fc650ef4a75f97d44cb8e1ef46fac78c4503c6f3972cc35cb8add6"
+        },
+        {
+          "path": "skills/aaa-game-vfx-design-review-v1-2-0/scripts/check_revision.py",
+          "bytes": 4734,
+          "sha256": "f772348bc9330940da9b98c6774f63500a24b0cf0a9117fbd4becdb97778843d"
+        },
+        {
+          "path": "skills/aaa-game-vfx-design-review-v1-2-0/scripts/mask_coverage.py",
+          "bytes": 2455,
+          "sha256": "3615f4bd21478840bce6fb96a8e0bd2dbb95f121dead69e98e8ce8b135595060"
+        },
+        {
+          "path": "skills/aaa-game-vfx-design-review-v1-2-0/scripts/overlap.py",
+          "bytes": 2870,
+          "sha256": "c79b4b4d600e59e33ca6cadd2115407aa8a232ff53441480c796da20c70c9f26"
+        },
+        {
+          "path": "skills/aaa-game-vfx-design-review-v1-2-0/scripts/path_motion.py",
+          "bytes": 3234,
+          "sha256": "7898196ae1d81245d4461956998f1f36117d70cb36f32583af4929ef6876340f"
+        },
+        {
+          "path": "skills/aaa-game-vfx-design-review-v1-2-0/scripts/trace_motion.py",
+          "bytes": 4656,
+          "sha256": "c3fea81155bc5da0184d3878928bd4871f565f5d0d6ead5b8bb510c71fd79db8"
+        }
+      ],
+      "source_icons": [
+        {
+          "path": "assets/icon-aaa-v1-128.png",
+          "bytes": 4433,
+          "sha256": "954253215f5c067875b94984935d39775f7519484535a04073edb008f5da57fb"
+        },
+        {
+          "path": "assets/icon-aaa-v1.svg",
+          "bytes": 787,
+          "sha256": "1c0642c517e436ddf2bf6d17be2f95b665374c43ea8833dd0ec4004ddc10b254"
+        },
+        {
+          "path": "assets/icon.svg",
+          "bytes": 786,
+          "sha256": "72343cc4b66256ae7de8474c7cad14e711ad84a94c473732a44f96a56124c42d"
+        }
+      ],
+      "repository_icons": [
+        {
+          "path": "skills/aaa-game-vfx-design-review-v1-2-0/assets/icon-aaa-v1-128.png",
+          "bytes": 4433,
+          "sha256": "954253215f5c067875b94984935d39775f7519484535a04073edb008f5da57fb"
+        },
+        {
+          "path": "skills/aaa-game-vfx-design-review-v1-2-0/assets/icon-legacy-before-aaa-v1.svg",
+          "bytes": 1210,
+          "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+        },
+        {
+          "path": "skills/aaa-game-vfx-design-review-v1-2-0/assets/icon.svg",
+          "bytes": 787,
+          "sha256": "1c0642c517e436ddf2bf6d17be2f95b665374c43ea8833dd0ec4004ddc10b254"
+        }
+      ]
+    }
+  ],
+  "scope": {
+    "updated_skills": 1,
+    "unchanged_skills": 12,
+    "source_files": 19,
+    "source_non_icon_files": 16,
+    "repository_files_in_scope": 19,
+    "unchanged_icon_files": 3
+  }
+}

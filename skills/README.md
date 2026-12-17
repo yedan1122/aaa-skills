@@ -15,7 +15,7 @@
 | 游戏 QA | 1 | [游戏 QA 与发布评审](#游戏-qa) |
 | 故事与编剧 | 1 | [故事与剧本创作推理](#故事与编剧) |
 
-技术标识与各包的 `name` 一致。版本见 [catalog.json](../catalog.json)，最新试用见[元素替代与形态转化](../docs/validation/2026-12-17-vfx-transformation.md)。此前记录见[手绘特效](../docs/validation/2026-12-17-hand-drawn-vfx-1.0.0.md)、[动画指导](../docs/validation/2026-12-17-motion-direction-1.0.0.md)和[上一轮升级](../docs/validation/2026-12-16-aaa-first-principles.md)。
+技术标识与各包的 `name` 一致。版本见 [catalog.json](../catalog.json)，最新试用见[游戏特效 1.4.0 的对照与回归](../docs/validation/2026-12-17-vfx-production-1.4.0.md)。此前记录见[元素替代与形态转化](../docs/validation/2026-12-17-vfx-transformation.md)、[手绘特效](../docs/validation/2026-12-17-hand-drawn-vfx-1.0.0.md)、[动画指导](../docs/validation/2026-12-17-motion-direction-1.0.0.md)和[上一轮升级](../docs/validation/2026-12-16-aaa-first-principles.md)。
 
 ## 工程研发
 
@@ -69,11 +69,15 @@
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_游戏特效设计与评审推理_v1.3.0 | 1.3.0 | `experimental` | [打开 Skill](aaa-game-vfx-design-review-v1-2-0/SKILL.md) |
+| AAA_游戏特效设计与评审推理_v1.4.0 | 1.4.0 | `experimental` | [打开 Skill](aaa-game-vfx-design-review-v1-2-0/SKILL.md) |
 | AAA_游戏手绘特效设计与评审推理_v1.1.0 | 1.1.0 | `experimental` | [打开 Skill](aaa-game-hand-drawn-vfx-design-review-v1-0-0/SKILL.md) |
 | Three.js AAA VFX Builder | 未声明，按安装快照保存 | `experimental` | [打开 Skill](threejs-aaa-vfx-builder/SKILL.md) |
 
-**游戏特效设计与评审推理**　从动态参考推导特效方案，分开验证轨迹、同帧分布与拖尾叠加，保护玩法可读性。技术标识为 `aaa-game-vfx-design-review-v1-2-0`。用[整体与局部的关系](aaa-game-vfx-design-review-v1-2-0/references/transformation.md)区分构成、脱离、供能与显露。含 6 份参考资料和 2 个可选脚本，具体依赖见[量测说明](aaa-game-vfx-design-review-v1-2-0/references/measurement.md)。
+**游戏特效设计与评审推理**　从[整体与局部的关系](aaa-game-vfx-design-review-v1-2-0/references/transformation.md)判断来源和变化，用[形态与行为](aaa-game-vfx-design-review-v1-2-0/references/form-behavior.md)推导主形与运动。技术标识为 `aaa-game-vfx-design-review-v1-2-0`，共有 9 份参考资料和 5 个可选脚本。
+
+- 从定稿推演运动、选择曲面或轨迹、检查 UV 与关键帧之间的速度，见[制作与控制](aaa-game-vfx-design-review-v1-2-0/references/authoring.md)。
+- 需要把已有画面做准、保护已确认内容或交付可编辑工程时，见[制作、保护与复验](aaa-game-vfx-design-review-v1-2-0/references/production.md)。
+- [量测说明](aaa-game-vfx-design-review-v1-2-0/references/measurement.md)覆盖原有的颜色轮廓与时间重叠，以及新增的沿程速度、遮罩覆盖、修改前后与重开值。日常创意和局部文字修改可直接完成。
 
 **游戏手绘特效设计与评审推理**　按画面核对手绘特效原作，分析受力、剪影、材质和逐帧节奏，指导原创设计与改稿。技术标识为 `aaa-game-hand-drawn-vfx-design-review-v1-0-0`。共 14 份参考资料，新增[形态转化与逐帧衔接](aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/transformation.md)，用同一处折线或空隙交代新旧形体的联系。另见[取证方法](aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/atlas.md)和[84 类进度](aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/types.md)。下载完整目录后，在浏览器中打开 `assets/atlas.html` 可并排查看原作分析。
 
@@ -124,7 +128,9 @@
 | `validated` | 已有可核对的实际案例记录；适用边界见报告 |
 | `deprecated` | 保留供追溯，已不作为当前推荐版本 |
 
-2026-12-17 更新三项特效和动画指导。四项沿用原调用标识，其他九项保持原版本。
+2026-12-17 在元素转化更新后，将游戏特效设计与评审推理单独升级到 1.4.0。调用标识和图标保留，其余十二项保持原版本。
+
+- [游戏特效 1.4.0](../docs/imports/2026-12-17-vfx-production-1.4.0.md) / [逐文件清单](../docs/imports/2026-12-17-vfx-production-1.4.0.manifest.json) / [对照与验证](../docs/validation/2026-12-17-vfx-production-1.4.0.md)
 
 - [元素替代与形态转化](../docs/imports/2026-12-17-vfx-transformation.md) / [逐文件清单](../docs/imports/2026-12-17-vfx-transformation.manifest.json) / [试用与验证](../docs/validation/2026-12-17-vfx-transformation.md)
 
