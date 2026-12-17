@@ -1,6 +1,6 @@
 ---
 name: threejs-aaa-vfx-builder
-description: "Author AAA real-time Three.js game VFX: combat abilities, spells, weapon fire, melee slashes, explosions, shields, portals, boosts, and environmental FX. Covers 5-beat choreography, anti-circle 3D topology diversity, 2-pass HDR DepthTexture soft particles and contact rims, procedural noise/curl-flowmap atlases, NaN-safe stylized shaders, dynamic trails and fractal lightning, bone-anchored cast/muzzle anticipation, and optical shockwave/heat-haze/lensing/impact-frame post passes. Use when building or upgrading game VFX; not for base hero/world modeling (threejs-aaa-graphics-builder) or core gameplay/hitstop mechanics (threejs-gameplay-systems)."
+description: "Author AAA real-time Three.js game VFX: combat abilities, spells, weapon fire, melee slashes, explosions, shields, portals, boosts, and environmental FX. Handle element replacement, breakup, reassembly and transformation (元素替代、解体、聚合重组与形态转化), including moving anchors, interrupted handoffs and scrubbing. Covers 5-beat choreography, anti-circle 3D topology diversity, 2-pass HDR DepthTexture soft particles and contact rims, procedural noise/curl-flowmap atlases, NaN-safe stylized shaders, dynamic trails and fractal lightning, bone-anchored cast/muzzle anticipation, and optical shockwave/heat-haze/lensing/impact-frame post passes. Use when building or upgrading game VFX; not for base hero/world modeling (threejs-aaa-graphics-builder) or core gameplay/hitstop mechanics (threejs-gameplay-systems)."
 ---
 
 # Three.js AAA VFX Builder
@@ -17,6 +17,12 @@ Resolve `<this-skill-dir>` from the actual loaded skill file; resolve sibling sk
 - 模板面向 Three.js + TypeScript，可按项目结构接入。用于 Unity URP 时可参考分层、时序和验收方法，代码需按 URP 的渲染接口实现。
 - 拖动、暂停、循环或卡顿恢复时，先分清画面状态、可放弃的装饰音和需要核实的关键事件。见 [播放与提示点](references/vfx-architecture.md)。
 - 原文提及的其他 Three.js Skills 是可选协作项。若当前环境缺少相关项，使用项目已有的玩法、音频和验证入口。
+
+## 元素替代与形态转化 / Changing form
+
+先判断观众应当看到什么发生了变化。分开决定组成单元是否替换、组织关系是否改变、整体或局部的身份是否延续。换网格可以保持同一物体，同一批实例也可以组成新物体。逆向找原有约束最后成立的地方和新关系最先成立的地方。正向从源头推运动继承，从结果反推目标如何建立。用轮廓、运动、遮挡或受力交代来处。只调现有效果的颜色或材质时保持原范围。
+
+For a change of form, distinguish what constitutes the target from what releases, activates or reveals it. Trace one readable feature across the change. Use [the transformation guide](references/vfx-transformation.md) for source and destination spaces, motion transfer, interruption and deterministic replay. Let the event determine the timing and representation. A direct change, overlapping handoffs or continuous exchange can all work. Reserve the five-beat pattern below for effects that need it.
 
 ## References and Starter Kit
 
@@ -43,7 +49,7 @@ Load only what the current VFX task needs:
 **Separate animation state from events before wiring a clock.** If the effect can seek, pause, loop or resume after a stall, read [Playback and cue ownership](references/vfx-architecture.md). Decide which state to sample now and which occurrences can still be delivered. An elapsed-time threshold cannot identify intent. For a silent still, sample the pose directly.
 
 1. **Audit the game context.** Check active camera distance/angle, renderer/composer setup, art direction palette, and the gameplay events that need VFX.
-2. **Author a VFX brief per effect.** Choose a readable shape, value structure, duration, timing markers appropriate to the task, anchors, and gameplay-clarity clearance (must never hide hitboxes, telegraphs, or the next player decision).
+2. **Author a VFX brief per effect.** For a transformation, specify what stays recognizable, which constraint changes, and what a delayed contribution would affect. Choose a readable shape, value structure, duration, timing markers appropriate to the task, anchors, and gameplay-clarity clearance (must never hide hitboxes, telegraphs, or the next player decision).
 3. **Stand up shared infrastructure once.** Copy or adapt `<this-skill-dir>/assets/vfx-kit/` into `src/vfx/`: one shared procedural texture atlas (`noise`, `flowmap`, `smokePuff`, `starGlint`), optional opaque `DepthTexture` pre-pass (`opaqueGroup` vs `vfxRootGroup`), `HalfFloatType` MSAA composer, and unified `ImpactPostPass`.
 4. **Build layered effects, not single meshes.** Combine 3–5 complementary layers per signature effect (e.g., dark contrast backing + carved shader ribbon/shell + instanced debris/glints + socket anticipation + brief pooled `PointLight` + optical shockwave) sharing geometry/materials and respecting the budget below.
 5. **Wire deterministic hooks & disposal.** Expose clean `trigger(event)`, `update(dt, elapsed, camera)`, `evaluateAt(t)` (for scrubbable abilities/cutscenes), `setReducedMotion(on)`, and `dispose()` freeing every geometry, material, texture, and render target.
@@ -64,6 +70,7 @@ Stay inside the game's render budget (`threejs-aaa-graphics-builder/references/t
 
 ## Anti-Patterns
 
+- Swapping complete meshes behind a flash or adding a particle burst as the sole explanation of how one form becomes another. Preserve an identifiable handoff wherever the source matters.
 - Spinning glowing toruses + raw `Points` sphere bursts standing in for authored VFX.
 - `new EffectComposer(renderer)` without `HalfFloatType` (clamps HDR before bloom) or `bloom.threshold < 0.9` washing out the whole scene.
 - Unguarded `pow(x, frac)` or `normalize(vec3(0.0))` in custom shaders causing intermittent full-screen bloom blackouts.

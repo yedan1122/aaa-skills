@@ -15,7 +15,7 @@
 | 游戏 QA | 1 | [游戏 QA 与发布评审](#游戏-qa) |
 | 故事与编剧 | 1 | [故事与剧本创作推理](#故事与编剧) |
 
-技术标识与各包的 `name` 一致。版本见 [catalog.json](../catalog.json)，使用示例和验证情况见[手绘特效](../docs/validation/2026-12-17-hand-drawn-vfx-1.0.0.md)、[动画指导](../docs/validation/2026-12-17-motion-direction-1.0.0.md)和[上一轮升级](../docs/validation/2026-12-16-aaa-first-principles.md)。
+技术标识与各包的 `name` 一致。版本见 [catalog.json](../catalog.json)，最新试用见[元素替代与形态转化](../docs/validation/2026-12-17-vfx-transformation.md)。此前记录见[手绘特效](../docs/validation/2026-12-17-hand-drawn-vfx-1.0.0.md)、[动画指导](../docs/validation/2026-12-17-motion-direction-1.0.0.md)和[上一轮升级](../docs/validation/2026-12-16-aaa-first-principles.md)。
 
 ## 工程研发
 
@@ -56,10 +56,11 @@
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_动态表现与动画指导推理_v1.0.0 | 1.0.0 | `experimental` | [打开 Skill](aaa-motion-design-animation-direction-v1-0-0/SKILL.md) |
+| AAA_动态表现与动画指导推理_v1.1.0 | 1.1.0 | `experimental` | [打开 Skill](aaa-motion-design-animation-direction-v1-0-0/SKILL.md) |
 
-从静态图、实录、工程或一句感受，判断动作的原因、支点、先后和收尾。技术标识为 `aaa-motion-design-animation-direction-v1-0-0`。含五份参考资料和一个可选的 Python 轨迹检查脚本。
+从静态图、实录、工程或一句感受，判断动作的原因、支点、先后和收尾。技术标识为 `aaa-motion-design-animation-direction-v1-0-0`。含六份参考资料和一个可选的 Python 轨迹检查脚本。
 
+- 物件拆散、转化或重组时，参照[运动继承与约束变化](aaa-motion-design-animation-direction-v1-0-0/references/transformation.md)，确定松开、转向、接合和打断后由谁控制。
 - 做主界面时，先看[Spine 分层、遮挡与打断](aaa-motion-design-animation-direction-v1-0-0/references/spine-ui.md)。做角色或怪物时，看[性格表演与支撑](aaa-motion-design-animation-direction-v1-0-0/references/performance.md)。
 - 给环境、物件和机关安排节奏时，看[对象与约束](aaa-motion-design-animation-direction-v1-0-0/references/world-and-machines.md)和[风格迁移](aaa-motion-design-animation-direction-v1-0-0/references/rhythm-and-style.md)。
 - 已有动作样本时，看[检查方法和示例输入](aaa-motion-design-animation-direction-v1-0-0/references/verification.md)。[轨迹脚本](aaa-motion-design-animation-direction-v1-0-0/scripts/motion_probe.py)读取本地 CSV，无需第三方库。
@@ -68,17 +69,17 @@
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_游戏特效设计与评审推理_v1.2.0 | 1.2.0 | `experimental` | [打开 Skill](aaa-game-vfx-design-review-v1-2-0/SKILL.md) |
-| AAA_游戏手绘特效设计与评审推理_v1.0.0 | 1.0.0 | `experimental` | [打开 Skill](aaa-game-hand-drawn-vfx-design-review-v1-0-0/SKILL.md) |
+| AAA_游戏特效设计与评审推理_v1.3.0 | 1.3.0 | `experimental` | [打开 Skill](aaa-game-vfx-design-review-v1-2-0/SKILL.md) |
+| AAA_游戏手绘特效设计与评审推理_v1.1.0 | 1.1.0 | `experimental` | [打开 Skill](aaa-game-hand-drawn-vfx-design-review-v1-0-0/SKILL.md) |
 | Three.js AAA VFX Builder | 未声明，按安装快照保存 | `experimental` | [打开 Skill](threejs-aaa-vfx-builder/SKILL.md) |
 
-**游戏特效设计与评审推理**　从动态参考推导特效方案，分开验证轨迹、同帧分布与拖尾叠加，保护玩法可读性。技术标识为 `aaa-game-vfx-design-review-v1-2-0`。含 5 份参考资料和 2 个可选脚本，具体依赖见[量测说明](aaa-game-vfx-design-review-v1-2-0/references/measurement.md)。
+**游戏特效设计与评审推理**　从动态参考推导特效方案，分开验证轨迹、同帧分布与拖尾叠加，保护玩法可读性。技术标识为 `aaa-game-vfx-design-review-v1-2-0`。用[整体与局部的关系](aaa-game-vfx-design-review-v1-2-0/references/transformation.md)区分构成、脱离、供能与显露。含 6 份参考资料和 2 个可选脚本，具体依赖见[量测说明](aaa-game-vfx-design-review-v1-2-0/references/measurement.md)。
 
-**游戏手绘特效设计与评审推理**　按画面核对手绘特效原作，分析受力、剪影、材质和逐帧节奏，指导原创设计与改稿。技术标识为 `aaa-game-hand-drawn-vfx-design-review-v1-0-0`。见[取证方法](aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/atlas.md)和[84 类进度](aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/types.md)。下载完整目录后，在浏览器中打开 `assets/atlas.html` 可并排查看原作分析。
+**游戏手绘特效设计与评审推理**　按画面核对手绘特效原作，分析受力、剪影、材质和逐帧节奏，指导原创设计与改稿。技术标识为 `aaa-game-hand-drawn-vfx-design-review-v1-0-0`。共 14 份参考资料，新增[形态转化与逐帧衔接](aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/transformation.md)，用同一处折线或空隙交代新旧形体的联系。另见[取证方法](aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/atlas.md)和[84 类进度](aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/types.md)。下载完整目录后，在浏览器中打开 `assets/atlas.html` 可并排查看原作分析。
 
-**Three.js AAA VFX Builder**　制作 Three.js 实时特效与着色器，分开处理画面采样、拖动预览、停顿恢复与一次性提示。技术标识为 `threejs-aaa-vfx-builder`。当前包含 12 个与安装源一致的非图标文件。
+**Three.js AAA VFX Builder**　制作 Three.js 实时特效与着色器，分开处理画面采样、拖动预览、停顿恢复与一次性提示。技术标识为 `threejs-aaa-vfx-builder`。[形态转化与实时交接](threejs-aaa-vfx-builder/references/vfx-transformation.md)覆盖移动来源、目标坐标、实例更新、回放与中断。当前包含 13 个与安装源一致的非图标文件。
 
-仓库快照标识为 `0.0.0+snapshot.20261216.3dc8e599`，仅用于追溯本次安装源，不表示作者正式发布了该版本。保留 Majid Manzarpour 的 [MIT 许可证](threejs-aaa-vfx-builder/LICENSE)。运行源模块需由目标工程提供 Three.js。包内提及的其他 Skill 属于可选协作项。
+仓库快照标识为 `0.0.0+snapshot.20261217.cda392c3`，仅用于追溯本次安装源，不表示作者正式发布了该版本。保留 Majid Manzarpour 的 [MIT 许可证](threejs-aaa-vfx-builder/LICENSE)。运行源模块需由目标工程提供 Three.js。包内提及的其他 Skill 属于可选协作项。
 
 ## 通用方法
 
@@ -123,7 +124,9 @@
 | `validated` | 已有可核对的实际案例记录；适用边界见报告 |
 | `deprecated` | 保留供追溯，已不作为当前推荐版本 |
 
-2026-12-17 新增动画指导和游戏手绘特效，既有十一项沿用原版本。
+2026-12-17 更新三项特效和动画指导。四项沿用原调用标识，其他九项保持原版本。
+
+- [元素替代与形态转化](../docs/imports/2026-12-17-vfx-transformation.md) / [逐文件清单](../docs/imports/2026-12-17-vfx-transformation.manifest.json) / [试用与验证](../docs/validation/2026-12-17-vfx-transformation.md)
 
 - [游戏手绘特效迁入](../docs/imports/2026-12-17-hand-drawn-vfx-1.0.0.md) / [逐文件清单](../docs/imports/2026-12-17-hand-drawn-vfx-1.0.0.manifest.json) / [试用与验证](../docs/validation/2026-12-17-hand-drawn-vfx-1.0.0.md)
 

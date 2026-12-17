@@ -1,10 +1,9 @@
 interface:
   display_name: Three.js AAA VFX Builder
-  short_description: Build AAA real-time VFX, shaders, trails, and optical impact
-    passes
-  default_prompt: Use $threejs-aaa-vfx-builder to design and implement AAA real-time
-    VFX with distinct silhouettes, disciplined timing, depth-softened shaders, and
-    selective HDR bloom.
+  short_description: Build real-time Three.js VFX, trails and shape transformations
+  default_prompt: Use $threejs-aaa-vfx-builder to author readable real-time Three.js
+    VFX with distinct silhouettes and deliberate timing. For transformations, show
+    how source motion and constraints give rise to the new form and verify the handoff.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

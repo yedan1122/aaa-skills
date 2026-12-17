@@ -1,7 +1,7 @@
 interface:
-  display_name: AAA_游戏特效设计与评审推理_v1.2.0
-  short_description: 从动态参考推导游戏特效，分清轨迹、叠加与感知，按实战可读性和玩法时机评审
-  default_prompt: 使用 $aaa-game-vfx-design-review-v1-2-0，根据现有参考和真实用途设计或评审特效。区分画面、实际生效范围和玩家判断，给出可执行的表现方案与相应的复核方法。
+  display_name: AAA_游戏特效设计与评审推理_v1.3.0
+  short_description: 从动态参考设计游戏特效，解析元素替代、解体与重组，按实战可读性和玩法时机评审
+  default_prompt: 使用 $aaa-game-vfx-design-review-v1-2-0 设计或评审游戏特效，结合镜头和玩法时机说明关键变化，涉及形态转化时判断哪些关系改变、如何看出来源，并给出可复查的方案。
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
