@@ -1,6 +1,6 @@
 ---
 name: threejs-aaa-vfx-builder
-description: "Author AAA real-time Three.js game VFX: combat abilities, spells, weapon fire, melee slashes, explosions, shields, portals, boosts, and environmental FX. Handle element replacement, breakup, reassembly and transformation (元素替代、解体、聚合重组与形态转化), including moving anchors, interrupted handoffs and scrubbing. Covers 5-beat choreography, anti-circle 3D topology diversity, 2-pass HDR DepthTexture soft particles and contact rims, procedural noise/curl-flowmap atlases, NaN-safe stylized shaders, dynamic trails and fractal lightning, bone-anchored cast/muzzle anticipation, and optical shockwave/heat-haze/lensing/impact-frame post passes. Use when building or upgrading game VFX; not for base hero/world modeling (threejs-aaa-graphics-builder) or core gameplay/hitstop mechanics (threejs-gameplay-systems)."
+description: "Author AAA real-time Three.js game VFX: combat abilities, spells, weapon fire, melee slashes, explosions, shields, portals, boosts, and environmental FX. Handle element replacement, breakup, reassembly and transformation (元素替代、解体、聚合重组与形态转化), including moving anchors, interrupted handoffs and scrubbing. Keep interactive motion consistent across procedural, vertex and atlas playback. Covers 5-beat choreography, anti-circle 3D topology diversity, 2-pass HDR DepthTexture soft particles and contact rims, procedural noise/curl-flowmap atlases, NaN-safe stylized shaders, dynamic trails and fractal lightning, bone-anchored cast/muzzle anticipation, and optical shockwave/heat-haze/lensing/impact-frame post passes. Use when building or upgrading game VFX; not for base hero/world modeling (threejs-aaa-graphics-builder) or core gameplay/hitstop mechanics (threejs-gameplay-systems)."
 ---
 
 # Three.js AAA VFX Builder
@@ -24,6 +24,12 @@ Resolve `<this-skill-dir>` from the actual loaded skill file; resolve sibling sk
 
 For a change of form, distinguish what constitutes the target from what releases, activates or reveals it. Trace one readable feature across the change. Use [the transformation guide](references/vfx-transformation.md) for source and destination spaces, motion transfer, interruption and deterministic replay. Let the event determine the timing and representation. A direct change, overlapping handoffs or continuous exchange can all work. Reserve the five-beat pattern below for effects that need it.
 
+## 可替换的播放方式 / Switching representations
+
+换载体先选一个必须读对的动作关系。保留可变的输入，固化可重复的局部变化。用同一事件时间试暂停、反向拖动和中途换档。只改颜色时无须切换方案。
+
+When porting a preview, baking motion, changing quality tiers or debugging drift, see [one clock across representations](references/motion-playback.md). Choose the motion source independently of its storage. Sample the pose at the requested time, update live anchors in the right space, and handle events separately. [MotionTrack.ts](assets/vfx-kit/MotionTrack.ts) is optional for uniformly sampled tracks.
+
 ## References and Starter Kit
 
 Load only what the current VFX task needs:
@@ -33,7 +39,7 @@ Load only what the current VFX task needs:
 | `references/vfx-architecture.md` | designing effect choreography, selecting non-circular 3D silhouettes, wiring the 2-pass `DepthTexture` + `HalfFloatType` bloom + optical post pipeline, or setting mobile/QA budgets |
 | `references/vfx-shaders-and-textures.md` | baking the shared procedural noise/flowmap/glint atlas, writing NaN-safe GLSL (`DEPTH_FADE_GLSL`, 2-phase flowmap advection, color-ramp erosion, SDF sigils/reticles), or configuring `ImpactPostPass` |
 | `references/vfx-geometry-and-motion.md` | building parametric ribbons/domes/beams/shards, dynamic camera-facing lightning or weapon/hand trails, instanced burst/suction sparks, bone-anchored anticipation VFX, character rim/cloth wind coupling, or audio-VFX sync |
-| `<this-skill-dir>/assets/vfx-kit/` | drop-in strict-TypeScript modules (`VfxTimeline.ts`, `ProceduralVfxTextures.ts`, `VfxGeometry.ts`, `VfxShaders.ts`, `ImpactPostPass.ts`, `index.ts`) ready to copy into `src/vfx/` and adapt |
+| `<this-skill-dir>/assets/vfx-kit/` | drop-in strict-TypeScript modules (`VfxTimeline.ts`, `MotionTrack.ts`, `ProceduralVfxTextures.ts`, `VfxGeometry.ts`, `VfxShaders.ts`, `ImpactPostPass.ts`, `index.ts`) ready to copy into `src/vfx/` and adapt |
 
 ## Six design principles for signature effects
 

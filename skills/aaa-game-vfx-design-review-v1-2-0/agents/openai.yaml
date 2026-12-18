@@ -1,7 +1,7 @@
 interface:
-  display_name: AAA_游戏特效设计与评审推理_v1.4.0
-  short_description: 从原画与参考推导游戏特效的形态、动作和材质，先验证主体，再按实战画面设计、返修与复验
-  default_prompt: 使用 $aaa-game-vfx-design-review-v1-2-0 设计或评审游戏特效，按画面意图区分形态与动作，说明关键变化的来源、可调的制作手段以及怎样复查，局部改动保留其他已确认内容。
+  display_name: AAA_游戏特效设计与评审推理_v1.5.0
+  short_description: 从形态与动作设计游戏特效，按玩法拆分实时控制与预烘细节，核验切档、转端和实战判读
+  default_prompt: 使用 $aaa-game-vfx-design-review-v1-2-0 从参考或玩法推导形态、运动和制作方式。涉及转端或降本时，明确谁实时控制关键提示、哪些细节能预烘，比较实际画面与判定并复验。
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

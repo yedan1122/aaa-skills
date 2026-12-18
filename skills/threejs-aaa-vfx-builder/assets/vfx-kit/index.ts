@@ -3,3 +3,4 @@ export * from './ProceduralVfxTextures';
 export * from './VfxGeometry';
 export * from './VfxShaders';
 export * from './ImpactPostPass';
+export * from './MotionTrack';

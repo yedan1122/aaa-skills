@@ -15,18 +15,18 @@
 | 游戏 QA | 1 | [游戏 QA 与发布评审](#游戏-qa) |
 | 故事与编剧 | 1 | [故事与剧本创作推理](#故事与编剧) |
 
-技术标识与各包的 `name` 一致。版本见 [catalog.json](../catalog.json)，最新试用见[游戏特效 1.4.0 的对照与回归](../docs/validation/2026-12-17-vfx-production-1.4.0.md)。此前记录见[元素替代与形态转化](../docs/validation/2026-12-17-vfx-transformation.md)、[手绘特效](../docs/validation/2026-12-17-hand-drawn-vfx-1.0.0.md)、[动画指导](../docs/validation/2026-12-17-motion-direction-1.0.0.md)和[上一轮升级](../docs/validation/2026-12-16-aaa-first-principles.md)。
+技术标识与各包的 `name` 一致。版本见 [catalog.json](../catalog.json)，最新试用见[七项更新与复核](../docs/validation/2026-12-18-aaa-motion-transfer.md)。前两轮见[游戏特效 1.4.0 的对照与回归](../docs/validation/2026-12-17-vfx-production-1.4.0.md)和[元素替代与形态转化](../docs/validation/2026-12-17-vfx-transformation.md)、[手绘特效](../docs/validation/2026-12-17-hand-drawn-vfx-1.0.0.md)、[动画指导](../docs/validation/2026-12-17-motion-direction-1.0.0.md)和[上一轮升级](../docs/validation/2026-12-16-aaa-first-principles.md)。
 
 ## 工程研发
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_工程推理_v1.2.0 | 1.2.0 | `experimental` | [打开 Skill](aaa-engineering-reasoning-v1-2-0/SKILL.md) |
-| AAA_自主性能优化_v1.0.0 | 1.0.0 | `experimental` | [打开 Skill](aaa-autonomous-performance-optimization-v1-0-0/SKILL.md) |
+| AAA_工程推理_v1.3.0 | 1.3.0 | `experimental` | [打开 Skill](aaa-engineering-reasoning-v1-2-0/SKILL.md) |
+| AAA_自主性能优化_v1.1.0 | 1.1.0 | `experimental` | [打开 Skill](aaa-autonomous-performance-optimization-v1-0-0/SKILL.md) |
 
-**工程推理**　从运行证据推导实现与验收要求，按设备、负载分布、尾部风险和资源竞争比较工程方案。技术标识为 `aaa-engineering-reasoning-v1-2-0`，包含 15 个非图标文件。
+**工程推理**　从运行证据推导实现与验收要求，按设备、负载分布、尾部风险和资源竞争比较工程方案。技术标识为 `aaa-engineering-reasoning-v1-2-0`，包含 16 个非图标文件。另见[运行时边界](aaa-engineering-reasoning-v1-2-0/references/runtime-boundaries.md)。
 
-**自主性能优化**　定位性能瓶颈，逐项验证优化与回归，复测端到端收益并说明停止原因。技术标识为 `aaa-autonomous-performance-optimization-v1-0-0`，包含 6 个非图标文件。详见[测量方法](aaa-autonomous-performance-optimization-v1-0-0/references/measurement.md)和[基准比较脚本](aaa-autonomous-performance-optimization-v1-0-0/scripts/compare_runs.py)。
+**自主性能优化**　定位性能瓶颈，逐项验证优化与回归，复测端到端收益并说明停止原因。技术标识为 `aaa-autonomous-performance-optimization-v1-0-0`，包含 7 个非图标文件。详见[测量方法](aaa-autonomous-performance-optimization-v1-0-0/references/measurement.md)和[基准比较脚本](aaa-autonomous-performance-optimization-v1-0-0/scripts/compare_runs.py)。另见[成本与质量](aaa-autonomous-performance-optimization-v1-0-0/references/representation-cost.md)。
 
 ## 游戏开发
 
@@ -56,9 +56,9 @@
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_动态表现与动画指导推理_v1.1.0 | 1.1.0 | `experimental` | [打开 Skill](aaa-motion-design-animation-direction-v1-0-0/SKILL.md) |
+| AAA_动态表现与动画指导推理_v1.2.0 | 1.2.0 | `experimental` | [打开 Skill](aaa-motion-design-animation-direction-v1-0-0/SKILL.md) |
 
-从静态图、实录、工程或一句感受，判断动作的原因、支点、先后和收尾。技术标识为 `aaa-motion-design-animation-direction-v1-0-0`。含六份参考资料和一个可选的 Python 轨迹检查脚本。
+从静态图、实录、工程或一句感受，判断动作的原因、支点、先后和收尾。技术标识为 `aaa-motion-design-animation-direction-v1-0-0`。含七份参考资料和一个可选的 Python 轨迹检查脚本。另见[从动作到播放](aaa-motion-design-animation-direction-v1-0-0/references/motion-transfer.md)。
 
 - 物件拆散、转化或重组时，参照[运动继承与约束变化](aaa-motion-design-animation-direction-v1-0-0/references/transformation.md)，确定松开、转向、接合和打断后由谁控制。
 - 做主界面时，先看[Spine 分层、遮挡与打断](aaa-motion-design-animation-direction-v1-0-0/references/spine-ui.md)。做角色或怪物时，看[性格表演与支撑](aaa-motion-design-animation-direction-v1-0-0/references/performance.md)。
@@ -69,11 +69,11 @@
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_游戏特效设计与评审推理_v1.4.0 | 1.4.0 | `experimental` | [打开 Skill](aaa-game-vfx-design-review-v1-2-0/SKILL.md) |
+| AAA_游戏特效设计与评审推理_v1.5.0 | 1.5.0 | `experimental` | [打开 Skill](aaa-game-vfx-design-review-v1-2-0/SKILL.md) |
 | AAA_游戏手绘特效设计与评审推理_v1.1.0 | 1.1.0 | `experimental` | [打开 Skill](aaa-game-hand-drawn-vfx-design-review-v1-0-0/SKILL.md) |
 | Three.js AAA VFX Builder | 未声明，按安装快照保存 | `experimental` | [打开 Skill](threejs-aaa-vfx-builder/SKILL.md) |
 
-**游戏特效设计与评审推理**　从[整体与局部的关系](aaa-game-vfx-design-review-v1-2-0/references/transformation.md)判断来源和变化，用[形态与行为](aaa-game-vfx-design-review-v1-2-0/references/form-behavior.md)推导主形与运动。技术标识为 `aaa-game-vfx-design-review-v1-2-0`，共有 9 份参考资料和 5 个可选脚本。
+**游戏特效设计与评审推理**　从[整体与局部的关系](aaa-game-vfx-design-review-v1-2-0/references/transformation.md)判断来源和变化，用[形态与行为](aaa-game-vfx-design-review-v1-2-0/references/form-behavior.md)推导主形与运动。技术标识为 `aaa-game-vfx-design-review-v1-2-0`，共有 10 份参考资料和 5 个可选脚本。另见[动势、载体与实战判读](aaa-game-vfx-design-review-v1-2-0/references/representation.md)。
 
 - 从定稿推演运动、选择曲面或轨迹、检查 UV 与关键帧之间的速度，见[制作与控制](aaa-game-vfx-design-review-v1-2-0/references/authoring.md)。
 - 需要把已有画面做准、保护已确认内容或交付可编辑工程时，见[制作、保护与复验](aaa-game-vfx-design-review-v1-2-0/references/production.md)。
@@ -81,25 +81,25 @@
 
 **游戏手绘特效设计与评审推理**　按画面核对手绘特效原作，分析受力、剪影、材质和逐帧节奏，指导原创设计与改稿。技术标识为 `aaa-game-hand-drawn-vfx-design-review-v1-0-0`。共 14 份参考资料，新增[形态转化与逐帧衔接](aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/transformation.md)，用同一处折线或空隙交代新旧形体的联系。另见[取证方法](aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/atlas.md)和[84 类进度](aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/types.md)。下载完整目录后，在浏览器中打开 `assets/atlas.html` 可并排查看原作分析。
 
-**Three.js AAA VFX Builder**　制作 Three.js 实时特效与着色器，分开处理画面采样、拖动预览、停顿恢复与一次性提示。技术标识为 `threejs-aaa-vfx-builder`。[形态转化与实时交接](threejs-aaa-vfx-builder/references/vfx-transformation.md)覆盖移动来源、目标坐标、实例更新、回放与中断。当前包含 13 个与安装源一致的非图标文件。
+**Three.js AAA VFX Builder**　制作 Three.js 实时特效与着色器，分开处理画面采样、拖动预览、停顿恢复与一次性提示。技术标识为 `threejs-aaa-vfx-builder`。[形态转化与实时交接](threejs-aaa-vfx-builder/references/vfx-transformation.md)覆盖移动来源、目标坐标、实例更新、回放与中断。当前包含 15 个非图标文件。见[统一时间与采样](threejs-aaa-vfx-builder/references/motion-playback.md)和[均匀采样模块](threejs-aaa-vfx-builder/assets/vfx-kit/MotionTrack.ts)。
 
-仓库快照标识为 `0.0.0+snapshot.20261217.cda392c3`，仅用于追溯本次安装源，不表示作者正式发布了该版本。保留 Majid Manzarpour 的 [MIT 许可证](threejs-aaa-vfx-builder/LICENSE)。运行源模块需由目标工程提供 Three.js。包内提及的其他 Skill 属于可选协作项。
+仓库快照标识为 `0.0.0+snapshot.20261218.22cc69a5`，仅用于追溯本次安装源，不表示作者正式发布了该版本。保留 Majid Manzarpour 的 [MIT 许可证](threejs-aaa-vfx-builder/LICENSE)。运行源模块需由目标工程提供 Three.js。包内提及的其他 Skill 属于可选协作项。
 
 ## 通用方法
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_专业推理转化_v1.4.0 | 1.4.0 | `experimental` | [打开 Skill](aaa-professional-reasoning-translation-v1-4-0/SKILL.md) |
+| AAA_专业推理转化_v1.5.0 | 1.5.0 | `experimental` | [打开 Skill](aaa-professional-reasoning-translation-v1-4-0/SKILL.md) |
 
-将参考和模糊意图转为可验证的专业决定、任务书与独立专项，按需辨析必要条件、可替换手段和充分性。技术标识为 `aaa-professional-reasoning-translation-v1-4-0`，包含 9 个非图标文件。
+将参考和模糊意图转为可验证的专业决定、任务书与独立专项，按需辨析必要条件、可替换手段和充分性。技术标识为 `aaa-professional-reasoning-translation-v1-4-0`，包含 10 个非图标文件。另见[目标、关系与实施](aaa-professional-reasoning-translation-v1-4-0/references/intent-and-execution.md)。
 
 ## 游戏 QA
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_游戏QA与发布评审推理_v1.2.0 | 1.2.0 | `experimental` | [打开 Skill](aaa-game-qa-release-review-v1-2-0/SKILL.md) |
+| AAA_游戏QA与发布评审推理_v1.3.0 | 1.3.0 | `experimental` | [打开 Skill](aaa-game-qa-release-review-v1-2-0/SKILL.md) |
 
-核对玩家行为、游戏经济和发布风险，按实际机会复核视听与交互中的定向误判、迟答和缺测。技术标识为 `aaa-game-qa-release-review-v1-2-0`，包含 24 个非图标文件。
+核对玩家行为、游戏经济和发布风险，按实际机会复核视听与交互中的定向误判、迟答和缺测。技术标识为 `aaa-game-qa-release-review-v1-2-0`，包含 26 个非图标文件。核对短提示时，按需用[从源动作到玩家决策](aaa-game-qa-release-review-v1-2-0/references/sample-windows.md)与[时间窗口工具](aaa-game-qa-release-review-v1-2-0/scripts/sample_windows.py)。
 
 ## 游戏音频
 
@@ -129,6 +129,8 @@
 | `deprecated` | 保留供追溯，已不作为当前推荐版本 |
 
 2026-12-17 在元素转化更新后，将游戏特效设计与评审推理单独升级到 1.4.0。调用标识和图标保留，其余十二项保持原版本。
+
+- [七项更新及版本对照](../docs/imports/2026-12-18-aaa-motion-transfer.md) / [逐文件清单](../docs/imports/2026-12-18-aaa-motion-transfer.manifest.json) / [试用与回归](../docs/validation/2026-12-18-aaa-motion-transfer.md)
 
 - [游戏特效 1.4.0](../docs/imports/2026-12-17-vfx-production-1.4.0.md) / [逐文件清单](../docs/imports/2026-12-17-vfx-production-1.4.0.manifest.json) / [对照与验证](../docs/validation/2026-12-17-vfx-production-1.4.0.md)
 

@@ -6,24 +6,24 @@
 
 ## 当前状态
 
-**13 个 Skill，10 个分类。** 2026-12-17 更新[游戏特效设计与评审推理 1.4.0](skills/aaa-game-vfx-design-review-v1-2-0/SKILL.md)。从原画和玩法推演动作，在目标机位先确认主形与时机，再决定材质、曲线和辅助层如何配合。新增沿程速度、遮罩覆盖和修订回读三项可选检查。见[版本记录](docs/imports/2026-12-17-vfx-production-1.4.0.md)和[对照与验证](docs/validation/2026-12-17-vfx-production-1.4.0.md)。
+**13 个 Skill，10 个分类。** 2026-12-18 更新专业推理转化、动画指导、游戏特效、Three.js 实时制作、工程推理、自主性能优化和游戏 QA。换制作或播放方式时，从想要的结果反推哪些关系必须保留，哪些可以预先制作，哪些依赖现场输入。见[七项更新与版本](docs/imports/2026-12-18-aaa-motion-transfer.md)和[试用与验证](docs/validation/2026-12-18-aaa-motion-transfer.md)。
 
 需要判断特效该怎么设计、玩家能否看懂，先用[游戏特效设计与评审推理](skills/aaa-game-vfx-design-review-v1-2-0/SKILL.md)。要分析二维原作、设计剪影和关键帧，使用[游戏手绘特效](skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/SKILL.md)。要设计脱离、附着和运动交接，用[动态表现与动画指导](skills/aaa-motion-design-animation-direction-v1-0-0/SKILL.md)。要在 Three.js 里制作实时效果，用 [Three.js AAA VFX Builder](skills/threejs-aaa-vfx-builder/SKILL.md)。
 
 | 图标 | 分类 | Skill | 来源版本 |
 | --- | --- | --- | --- |
-| <img src="skills/aaa-engineering-reasoning-v1-2-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_工程推理_v1.2.0"> | 工程研发 | [AAA_工程推理](skills/aaa-engineering-reasoning-v1-2-0/SKILL.md) | 1.2.0 |
-| <img src="skills/aaa-autonomous-performance-optimization-v1-0-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_自主性能优化_v1.0.0"> | 工程研发 | [AAA_自主性能优化](skills/aaa-autonomous-performance-optimization-v1-0-0/SKILL.md) | 1.0.0 |
+| <img src="skills/aaa-engineering-reasoning-v1-2-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_工程推理_v1.3.0"> | 工程研发 | [AAA_工程推理](skills/aaa-engineering-reasoning-v1-2-0/SKILL.md) | 1.3.0 |
+| <img src="skills/aaa-autonomous-performance-optimization-v1-0-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_自主性能优化_v1.1.0"> | 工程研发 | [AAA_自主性能优化](skills/aaa-autonomous-performance-optimization-v1-0-0/SKILL.md) | 1.1.0 |
 | <img src="skills/aaa-game-workflow-v2-4-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_游戏研发_v2.4.0"> | 游戏开发 | [AAA_游戏研发](skills/aaa-game-workflow-v2-4-0/SKILL.md) | 2.4.0 |
 | <img src="skills/aaa-interaction-design-reasoning-v1-4-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_交互设计推理_v1.4.0"> | 交互设计 | [AAA_交互设计推理](skills/aaa-interaction-design-reasoning-v1-4-0/SKILL.md) | 1.4.0 |
 | <img src="skills/aaa-art-direction-reasoning-v1-5-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_美术指导推理_v1.5.0"> | 美术指导 | [AAA_美术指导推理](skills/aaa-art-direction-reasoning-v1-5-0/SKILL.md) | 1.5.0 |
-| <img src="skills/aaa-motion-design-animation-direction-v1-0-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="关键帧与运动弧线"> | 动画指导 | [AAA_动态表现与动画指导推理](skills/aaa-motion-design-animation-direction-v1-0-0/SKILL.md) | 1.1.0 |
-| <img src="skills/aaa-game-vfx-design-review-v1-2-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_游戏特效设计与评审推理_v1.4.0"> | 特效与 TA | [AAA_游戏特效设计与评审推理](skills/aaa-game-vfx-design-review-v1-2-0/SKILL.md) | 1.4.0 |
+| <img src="skills/aaa-motion-design-animation-direction-v1-0-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="关键帧与运动弧线"> | 动画指导 | [AAA_动态表现与动画指导推理](skills/aaa-motion-design-animation-direction-v1-0-0/SKILL.md) | 1.2.0 |
+| <img src="skills/aaa-game-vfx-design-review-v1-2-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_游戏特效设计与评审推理_v1.5.0"> | 特效与 TA | [AAA_游戏特效设计与评审推理](skills/aaa-game-vfx-design-review-v1-2-0/SKILL.md) | 1.5.0 |
 | <img src="skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="火焰笔锋"> | 特效与 TA | [AAA_游戏手绘特效设计与评审推理](skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/SKILL.md) | 1.1.0 |
 | <img src="skills/threejs-aaa-vfx-builder/assets/icon-aaa-v1-128.png" width="28" height="28" alt="Three.js AAA VFX Builder"> | 特效与 TA | [Three.js AAA VFX Builder](skills/threejs-aaa-vfx-builder/SKILL.md) | 源版本未声明，按安装快照保存 |
-| <img src="skills/aaa-professional-reasoning-translation-v1-4-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_专业推理转化_v1.4.0"> | 通用方法 | [AAA_专业推理转化](skills/aaa-professional-reasoning-translation-v1-4-0/SKILL.md) | 1.4.0 |
+| <img src="skills/aaa-professional-reasoning-translation-v1-4-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_专业推理转化_v1.5.0"> | 通用方法 | [AAA_专业推理转化](skills/aaa-professional-reasoning-translation-v1-4-0/SKILL.md) | 1.5.0 |
 | <img src="skills/aaa-game-audio-design-review-v1-4-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="AAA_游戏音频设计与评审推理_v1.4.0"> | 游戏音频 | [AAA_游戏音频设计与评审推理](skills/aaa-game-audio-design-review-v1-4-0/SKILL.md) | 1.4.0 |
-| <img src="skills/aaa-game-qa-release-review-v1-2-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="游戏 QA"> | 游戏 QA | [AAA_游戏QA与发布评审推理](skills/aaa-game-qa-release-review-v1-2-0/SKILL.md) | 1.2.0 |
+| <img src="skills/aaa-game-qa-release-review-v1-2-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="游戏 QA"> | 游戏 QA | [AAA_游戏QA与发布评审推理](skills/aaa-game-qa-release-review-v1-2-0/SKILL.md) | 1.3.0 |
 | <img src="skills/aaa-story-screenwriting-reasoning-v1-1-0/assets/icon-aaa-v1-128.png" width="28" height="28" alt="场记板"> | 故事与编剧 | [AAA_故事与剧本创作推理](skills/aaa-story-screenwriting-reasoning-v1-1-0/SKILL.md) | 1.1.0 |
 
 十三项均为 `experimental`。手绘图册现收录 115 件署名基准，覆盖 46 类。查看[逐类缺口](skills/aaa-game-hand-drawn-vfx-design-review-v1-0-0/references/types.md)、[手绘初版迁入记录](docs/imports/2026-12-17-hand-drawn-vfx-1.0.0.md)、[手绘初版验证范围](docs/validation/2026-12-17-hand-drawn-vfx-1.0.0.md)与[十三款图标清单](docs/icons/aaa-icons-v1-2026-12-17-hand-drawn-vfx.manifest.json)。

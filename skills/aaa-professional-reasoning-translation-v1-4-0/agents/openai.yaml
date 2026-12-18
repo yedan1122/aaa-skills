@@ -1,7 +1,7 @@
 interface:
-  display_name: AAA_专业推理转化_v1.4.0
-  short_description: 从模糊意图和参考提炼专业决策，按需辨析必要条件，用实际结果修订指令与专项能力
-  default_prompt: 使用 $aaa-professional-reasoning-translation-v1-4-0，从现有材料提炼专业选择，按我的目标交付方案、指令或独立专项。遇到相反证据时，保留有效部分，更新受影响的判断与执行要求。
+  display_name: AAA_专业推理转化_v1.5.0
+  short_description: 从模糊诉求和参考提炼专业决策，换工具、媒介或预算时保住关键关系，用事实修正指令
+  default_prompt: 使用 $aaa-professional-reasoning-translation-v1-4-0，把我的材料转为可执行的专业判断。换做法时说明保住什么、放开什么，给出能推翻当前判断的检查和修订动作。
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
