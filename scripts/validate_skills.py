@@ -19,6 +19,12 @@ except ImportError:
     raise SystemExit("Missing PyYAML. Run: python -m pip install -r requirements-dev.txt")
 
 
+if __package__:
+    from .check_aaa_icons import MANIFEST, check_repository
+else:
+    from check_aaa_icons import MANIFEST, check_repository
+
+
 ID_RE = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 VERSION_RE = re.compile(
     r"(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)"
@@ -186,6 +192,10 @@ def validate(root: Path) -> tuple[list[str], int]:
         if skill_id in registered and isinstance(metadata, dict) and "version" in metadata:
             if metadata["version"] != registered[skill_id]["version"]:
                 errors.append(f"skills/{skill_id}: metadata.version must equal the catalog version (as a string).")
+    if (root / MANIFEST).exists() or any(
+        entry.get("icon_revision") == "aaa-icons-v1" for entry in registered.values()
+    ):
+        errors.extend(check_repository(root, registered))
     return errors, len(folders)
 
 
