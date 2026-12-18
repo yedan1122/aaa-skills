@@ -15,7 +15,7 @@
 | 游戏 QA | 1 | [游戏 QA 与发布评审](#游戏-qa) |
 | 故事与编剧 | 1 | [故事与剧本创作推理](#故事与编剧) |
 
-技术标识与各包的 `name` 一致。版本见 [catalog.json](../catalog.json)，最新试用见[八项创意判断](../docs/validation/2026-12-18-aaa-creative-review.md)。同日另见[七项更新与复核](../docs/validation/2026-12-18-aaa-motion-transfer.md)。历史记录见[游戏特效 1.4.0 的对照与回归](../docs/validation/2026-12-17-vfx-production-1.4.0.md)、[元素替代与形态转化](../docs/validation/2026-12-17-vfx-transformation.md)、[手绘特效](../docs/validation/2026-12-17-hand-drawn-vfx-1.0.0.md)、[动画指导](../docs/validation/2026-12-17-motion-direction-1.0.0.md)和[上一轮升级](../docs/validation/2026-12-16-aaa-first-principles.md)。
+技术标识与各包的 `name` 一致。版本见 [catalog.json](../catalog.json)，最新试用见[五项玩家体验判断](../docs/validation/2026-12-18-aaa-player-decisions.md)。同日另见[八项创意判断](../docs/validation/2026-12-18-aaa-creative-review.md)及[七项更新与复核](../docs/validation/2026-12-18-aaa-motion-transfer.md)。历史记录见[游戏特效 1.4.0 的对照与回归](../docs/validation/2026-12-17-vfx-production-1.4.0.md)、[元素替代与形态转化](../docs/validation/2026-12-17-vfx-transformation.md)、[手绘特效](../docs/validation/2026-12-17-hand-drawn-vfx-1.0.0.md)、[动画指导](../docs/validation/2026-12-17-motion-direction-1.0.0.md)和[上一轮升级](../docs/validation/2026-12-16-aaa-first-principles.md)。
 
 ## 工程研发
 
@@ -32,17 +32,17 @@
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_游戏研发_v2.5.0 | 2.5.0 | `experimental` | [打开 Skill](aaa-game-workflow-v2-4-0/SKILL.md) |
+| AAA_游戏研发_v2.6.0 | 2.6.0 | `experimental` | [打开 Skill](aaa-game-workflow-v2-4-0/SKILL.md) |
 
-从玩家选择反推规则与可玩原型，拆开便利、路线取舍、资格、入账与反馈，检验成长节奏。技术标识为 `aaa-game-workflow-v2-4-0`，包含 9 个非图标文件。创意比较见[玩法与体验](aaa-game-workflow-v2-4-0/references/creative-review.md)。
+从玩家选择反推规则与可玩原型，拆开便利、路线取舍、资格、入账与反馈，检验成长节奏。技术标识为 `aaa-game-workflow-v2-4-0`，包含 10 个非图标文件。创意比较见[玩法与体验](aaa-game-workflow-v2-4-0/references/creative-review.md)。参见[同场决策与整合验收](aaa-game-workflow-v2-4-0/references/encounter-integration.md)。
 
 ## 交互设计
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_交互设计推理_v1.4.0 | 1.4.0 | `experimental` | [打开 Skill](aaa-interaction-design-reasoning-v1-4-0/SKILL.md) |
+| AAA_交互设计推理_v1.5.0 | 1.5.0 | `experimental` | [打开 Skill](aaa-interaction-design-reasoning-v1-4-0/SKILL.md) |
 
-核对操作和实际结果，按意图区分更新目标、单次预约与逐项办理，明确切换、取消和失败恢复。技术标识为 `aaa-interaction-design-reasoning-v1-4-0`，包含 4 个非图标文件。
+核对操作和实际结果，按意图区分更新目标、单次预约与逐项办理，明确切换、取消和失败恢复。技术标识为 `aaa-interaction-design-reasoning-v1-4-0`，包含 5 个非图标文件。参见[帮助出现与退出](aaa-interaction-design-reasoning-v1-4-0/references/contextual-help.md)。
 
 ## 美术指导
 
@@ -69,11 +69,11 @@
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_游戏特效设计与评审推理_v1.6.0 | 1.6.0 | `experimental` | [打开 Skill](aaa-game-vfx-design-review-v1-2-0/SKILL.md) |
+| AAA_游戏特效设计与评审推理_v1.7.0 | 1.7.0 | `experimental` | [打开 Skill](aaa-game-vfx-design-review-v1-2-0/SKILL.md) |
 | AAA_游戏手绘特效设计与评审推理_v1.2.0 | 1.2.0 | `experimental` | [打开 Skill](aaa-game-hand-drawn-vfx-design-review-v1-0-0/SKILL.md) |
 | Three.js AAA VFX Builder | 未声明，按安装快照保存 | `experimental` | [打开 Skill](threejs-aaa-vfx-builder/SKILL.md) |
 
-**游戏特效设计与评审推理**　从[整体与局部的关系](aaa-game-vfx-design-review-v1-2-0/references/transformation.md)判断来源和变化，用[形态与行为](aaa-game-vfx-design-review-v1-2-0/references/form-behavior.md)推导主形与运动。技术标识为 `aaa-game-vfx-design-review-v1-2-0`，共有 11 份参考资料和 5 个可选脚本。另见[动势、载体与实战判读](aaa-game-vfx-design-review-v1-2-0/references/representation.md)。创意比较见[事件与动作](aaa-game-vfx-design-review-v1-2-0/references/creative-review.md)。
+**游戏特效设计与评审推理**　从[整体与局部的关系](aaa-game-vfx-design-review-v1-2-0/references/transformation.md)判断来源和变化，用[形态与行为](aaa-game-vfx-design-review-v1-2-0/references/form-behavior.md)推导主形与运动。技术标识为 `aaa-game-vfx-design-review-v1-2-0`，共有 12 份参考资料和 5 个可选脚本。另见[动势、载体与实战判读](aaa-game-vfx-design-review-v1-2-0/references/representation.md)。创意比较见[事件与动作](aaa-game-vfx-design-review-v1-2-0/references/creative-review.md)。参见[状态、变化与同屏反馈](aaa-game-vfx-design-review-v1-2-0/references/state-and-event.md)。
 
 - 从定稿推演运动、选择曲面或轨迹、检查 UV 与关键帧之间的速度，见[制作与控制](aaa-game-vfx-design-review-v1-2-0/references/authoring.md)。
 - 需要把已有画面做准、保护已确认内容或交付可编辑工程时，见[制作、保护与复验](aaa-game-vfx-design-review-v1-2-0/references/production.md)。
@@ -89,17 +89,17 @@
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_专业推理转化_v1.6.0 | 1.6.0 | `experimental` | [打开 Skill](aaa-professional-reasoning-translation-v1-4-0/SKILL.md) |
+| AAA_专业推理转化_v1.7.0 | 1.7.0 | `experimental` | [打开 Skill](aaa-professional-reasoning-translation-v1-4-0/SKILL.md) |
 
-将参考和模糊意图转为可验证的专业决定、任务书与独立专项，按需辨析必要条件、可替换手段和充分性。技术标识为 `aaa-professional-reasoning-translation-v1-4-0`，包含 11 个非图标文件。另见[目标、关系与实施](aaa-professional-reasoning-translation-v1-4-0/references/intent-and-execution.md)。创意比较见[专业迁移与对照](aaa-professional-reasoning-translation-v1-4-0/references/creative-review.md)。
+将参考和模糊意图转为可验证的专业决定、任务书与独立专项，按需辨析必要条件、可替换手段和充分性。技术标识为 `aaa-professional-reasoning-translation-v1-4-0`，包含 12 个非图标文件。另见[目标、关系与实施](aaa-professional-reasoning-translation-v1-4-0/references/intent-and-execution.md)。创意比较见[专业迁移与对照](aaa-professional-reasoning-translation-v1-4-0/references/creative-review.md)。参见[从案例到专业决定](aaa-professional-reasoning-translation-v1-4-0/references/case-to-decision.md)。
 
 ## 游戏 QA
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_游戏QA与发布评审推理_v1.3.0 | 1.3.0 | `experimental` | [打开 Skill](aaa-game-qa-release-review-v1-2-0/SKILL.md) |
+| AAA_游戏QA与发布评审推理_v1.4.0 | 1.4.0 | `experimental` | [打开 Skill](aaa-game-qa-release-review-v1-2-0/SKILL.md) |
 
-核对玩家行为、游戏经济和发布风险，按实际机会复核视听与交互中的定向误判、迟答和缺测。技术标识为 `aaa-game-qa-release-review-v1-2-0`，包含 26 个非图标文件。核对短提示时，按需用[从源动作到玩家决策](aaa-game-qa-release-review-v1-2-0/references/sample-windows.md)与[时间窗口工具](aaa-game-qa-release-review-v1-2-0/scripts/sample_windows.py)。
+核对玩家行为、游戏经济和发布风险，按实际机会复核视听与交互中的定向误判、迟答和缺测。技术标识为 `aaa-game-qa-release-review-v1-2-0`，包含 27 个非图标文件。核对短提示时，按需用[从源动作到玩家决策](aaa-game-qa-release-review-v1-2-0/references/sample-windows.md)与[时间窗口工具](aaa-game-qa-release-review-v1-2-0/scripts/sample_windows.py)。参见[行动生效与失败恢复](aaa-game-qa-release-review-v1-2-0/references/action-recovery.md)。
 
 ## 游戏音频
 

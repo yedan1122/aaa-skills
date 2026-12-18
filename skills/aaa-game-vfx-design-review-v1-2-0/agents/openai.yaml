@@ -1,7 +1,7 @@
 interface:
-  display_name: AAA_游戏特效设计与评审推理_v1.6.0
-  short_description: 从事件和形态推导游戏特效，核对关键提示、动势与同题创意差异，保留实战判读
-  default_prompt: 使用 $aaa-game-vfx-design-review-v1-2-0 设计或评审游戏特效，从事件与画面推导可执行的时序和载体。创意任务按准、明、新比较动作机制，保住玩家判断所需的线索。
+  display_name: AAA_游戏特效设计与评审推理_v1.7.0
+  short_description: 从真实事件编排画面，区分状态与瞬间变化，控制连击遮挡和误报，复核实战判读与动势
+  default_prompt: 使用 $aaa-game-vfx-design-review-v1-2-0 结合规则和实战镜头设计或评审特效，区分持续状态和一次变化，保护动作时机与危险边界，给出可执行的表现方案和反例。
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

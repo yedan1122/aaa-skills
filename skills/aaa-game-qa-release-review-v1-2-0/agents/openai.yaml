@@ -1,7 +1,7 @@
 interface:
-  display_name: AAA_游戏QA与发布评审推理_v1.3.0
-  short_description: 核对体验、经济和发布风险，追查换档与低帧下关键提示从制作到玩家操作的第一处偏差
-  default_prompt: 使用 $aaa-game-qa-release-review-v1-2-0 按现有证据评审质量、行为与发布风险。遇到提示或动作偏差时，区分规则、源与导出、实际播放和玩家反应，给出能改变决定的最小对照。
+  display_name: AAA_游戏QA与发布评审推理_v1.4.0
+  short_description: 从感知追到行动生效和失败恢复，用异常胜负、关键长帧与重复结算证据评审发布风险
+  default_prompt: 使用 $aaa-game-qa-release-review-v1-2-0 按实际证据评审游戏质量和发布风险，重建关键动作能否及时生效，找出异常成功、失败与恢复的最小对照，写清结论边界。
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
