@@ -1,5 +1,5 @@
 interface:
-  display_name: AAA_专业推理转化_v1.7.0
+  display_name: AAA_专业推理转化_v1.8.0
   short_description: 从案例提炼可检验的专业判断，区分创意取舍，验证使用者能否察觉、行动和恢复
   default_prompt: 使用 $aaa-professional-reasoning-translation-v1-4-0 把案例与反例转成能改变专业决定的要求，给出一项能推翻它的观察和最小复核，保留已确定的边界。
   icon_small: assets/icon.svg
