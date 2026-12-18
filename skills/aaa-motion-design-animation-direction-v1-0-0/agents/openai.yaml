@@ -1,7 +1,7 @@
 interface:
-  display_name: AAA_动态表现与动画指导推理_v1.2.0
-  short_description: 从性格、受力和玩法设计动作，换骨骼、烘焙或实时驱动后复查节奏、接触与打断
-  default_prompt: 使用 $aaa-motion-design-animation-direction-v1-0-0 从动作意图与支撑关系推导表演和节奏。需要换载体时说明保留什么、哪些动作仍要现场响应，用目标视角和中断场景复查。
+  display_name: AAA_动态表现与动画指导推理_v1.3.0
+  short_description: 从性格、受力和玩法推导节奏，用动作先后与支撑关系比较多稿，验证切档和打断
+  default_prompt: 使用 $aaa-motion-design-animation-direction-v1-0-0 把感觉落实到对象、支点、节拍与收尾。创意比较时按准、明、新给出能改变表演的动作关系，保留原有事件和操作时限。
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

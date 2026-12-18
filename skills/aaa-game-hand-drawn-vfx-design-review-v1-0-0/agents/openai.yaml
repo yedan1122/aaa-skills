@@ -1,7 +1,7 @@
 interface:
-  display_name: AAA_游戏手绘特效设计与评审推理_v1.1.0
-  short_description: 核对手绘特效原作，用剪影、负形与逐帧节奏设计解体、聚合和形态转化，指导原创与改稿
-  default_prompt: 使用 $aaa-game-hand-drawn-vfx-design-review-v1-0-0 从画面证据提炼手绘特效造型和节奏，涉及解体、重组或元素转化时追踪边缘、空隙和遮挡，给出能落笔的方案与复查方法。
+  display_name: AAA_游戏手绘特效设计与评审推理_v1.2.0
+  short_description: 从手绘参考推导起笔、留白与节奏，判断哪些笔触改变动作含义，哪些属于同构变体
+  default_prompt: 使用 $aaa-game-hand-drawn-vfx-design-review-v1-0-0 根据题材与参考给出可落笔的手绘特效方案。需要创意对照时按准、明、新判断主形与逐帧差别，保住已确认的线条和动作。
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

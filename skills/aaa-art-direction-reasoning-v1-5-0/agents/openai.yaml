@@ -1,7 +1,7 @@
 interface:
-  display_name: AAA_美术指导推理_v1.5.0
-  short_description: 从参考与模糊感受推导视觉方案和动作身份，按需独立评审概念图，明确取舍与停止条件
-  default_prompt: 使用 $aaa-art-direction-reasoning-v1-5-0，根据我的参考和用途给出美术方案，评稿时指出应保留的特征、关键证据和是否还值得修改。
+  display_name: AAA_美术指导推理_v1.6.0
+  short_description: 从题材与观看任务推导造型，区分选稿中的偏题、误读与同构，给出可落笔的改法
+  default_prompt: 使用 $aaa-art-direction-reasoning-v1-5-0 根据参考和实际观看尺寸推导美术方向。要新方案时区分准、明、新，找出重复构图或造型关系，保留认可特征并给出可落笔的变化。
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

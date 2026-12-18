@@ -1,7 +1,7 @@
 interface:
-  display_name: AAA_游戏音频设计与评审推理_v1.4.0
-  short_description: 从游戏参考与听感推导音效和音乐设计，区分实际输出、混音遮蔽与玩家注意，按任务听评
-  default_prompt: 使用 $aaa-game-audio-design-review-v1-4-0，从玩法与听感推导声音方案，根据设备、混音和实际反馈区分偏好、误听与漏播，交付制作要求及必要的复听方法。
+  display_name: AAA_游戏音频设计与评审推理_v1.5.0
+  short_description: 把听感转为声部和事件设计，比较音色、节奏与响应机制，核对实战辨识、耐听及创意差异
+  default_prompt: 使用 $aaa-game-audio-design-review-v1-4-0 从听觉任务设计或评审音效与配乐。需要创意时用准、明、新区分声源、节奏和响应关系，说明保留项与复听条件。
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

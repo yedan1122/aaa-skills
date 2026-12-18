@@ -1,7 +1,7 @@
 interface:
-  display_name: AAA_故事与剧本创作推理_v1.1.0
-  short_description: 从灵感和人物动机推演可见选择，创作影视、剧集与游戏剧本，按观众实际理解改稿
-  default_prompt: 使用 $aaa-story-screenwriting-reasoning-v1-1-0，把我的想法发展成故事，写出最能体现人物选择的一场戏，让观众从行动和对白中体会关系的变化。
+  display_name: AAA_故事与剧本创作推理_v1.2.0
+  short_description: 从人物选择与观众知情推导故事，辨别偏题、故意留白与同一情节换皮，落实为可用场面
+  default_prompt: 使用 $aaa-story-screenwriting-reasoning-v1-1-0 根据题材与人物写作或改稿，创意比较时按准、明、新找出真正改变选择或观众理解的一处，保留已有伏笔和有意留白。
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
