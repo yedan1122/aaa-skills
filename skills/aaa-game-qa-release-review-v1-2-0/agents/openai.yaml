@@ -1,5 +1,5 @@
 interface:
-  display_name: AAA_游戏QA与发布评审推理_v1.4.0
+  display_name: AAA_游戏QA与发布评审推理_v1.4.1
   short_description: 从感知追到行动生效和失败恢复，用异常胜负、关键长帧与重复结算证据评审发布风险
   default_prompt: 使用 $aaa-game-qa-release-review-v1-2-0 按实际证据评审游戏质量和发布风险，重建关键动作能否及时生效，找出异常成功、失败与恢复的最小对照，写清结论边界。
   icon_small: assets/icon.svg

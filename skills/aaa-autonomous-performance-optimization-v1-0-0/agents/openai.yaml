@@ -1,5 +1,5 @@
 interface:
-  display_name: AAA_自主性能优化_v1.1.0
+  display_name: AAA_自主性能优化_v1.1.1
   short_description: 按相同负载实测整体收益，检查预计算、缓存与播放替换后的资源代价、质量和回退条件
   default_prompt: 使用 $aaa-autonomous-performance-optimization-v1-0-0，找出真实瓶颈，按授权优化并回测。换实现时核对成本移到了哪里，原有功能、质量和最差场景是否守住。
   icon_small: assets/icon.svg

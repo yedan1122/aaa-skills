@@ -1,5 +1,5 @@
 interface:
-  display_name: AAA_游戏研发_v2.6.1
+  display_name: AAA_游戏研发_v2.6.2
   short_description: 从玩家选择推导玩法与原型，在同一构建复核反制、重试和跨专业改动的实际结果
   default_prompt: 使用 $aaa-game-workflow-v2-4-0 根据参考和实玩条件设计或改进游戏。遇到反制或多系统冲突时，找出玩家失去选择的那一步，给出最小改动和实玩复核。
   icon_small: assets/icon.svg

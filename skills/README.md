@@ -21,8 +21,8 @@
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_工程推理_v1.3.0 | 1.3.0 | `experimental` | [打开 Skill](aaa-engineering-reasoning-v1-2-0/SKILL.md) |
-| AAA_自主性能优化_v1.1.0 | 1.1.0 | `experimental` | [打开 Skill](aaa-autonomous-performance-optimization-v1-0-0/SKILL.md) |
+| AAA_工程推理_v1.3.1 | 1.3.1 | `experimental` | [打开 Skill](aaa-engineering-reasoning-v1-2-0/SKILL.md) |
+| AAA_自主性能优化_v1.1.1 | 1.1.1 | `experimental` | [打开 Skill](aaa-autonomous-performance-optimization-v1-0-0/SKILL.md) |
 
 **工程推理**　从运行证据推导实现与验收要求，按设备、负载分布、尾部风险和资源竞争比较工程方案。技术标识为 `aaa-engineering-reasoning-v1-2-0`，包含 16 个非图标文件。另见[运行时边界](aaa-engineering-reasoning-v1-2-0/references/runtime-boundaries.md)。
 
@@ -32,7 +32,7 @@
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_游戏研发_v2.6.1 | 2.6.1 | `experimental` | [打开 Skill](aaa-game-workflow-v2-4-0/SKILL.md) |
+| AAA_游戏研发_v2.6.2 | 2.6.2 | `experimental` | [打开 Skill](aaa-game-workflow-v2-4-0/SKILL.md) |
 
 按玩家选择设计机制和关卡。小实验能操作、能观察、能复位即可。完整切片查[玩家体验](aaa-game-workflow-v2-4-0/references/product-experience-acceptance.md)和[切片验收](aaa-game-workflow-v2-4-0/templates/vertical-slice-acceptance.md)。技术标识为 `aaa-game-workflow-v2-4-0`，包含 11 个非图标文件。创意比较见[玩法与体验](aaa-game-workflow-v2-4-0/references/creative-review.md)。参见[同场决策与整合验收](aaa-game-workflow-v2-4-0/references/encounter-integration.md)。
 
@@ -89,7 +89,7 @@
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_专业推理转化_v1.8.0 | 1.8.0 | `experimental` | [打开 Skill](aaa-professional-reasoning-translation-v1-4-0/SKILL.md) |
+| AAA_专业推理转化_v1.8.1 | 1.8.1 | `experimental` | [打开 Skill](aaa-professional-reasoning-translation-v1-4-0/SKILL.md) |
 
 将参考和模糊意图转为可验证的专业决定、任务书与独立专项，依据反例和旧题决定[何时采用新规则](aaa-professional-reasoning-translation-v1-4-0/references/build-specialist-skill.md)。技术标识为 `aaa-professional-reasoning-translation-v1-4-0`，包含 12 个非图标文件。另见[目标、关系与实施](aaa-professional-reasoning-translation-v1-4-0/references/intent-and-execution.md)。创意比较见[专业迁移与对照](aaa-professional-reasoning-translation-v1-4-0/references/creative-review.md)。参见[从案例到专业决定](aaa-professional-reasoning-translation-v1-4-0/references/case-to-decision.md)。
 
@@ -97,7 +97,7 @@
 
 | 名称 | 来源版本 | 状态 | 源文件 |
 | --- | --- | --- | --- |
-| AAA_游戏QA与发布评审推理_v1.4.0 | 1.4.0 | `experimental` | [打开 Skill](aaa-game-qa-release-review-v1-2-0/SKILL.md) |
+| AAA_游戏QA与发布评审推理_v1.4.1 | 1.4.1 | `experimental` | [打开 Skill](aaa-game-qa-release-review-v1-2-0/SKILL.md) |
 
 核对玩家行为、游戏经济和发布风险，按实际机会复核视听与交互中的定向误判、迟答和缺测。技术标识为 `aaa-game-qa-release-review-v1-2-0`，包含 27 个非图标文件。核对短提示时，按需用[从源动作到玩家决策](aaa-game-qa-release-review-v1-2-0/references/sample-windows.md)与[时间窗口工具](aaa-game-qa-release-review-v1-2-0/scripts/sample_windows.py)。参见[行动生效与失败恢复](aaa-game-qa-release-review-v1-2-0/references/action-recovery.md)。
 
